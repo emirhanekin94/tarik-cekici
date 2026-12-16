@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://istanbulyolyardim.tr/sitemap.xml
+Sitemap: https://istanbulacilyolyardim.com/sitemap.xml

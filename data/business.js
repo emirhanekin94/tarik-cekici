@@ -2,11 +2,11 @@ module.exports = {
   brandName: 'İstanbul Yol Yardım',
   legalEntity: 'İstanbul Yol Yardım & 7/24 Oto Servis (Kardeşler Oto)',
   tagline: '7/24 Yol Yardım & Nöbetçi Oto Servis',
-  domain: 'https://istanbulyolyardim.tr',
+  domain: 'https://istanbulacilyolyardim.com',
   phoneDisplay: '0546 661 82 42',
   phoneHref: '+905466618242',
   whatsappNumber: '905466618242',
-  email: 'info@istanbulyolyardim.tr',
+  email: 'info@istanbulacilyolyardim.com',
   themeId: 'modern-bento',
   // Legal / Entity NAP (Kept discreetly in Footer, Contact & Schema — Hero stays Istanbul-wide)
   address: {
@@ -23,7 +23,7 @@ module.exports = {
   },
   sameAs: [],
   analytics: {
-    searchConsoleVerification: 'ash1HHiLuZ1R89SL7xQ9oqTdhZ_LoDmfXF8Q5shG9T4',
+    searchConsoleVerification: 'Q500FDTjobdJGlszqLCttycecXhphoY6QrFsEDrO2_s',
     ga4Id: 'G-EXFC5Y2XTR',
     adsId: '',
     adsCallConversion: '',
