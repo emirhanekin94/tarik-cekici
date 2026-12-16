@@ -1,0 +1,16 @@
+{
+  "name": "İstanbul Yol Yardım — 7/24 Yol Yardım & Açık Oto Servis",
+  "short_name": "İstanbul Yol Yardım",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0F172A",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/images/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
