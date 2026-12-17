@@ -189,15 +189,11 @@ svg {
   transition: color 0.16s, background 0.16s;
 }
 
-.main-nav a:hover {
-  color: var(--ink);
-  background: var(--surface-alt);
-
-  .main-nav a:hover,
-  .main-nav a.active {
-    color: var(--emerald-dark);
-    background: var(--emerald-soft);
-  }
+.main-nav a:hover,
+.main-nav a.active {
+  color: var(--emerald-dark);
+  background: var(--emerald-soft);
+}
 
   .header-actions {
     display: flex;
