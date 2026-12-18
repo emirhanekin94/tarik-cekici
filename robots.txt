@@ -2,6 +2,12 @@
 User-agent: *
 Allow: /
 
+User-agent: AdsBot-Google
+Allow: /
+
+User-agent: AdsBot-Google-Mobile
+Allow: /
+
 # AI Search & Citation Crawlers (GEO Full Access)
 User-agent: GPTBot
 Allow: /

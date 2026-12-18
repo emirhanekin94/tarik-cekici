@@ -77,13 +77,13 @@ const REVIEWS = [
   },
   {
     name: 'Selin Y.',
-    area: 'Beşiktaş · Marş & Elektrik Arızası',
-    text: 'Akü zannediyordum ama marş dinamosu arızalıymış. Yerinde baktılar, direkt servislerine çekip fiyat onayı alarak tamir ettiler. Başka çekici çağırıp sabaha kadar uğraşmaktan kurtuldum.'
+    area: 'Kadıköy · Acil Çekici & Marş Arızası',
+    text: 'Akü zannediyordum ama marş dinamosu arızalıymış. Çekici ekibi hızla geldi, doğrudan açık servislerine çekip fiyat onayı alarak onardılar. Sabaha kadar uğraşmaktan kurtuldum.'
   },
   {
     name: 'Hakan D.',
-    area: 'Pendik · Baskı Balata & Servise Çekim',
-    text: 'E-5’te debriyaj tamamen boşaldı. Konum attım, hemen gelip aracı aldılar. Önce telefonda net fiyat verdiler, onayladıktan sonra işleme başladılar. Gerçekten tek elden çözdüler.'
+    area: 'Ümraniye · Baskı Balata & Acil Çekici',
+    text: 'TEM bağlantısında debriyaj tamamen boşaldı. Konum attım, çekici hemen gelip aracı aldı. Önce telefonda net bilgi verdiler, onayladıktan sonra aynı gece çözdüler.'
   }
 ];
 
@@ -338,8 +338,8 @@ function buildHomePage() {
   };
 
   const html = `${renderHead({
-    title: 'İstanbul Yol Yardım 7/24 | Gece Açık Oto Servis & Tamir',
-    description: 'İstanbul’un 39 ilçesinde 7/24 yerinde yol yardım ve gece açık oto tamirhane. Yolda kalan aracınızı alıp kendi servisimizde gece vakti bile tamir edip teslim ediyoruz.',
+    title: 'İstanbul 7/24 Oto Çekici & Acil Yol Yardım | İstanbul Yol Yardım',
+    description: 'İstanbul’da 7/24 acil oto çekici, oto kurtarma ve yol yardım. Yolda kalan aracınızı güvenle çekiyor, dilerseniz 7/24 açık kendi servisimizde gece vakti bile onarıp teslim ediyoruz.',
     canonical: `${biz.domain}/`,
     heroDesktop: '/images/hero-gece-yolyardim.webp',
     heroMobile: '/images/hero-gece-yolyardim-m.webp',
@@ -352,12 +352,12 @@ ${renderHeader('home', null)}
   <section id="ust" class="hero-section hero-clean">
     <div class="container hero-grid">
       <div class="hero-copy">
-        <h1>İstanbul 7/24 <span class="accent">Yol Yardım</span> ve Gece Açık Oto Servis</h1>
-        <p class="hero-lead">Yolda kalan aracınıza yerinde anında müdahale ediyor; yürümeyen araçları İstanbul’un her yerinden alıp <strong>7/24 açık kendi tamirhanemizde gece vakti bile onarıp teslim ediyoruz.</strong></p>
+        <h1>İstanbul 7/24 <span class="accent">Oto Çekici</span> &amp; Acil Yol Yardım</h1>
+        <p class="hero-lead">Yolda kalan aracınız için 7/24 acil oto çekici ve yerinde yol yardım yönlendiriyoruz; yürümeyen araçları dilerseniz <strong>7/24 açık kendi servisimizde gece vakti bile onarıp teslim ediyoruz.</strong></p>
         <ul class="hero-points">
-          <li>${ICONS.check}<span>7/24 açık oto tamirhane, gece dahil teslim</span></li>
-          <li>${ICONS.check}<span>Yerinde akü takviye, lastik ve elektrik desteği</span></li>
-          <li>${ICONS.check}<span>Anadolu ve Avrupa Yakası 39 ilçe tek muhatap</span></li>
+          <li>${ICONS.check}<span>7/24 acil oto çekici ve hasarsız araç kurtarma</span></li>
+          <li>${ICONS.check}<span>Yerinde akü takviye, elektrik ve yol yardım desteği</span></li>
+          <li>${ICONS.check}<span>Dilerseniz 7/24 açık nöbetçi servisimizde aynı gece onarım</span></li>
         </ul>
         <div class="hero-desktop-actions">
           <a href="tel:${biz.phoneHref}" class="btn-cta-call" data-call-placement="hero_desktop_call">
@@ -799,7 +799,7 @@ ${renderStickyActions('İstanbul')}`;
 // ============================================================================
 function buildRegionPages() {
   regions.forEach((r, idx) => {
-    const canonical = `${biz.domain}/bolgeler/${r.slug}-yol-yardim.html`;
+    const canonical = `${biz.domain}/bolgeler/${r.slug}-yol-yardim`;
     const bc = [
       { label: 'Ana Sayfa', href: '/' },
       { label: 'Hizmet Bölgeleri', href: '/bolgeler/' },
@@ -852,9 +852,9 @@ ${renderHeader('regions', r)}
         <h1>${esc(r.h1)}</h1>
         <p class="hero-lead">${esc(r.lead)}</p>
         <ul class="hero-points">
-          <li>${ICONS.check}<span>${esc(r.name)} yerinde akü takviye, lastik ve elektrik desteği</span></li>
-          <li>${ICONS.check}<span>Yürümeyen araçları 7/24 açık tamirhanemize hasarsız çekim</span></li>
-          <li>${ICONS.check}<span>OBD arıza tespiti ve işlem öncesi şeffaf fiyat onayı</span></li>
+          <li>${ICONS.check}<span>${esc(r.name)} 7/24 acil oto çekici ve hasarsız araç kurtarma</span></li>
+          <li>${ICONS.check}<span>Yerinde akü takviye, elektrik ve hızlı yol yardım desteği</span></li>
+          <li>${ICONS.check}<span>Dilerseniz 7/24 açık nöbetçi servisimizde aynı gece onarım</span></li>
         </ul>
         <div class="hero-desktop-actions">
           <a href="tel:${biz.phoneHref}" class="btn-cta-call" data-call-placement="hero_orta_arama_butonu">
@@ -1156,7 +1156,7 @@ ${renderStickyActions('İstanbul')}`;
 // ============================================================================
 function buildServicePages() {
   services.forEach(s => {
-    const canonical = `${biz.domain}/hizmetler/${s.slug}.html`;
+    const canonical = `${biz.domain}/hizmetler/${s.slug}`;
     const bc = [
       { label: 'Ana Sayfa', href: '/' },
       { label: 'Hizmetler', href: '/hizmetler/' },
@@ -1441,7 +1441,7 @@ ${renderStickyActions('İstanbul')}`;
 
   // Individual blog pages
   blog.forEach(b => {
-    const canonical = `${biz.domain}/blog/${b.slug}.html`;
+    const canonical = `${biz.domain}/blog/${b.slug}`;
     const bc = [
       { label: 'Ana Sayfa', href: '/' },
       { label: 'Sürücü Rehberi', href: '/blog/' },
@@ -1646,7 +1646,7 @@ function buildAboutPage() {
   const html = `${renderHead({
     title: 'Hakkımızda & 7/24 Açık Servis | İstanbul Yol Yardım',
     description: 'İstanbul’un 39 ilçesinde 7/24 mobil yol yardım, hasarsız araç çekim ve gece açık oto tamirhane hizmetimizi ve donanım standartlarımızı tanıyın.',
-    canonical: `${biz.domain}/hakkimizda.html`,
+    canonical: `${biz.domain}/hakkimizda`,
     heroDesktop: '/images/hero-gece-yolyardim.webp',
     schemaObj
   })}
@@ -1833,7 +1833,7 @@ function buildGalleryPage() {
   const html = `${renderHead({
     title: 'Saha Operasyonları Galerisi | İstanbul Yol Yardım',
     description: 'İstanbul genelinde gece ve gündüz gerçekleştirdiğimiz gerçek yol yardım, otoyol kurtarma, SUV, binek ve ticari araç servise alım kareleri.',
-    canonical: `${biz.domain}/galeri.html`,
+    canonical: `${biz.domain}/galeri`,
     schemaObj
   })}
 <body data-theme="${biz.themeId}">
@@ -1906,7 +1906,7 @@ function buildContactPage() {
   const html = `${renderHead({
     title: 'İletişim & 7/24 Acil Yol Yardım Hattı | İstanbul Yol Yardım',
     description: 'İstanbul 7/24 yol yardım ve gece açık oto tamirhane iletişim bilgileri. Telefon, WhatsApp konum paylaşımı ve merkez servis harita konumu.',
-    canonical: `${biz.domain}/iletisim.html`,
+    canonical: `${biz.domain}/iletisim`,
     schemaObj
   })}
 <body data-theme="${biz.themeId}">
@@ -2013,7 +2013,7 @@ function buildPrivacyPage() {
   const html = `${renderHead({
     title: 'Gizlilik, Çerez ve KVKK Aydınlatma Metni | İstanbul Yol Yardım',
     description: 'İstanbul Yol Yardım (Kardeşler Oto) 6698 sayılı KVKK aydınlatma metni, kişisel verilerin korunması, çerez ve gizlilik politikası.',
-    canonical: `${biz.domain}/gizlilik-politikasi.html`,
+    canonical: `${biz.domain}/gizlilik-politikasi`,
     schemaObj
   })}
 <body data-theme="${biz.themeId}">

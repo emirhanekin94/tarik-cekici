@@ -15,22 +15,22 @@ const urls = [
   { loc: `${biz.domain}/hizmetler/`, priority: '0.9', changefreq: 'weekly' },
   { loc: `${biz.domain}/bolgeler/`, priority: '0.9', changefreq: 'weekly' },
   { loc: `${biz.domain}/blog/`, priority: '0.8', changefreq: 'weekly' },
-  { loc: `${biz.domain}/hakkimizda.html`, priority: '0.7', changefreq: 'monthly' },
-  { loc: `${biz.domain}/galeri.html`, priority: '0.7', changefreq: 'monthly' },
-  { loc: `${biz.domain}/iletisim.html`, priority: '0.8', changefreq: 'monthly' },
-  { loc: `${biz.domain}/gizlilik-politikasi.html`, priority: '0.3', changefreq: 'yearly' },
+  { loc: `${biz.domain}/hakkimizda`, priority: '0.7', changefreq: 'monthly' },
+  { loc: `${biz.domain}/galeri`, priority: '0.7', changefreq: 'monthly' },
+  { loc: `${biz.domain}/iletisim`, priority: '0.8', changefreq: 'monthly' },
+  { loc: `${biz.domain}/gizlilik-politikasi`, priority: '0.3', changefreq: 'yearly' },
   ...services.map(s => ({
-    loc: `${biz.domain}/hizmetler/${s.slug}.html`,
+    loc: `${biz.domain}/hizmetler/${s.slug}`,
     priority: '0.85',
     changefreq: 'monthly'
   })),
   ...regions.map(r => ({
-    loc: `${biz.domain}/bolgeler/${r.slug}-yol-yardim.html`,
+    loc: `${biz.domain}/bolgeler/${r.slug}-yol-yardim`,
     priority: '0.85',
     changefreq: 'monthly'
   })),
   ...blog.map(b => ({
-    loc: `${biz.domain}/blog/${b.slug}.html`,
+    loc: `${biz.domain}/blog/${b.slug}`,
     priority: '0.75',
     changefreq: 'monthly'
   }))
@@ -55,6 +55,12 @@ fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), sitemapXml, 'utf8');
 
 const robotsTxt = `# İstanbul Yol Yardım — Arama Motoru & Yapay Zeka Tarama Politikası
 User-agent: *
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+User-agent: AdsBot-Google-Mobile
 Allow: /
 
 # AI Search & Citation Crawlers (GEO Full Access)

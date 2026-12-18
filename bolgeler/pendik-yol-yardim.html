@@ -7,9 +7,9 @@
   <meta name="description" content="Pendik, Sabiha Gökçen, Kurtköy ve Kaynarca çevresinde yerinde akü desteği, güvenli çekici ve 7/24 açık tamirhane hizmeti: 0546 661 82 42.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="google-site-verification" content="Q500FDTjobdJGlszqLCttycecXhphoY6QrFsEDrO2_s">
-  <link rel="canonical" href="https://istanbulacilyolyardim.com/bolgeler/pendik-yol-yardim.html">
-  <link rel="alternate" hreflang="tr" href="https://istanbulacilyolyardim.com/bolgeler/pendik-yol-yardim.html">
-  <link rel="alternate" hreflang="x-default" href="https://istanbulacilyolyardim.com/bolgeler/pendik-yol-yardim.html">
+  <link rel="canonical" href="https://istanbulacilyolyardim.com/bolgeler/pendik-yol-yardim">
+  <link rel="alternate" hreflang="tr" href="https://istanbulacilyolyardim.com/bolgeler/pendik-yol-yardim">
+  <link rel="alternate" hreflang="x-default" href="https://istanbulacilyolyardim.com/bolgeler/pendik-yol-yardim">
   <meta name="theme-color" content="#0F172A">
   <meta name="geo.region" content="TR-34">
   <meta name="geo.placename" content="Pendik, İstanbul">
@@ -19,7 +19,7 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Pendik Yol Yardım ve Gece Oto Servis | İstanbul Yol Yardım">
   <meta property="og:description" content="Pendik, Sabiha Gökçen, Kurtköy ve Kaynarca çevresinde yerinde akü desteği, güvenli çekici ve 7/24 açık tamirhane hizmeti: 0546 661 82 42.">
-  <meta property="og:url" content="https://istanbulacilyolyardim.com/bolgeler/pendik-yol-yardim.html">
+  <meta property="og:url" content="https://istanbulacilyolyardim.com/bolgeler/pendik-yol-yardim">
   <meta property="og:image" content="https://istanbulacilyolyardim.com/images/blog-gece-servis.webp">
   <meta property="og:image:width" content="800">
   <meta property="og:image:height" content="600">
@@ -57,11 +57,20 @@
       ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted',
       wait_for_update: 500
     });
+    window.updateConsent = function (granted) {
+      var st = granted ? 'granted' : 'denied';
+      gtag('consent', 'update', { ad_storage: st, ad_user_data: st, ad_personalization: st, analytics_storage: st });
+      try { localStorage.setItem('gp_cookie_consent', st); } catch (e) {}
+    };
+    try {
+      var savedC = localStorage.getItem('gp_cookie_consent');
+      if (savedC === 'granted' || savedC === 'denied') window.updateConsent(savedC === 'granted');
+    } catch (e) {}
     gtag('js', new Date());
     gtag('config', 'G-EXFC5Y2XTR', { anonymize_ip: true });
     gtag('config', 'AW-18637168942');
   </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"Pendik Yol Yardım ve 7/24 Oto Servis","serviceType":"Oto yol yardım, çekici ve 7/24 açık oto tamirhane","description":"Pendik, Sabiha Gökçen, Kurtköy ve Kaynarca çevresinde yerinde akü desteği, güvenli çekici ve 7/24 açık tamirhane hizmeti: 0546 661 82 42.","url":"https://istanbulacilyolyardim.com/bolgeler/pendik-yol-yardim.html","image":"https://istanbulacilyolyardim.com/images/blog-gece-servis.webp","areaServed":{"@type":"AdministrativeArea","name":"Pendik, İstanbul"},"provider":{"@id":"https://istanbulacilyolyardim.com/#business"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://istanbulacilyolyardim.com/"},{"@type":"ListItem","position":2,"name":"Hizmet Bölgeleri","item":"https://istanbulacilyolyardim.com/bolgeler/"},{"@type":"ListItem","position":3,"name":"Pendik"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Sabiha Gökçen Havalimanı katlı otoparkında gece 02:00 civarı aküm bitti, içeri girebiliyor musunuz?","acceptedAnswer":{"@type":"Answer","text":"Evet. Otopark kat, sütun ve araç plaka bilginizi 0546 661 82 42 numaramızdan ilettiğinizde mobil yol yardım ekibimiz doğrudan park alanınıza girip yerinde akü takviyesi veya değişimi yapar."}},{"@type":"Question","name":"Kurtköy veya Teknopark İstanbul tarafında gece arızalanan aracım sabaha kadar bekler mi?","acceptedAnswer":{"@type":"Answer","text":"Hayır. Yerinde giderilemeyen mekanik ya da elektrik arızalarında aracınızı 7/24 açık oto tamirhanemize getiriyoruz. Gece ustalarımız bilgisayarlı teşhis sonrası ön onayınızı alarak onarıma hemen başlar."}},{"@type":"Question","name":"Pendik İDO feribot iskelesinde lastiğim indi, stepne değişimi için çekici ücreti mi öderim?","acceptedAnswer":{"@type":"Answer","text":"Çekim gerektirmeyen durumlarda yalnızca yerinde yol yardım hizmeti sunulur. Sağlam stepneniz varsa mobil ekibimiz yerinde değişimi yapar; çekiciye gerek kalmadan feribotunuza yetişmenize destek olur."}},{"@type":"Question","name":"Kaynarca veya E-5 üzerinde kalan aracımı Pendik yetkili servisine çektirebilir miyim?","acceptedAnswer":{"@type":"Answer","text":"Elbette. Kendi gece tamirhanemizin yanı sıra talep ettiğiniz herhangi bir yetkili servise, özel tamirciye ya da ikamet adresinize güvenli nakliye gerçekleştiriyoruz."}},{"@type":"Question","name":"Kuzey Marmara Otoyolu Kurtköy bağlantısında yakıtım bitti veya motor korumaya geçti, ne yapıyorsunuz?","acceptedAnswer":{"@type":"Answer","text":"Konum paylaşımınızla güvenlik önlemlerini alarak yanınıza ulaşıyoruz. Basit arızalar yerinde çözülür; motor korumaya geçtiyse OBD okuma ve mekanik kontrol için aracınız güvenle çekicimize yüklenir."}}]},{"@type":"WebPage","@id":"https://istanbulacilyolyardim.com/bolgeler/pendik-yol-yardim.html#webpage","url":"https://istanbulacilyolyardim.com/bolgeler/pendik-yol-yardim.html","name":"Pendik Yol Yardım ve Gece Oto Servis | İstanbul Yol Yardım","description":"Pendik, Sabiha Gökçen, Kurtköy ve Kaynarca çevresinde yerinde akü desteği, güvenli çekici ve 7/24 açık tamirhane hizmeti: 0546 661 82 42.","inLanguage":"tr-TR","isPartOf":{"@id":"https://istanbulacilyolyardim.com/#website"},"about":{"@id":"https://istanbulacilyolyardim.com/#business"},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".hero-lead",".prose-article h2",".faq-ans"]}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"Pendik Yol Yardım ve 7/24 Oto Servis","serviceType":"Oto yol yardım, çekici ve 7/24 açık oto tamirhane","description":"Pendik, Sabiha Gökçen, Kurtköy ve Kaynarca çevresinde yerinde akü desteği, güvenli çekici ve 7/24 açık tamirhane hizmeti: 0546 661 82 42.","url":"https://istanbulacilyolyardim.com/bolgeler/pendik-yol-yardim","image":"https://istanbulacilyolyardim.com/images/blog-gece-servis.webp","areaServed":{"@type":"AdministrativeArea","name":"Pendik, İstanbul"},"provider":{"@id":"https://istanbulacilyolyardim.com/#business"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://istanbulacilyolyardim.com/"},{"@type":"ListItem","position":2,"name":"Hizmet Bölgeleri","item":"https://istanbulacilyolyardim.com/bolgeler/"},{"@type":"ListItem","position":3,"name":"Pendik"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Sabiha Gökçen Havalimanı katlı otoparkında gece 02:00 civarı aküm bitti, içeri girebiliyor musunuz?","acceptedAnswer":{"@type":"Answer","text":"Evet. Otopark kat, sütun ve araç plaka bilginizi 0546 661 82 42 numaramızdan ilettiğinizde mobil yol yardım ekibimiz doğrudan park alanınıza girip yerinde akü takviyesi veya değişimi yapar."}},{"@type":"Question","name":"Kurtköy veya Teknopark İstanbul tarafında gece arızalanan aracım sabaha kadar bekler mi?","acceptedAnswer":{"@type":"Answer","text":"Hayır. Yerinde giderilemeyen mekanik ya da elektrik arızalarında aracınızı 7/24 açık oto tamirhanemize getiriyoruz. Gece ustalarımız bilgisayarlı teşhis sonrası ön onayınızı alarak onarıma hemen başlar."}},{"@type":"Question","name":"Pendik İDO feribot iskelesinde lastiğim indi, stepne değişimi için çekici ücreti mi öderim?","acceptedAnswer":{"@type":"Answer","text":"Çekim gerektirmeyen durumlarda yalnızca yerinde yol yardım hizmeti sunulur. Sağlam stepneniz varsa mobil ekibimiz yerinde değişimi yapar; çekiciye gerek kalmadan feribotunuza yetişmenize destek olur."}},{"@type":"Question","name":"Kaynarca veya E-5 üzerinde kalan aracımı Pendik yetkili servisine çektirebilir miyim?","acceptedAnswer":{"@type":"Answer","text":"Elbette. Kendi gece tamirhanemizin yanı sıra talep ettiğiniz herhangi bir yetkili servise, özel tamirciye ya da ikamet adresinize güvenli nakliye gerçekleştiriyoruz."}},{"@type":"Question","name":"Kuzey Marmara Otoyolu Kurtköy bağlantısında yakıtım bitti veya motor korumaya geçti, ne yapıyorsunuz?","acceptedAnswer":{"@type":"Answer","text":"Konum paylaşımınızla güvenlik önlemlerini alarak yanınıza ulaşıyoruz. Basit arızalar yerinde çözülür; motor korumaya geçtiyse OBD okuma ve mekanik kontrol için aracınız güvenle çekicimize yüklenir."}}]},{"@type":"WebPage","@id":"https://istanbulacilyolyardim.com/bolgeler/pendik-yol-yardim#webpage","url":"https://istanbulacilyolyardim.com/bolgeler/pendik-yol-yardim","name":"Pendik Yol Yardım ve Gece Oto Servis | İstanbul Yol Yardım","description":"Pendik, Sabiha Gökçen, Kurtköy ve Kaynarca çevresinde yerinde akü desteği, güvenli çekici ve 7/24 açık tamirhane hizmeti: 0546 661 82 42.","inLanguage":"tr-TR","isPartOf":{"@id":"https://istanbulacilyolyardim.com/#website"},"about":{"@id":"https://istanbulacilyolyardim.com/#business"},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".hero-lead",".prose-article h2",".faq-ans"]}}]}</script>
 </head>
 <body data-theme="modern-bento">
 
@@ -72,7 +81,7 @@
       <img src="/images/logo.svg" alt="İstanbul Yol Yardım Logo" class="brand-logo" width="40" height="40">
       <div class="brand-text">
         <span class="brand-name">PENDIK YOL YARDIM</span>
-        <span class="brand-sub">7/24 Pendik Yol Yardım &amp; Servis</span>
+        <span class="brand-sub">7/24 Pendik Oto Çekici &amp; Yol Yardım</span>
       </div>
     </a>
     <nav class="main-nav" aria-label="Ana Menü">
@@ -119,9 +128,9 @@
         <h1>Pendik Yol Yardım ve 7/24 Oto Servis</h1>
         <p class="hero-lead">Sabiha Gökçen Havalimanı terminallerinden Kurtköy ve Teknopark İstanbul yerleşkesine, Pendik Marina ile İDO Yalova İskelesinden E-5 Kaynarca hattına kadar Pendik, ulaşım ağlarının birleştiği dev bir bölgedir. Gece uçağından inip otoparkta çalışmayan bir otomobille karşılaşmak ya da feribota yetişirken yolda kalmak kimsenin yaşamak istemeyeceği anlardır. İstanbul Yol Yardım olarak akü ve lastik sorunlarını bulunduğunuz noktada çözüyor, yürümeyen araçları ise gece vardiyalı kendi oto tamirhanemize veya seçtiğiniz servise güvenle ulaştırıyoruz.</p>
         <ul class="hero-points">
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Pendik yerinde akü takviye, lastik ve elektrik desteği</span></li>
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Yürümeyen araçları 7/24 açık tamirhanemize hasarsız çekim</span></li>
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>OBD arıza tespiti ve işlem öncesi şeffaf fiyat onayı</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Pendik 7/24 acil oto çekici ve hasarsız araç kurtarma</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Yerinde akü takviye, elektrik ve hızlı yol yardım desteği</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Dilerseniz 7/24 açık nöbetçi servisimizde aynı gece onarım</span></li>
         </ul>
         <div class="hero-desktop-actions">
           <a href="tel:+905466618242" class="btn-cta-call" data-call-placement="hero_orta_arama_butonu">
@@ -256,7 +265,7 @@
             <h3>Başlıca Hizmetlerimiz</h3>
             <ul class="sidebar-links">
               <li><a href="/hizmetler/gece-acik-oto-tamirhane.html"><span>7/24 Gece Açık Oto Tamirhane</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
-              <li><a href="/hizmetler/arizali-arac-servise-cekim.html"><span>Yoldan Alıp Servise Çekim</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+              <li><a href="/hizmetler/arizali-arac-servise-cekim.html"><span>7/24 Acil Oto Çekici &amp; Servise Çekim</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
               <li><a href="/hizmetler/yerinde-aku-takviye-degisim.html"><span>Yerinde Akü Takviye &amp; Değişim</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
               <li><a href="/hizmetler/motor-hararet-acil-onarim.html"><span>Motor, Hararet &amp; Kayış Onarımı</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
               <li><a href="/hizmetler/oto-elektrik-mars-sarj.html"><span>Oto Elektrik, Marş &amp; Şarj Dinamosu</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
@@ -528,7 +537,7 @@
         <h3>Hizmetlerimiz</h3>
         <ul>
           <li><a href="/hizmetler/gece-acik-oto-tamirhane.html">7/24 Gece Açık Oto Tamirhane</a></li>
-          <li><a href="/hizmetler/arizali-arac-servise-cekim.html">Yoldan Alıp Servise Çekim</a></li>
+          <li><a href="/hizmetler/arizali-arac-servise-cekim.html">7/24 Acil Oto Çekici &amp; Servise Çekim</a></li>
           <li><a href="/hizmetler/yerinde-aku-takviye-degisim.html">Yerinde Akü Takviye &amp; Değişim</a></li>
           <li><a href="/hizmetler/motor-hararet-acil-onarim.html">Motor, Hararet &amp; Kayış Onarımı</a></li>
           <li><a href="/hizmetler/oto-elektrik-mars-sarj.html">Oto Elektrik, Marş &amp; Şarj Dinamosu</a></li>

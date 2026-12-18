@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Çekmeköy Yol Yardım ve Gece Servisi | İstanbul Yol Yardım</title>
-  <meta name="description" content="Çekmeköy, Taşdelen ve Şile Otoyolu hattında yerinde akü, lastik desteği ve gece açık oto tamirhanemize güvenli çekim için 0546 661 82 42.">
+  <title>Çekmeköy 7/24 Oto Çekici &amp; Yol Yardım | İstanbul Yol Yardım</title>
+  <meta name="description" content="Çekmeköy, Taşdelen, Madenler ve Şile Otoyolu hattında 7/24 acil oto çekici ve yol yardım. Aracınızı güvenle çeker, dilerseniz gece açık servisimizde onarırız: 0546 661 82 42.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="google-site-verification" content="Q500FDTjobdJGlszqLCttycecXhphoY6QrFsEDrO2_s">
-  <link rel="canonical" href="https://istanbulacilyolyardim.com/bolgeler/cekmekoy-yol-yardim.html">
-  <link rel="alternate" hreflang="tr" href="https://istanbulacilyolyardim.com/bolgeler/cekmekoy-yol-yardim.html">
-  <link rel="alternate" hreflang="x-default" href="https://istanbulacilyolyardim.com/bolgeler/cekmekoy-yol-yardim.html">
+  <link rel="canonical" href="https://istanbulacilyolyardim.com/bolgeler/cekmekoy-yol-yardim">
+  <link rel="alternate" hreflang="tr" href="https://istanbulacilyolyardim.com/bolgeler/cekmekoy-yol-yardim">
+  <link rel="alternate" hreflang="x-default" href="https://istanbulacilyolyardim.com/bolgeler/cekmekoy-yol-yardim">
   <meta name="theme-color" content="#0F172A">
   <meta name="geo.region" content="TR-34">
   <meta name="geo.placename" content="Çekmeköy, İstanbul">
@@ -17,18 +17,18 @@
   <meta name="ICBM" content="41.0355, 29.1794">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Çekmeköy Yol Yardım ve Gece Servisi | İstanbul Yol Yardım">
-  <meta property="og:description" content="Çekmeköy, Taşdelen ve Şile Otoyolu hattında yerinde akü, lastik desteği ve gece açık oto tamirhanemize güvenli çekim için 0546 661 82 42.">
-  <meta property="og:url" content="https://istanbulacilyolyardim.com/bolgeler/cekmekoy-yol-yardim.html">
+  <meta property="og:title" content="Çekmeköy 7/24 Oto Çekici &amp; Yol Yardım | İstanbul Yol Yardım">
+  <meta property="og:description" content="Çekmeköy, Taşdelen, Madenler ve Şile Otoyolu hattında 7/24 acil oto çekici ve yol yardım. Aracınızı güvenle çeker, dilerseniz gece açık servisimizde onarırız: 0546 661 82 42.">
+  <meta property="og:url" content="https://istanbulacilyolyardim.com/bolgeler/cekmekoy-yol-yardim">
   <meta property="og:image" content="https://istanbulacilyolyardim.com/images/svc-motor-hararet.webp">
   <meta property="og:image:width" content="800">
   <meta property="og:image:height" content="600">
-  <meta property="og:image:alt" content="Çekmeköy Yol Yardım ve Gece Servisi | İstanbul Yol Yardım">
+  <meta property="og:image:alt" content="Çekmeköy 7/24 Oto Çekici &amp; Yol Yardım | İstanbul Yol Yardım">
   <meta property="og:locale" content="tr_TR">
   <meta property="og:site_name" content="İstanbul Yol Yardım">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Çekmeköy Yol Yardım ve Gece Servisi | İstanbul Yol Yardım">
-  <meta name="twitter:description" content="Çekmeköy, Taşdelen ve Şile Otoyolu hattında yerinde akü, lastik desteği ve gece açık oto tamirhanemize güvenli çekim için 0546 661 82 42.">
+  <meta name="twitter:title" content="Çekmeköy 7/24 Oto Çekici &amp; Yol Yardım | İstanbul Yol Yardım">
+  <meta name="twitter:description" content="Çekmeköy, Taşdelen, Madenler ve Şile Otoyolu hattında 7/24 acil oto çekici ve yol yardım. Aracınızı güvenle çeker, dilerseniz gece açık servisimizde onarırız: 0546 661 82 42.">
   <meta name="twitter:image" content="https://istanbulacilyolyardim.com/images/svc-motor-hararet.webp">
 
   <link rel="icon" type="image/svg+xml" href="/images/logo.svg">
@@ -57,11 +57,20 @@
       ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted',
       wait_for_update: 500
     });
+    window.updateConsent = function (granted) {
+      var st = granted ? 'granted' : 'denied';
+      gtag('consent', 'update', { ad_storage: st, ad_user_data: st, ad_personalization: st, analytics_storage: st });
+      try { localStorage.setItem('gp_cookie_consent', st); } catch (e) {}
+    };
+    try {
+      var savedC = localStorage.getItem('gp_cookie_consent');
+      if (savedC === 'granted' || savedC === 'denied') window.updateConsent(savedC === 'granted');
+    } catch (e) {}
     gtag('js', new Date());
     gtag('config', 'G-EXFC5Y2XTR', { anonymize_ip: true });
     gtag('config', 'AW-18637168942');
   </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"Çekmeköy Yol Yardım ve 7/24 Oto Servis","serviceType":"Oto yol yardım, çekici ve 7/24 açık oto tamirhane","description":"Çekmeköy, Taşdelen ve Şile Otoyolu hattında yerinde akü, lastik desteği ve gece açık oto tamirhanemize güvenli çekim için 0546 661 82 42.","url":"https://istanbulacilyolyardim.com/bolgeler/cekmekoy-yol-yardim.html","image":"https://istanbulacilyolyardim.com/images/svc-motor-hararet.webp","areaServed":{"@type":"AdministrativeArea","name":"Çekmeköy, İstanbul"},"provider":{"@id":"https://istanbulacilyolyardim.com/#business"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://istanbulacilyolyardim.com/"},{"@type":"ListItem","position":2,"name":"Hizmet Bölgeleri","item":"https://istanbulacilyolyardim.com/bolgeler/"},{"@type":"ListItem","position":3,"name":"Çekmeköy"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Taşdelen ve Alemdağ tarafında gece saatlerinde lastik değişimi yapıyor musunuz?","acceptedAnswer":{"@type":"Answer","text":"Evet. Stepneniz hazırsa mobil aracımız torklu ekipmanla yerinde montaj yapar; stepne yoksa veya jant eğilmişse aracı lastik onarımının yapılabileceği noktaya ya da kendi açık servisimize çekiyoruz."}},{"@type":"Question","name":"Şile Otoyolu üzerinde hararet yapan aracım gece tamir edilir mi?","acceptedAnswer":{"@type":"Answer","text":"Aracı emniyetli biçimde yükleyip 7/24 çalışan kendi oto tamirhanemize getiriyoruz. Gece vardiyasındaki mekanik ustalarımız soğutma hattını basınç testine alır, OBD kayıtlarını inceler ve fiyat onayınızın ardından onarımı başlatır."}},{"@type":"Question","name":"Nişantepe veya Reşadiye sitelerindeki kapalı garajdan çekim mümkün mü?","acceptedAnswer":{"@type":"Answer","text":"Kapalı garaj tavan yüksekliği ve rampa açısı telefonda öğrenilir. Önce yerinde akü veya elektrik müdahalesiyle aracı kendi yürürüne getirmeye çalışırız; şartlar gerektirirse uygun alçak profilli ekipmanla güvenli çıkış sağlanır."}},{"@type":"Question","name":"Çekmeköy sınırından alınan aracı başka bir ilçedeki ustama götürebilir misiniz?","acceptedAnswer":{"@type":"Answer","text":"Elbette. Kendi 7/24 açık tamirhanemiz bir zorunluluk değil, gece beklememek isteyenler için sunduğumuz seçenektir. İstediğiniz yetkili servise, özel tamirciye veya ev adresinize teslimat yapıyoruz."}},{"@type":"Question","name":"Çağrı sonrası ulaşım süresini hangi etkenler belirler?","acceptedAnswer":{"@type":"Answer","text":"Şile Otoyolu yoğunluğu, Madenler kavşağındaki trafik akışı ve yağış durumu varış süresini etkiler. Konumunuzu paylaştığınız anda harita üzerinden gerçekçi zaman aralığını açıkça bildiririz."}}]},{"@type":"WebPage","@id":"https://istanbulacilyolyardim.com/bolgeler/cekmekoy-yol-yardim.html#webpage","url":"https://istanbulacilyolyardim.com/bolgeler/cekmekoy-yol-yardim.html","name":"Çekmeköy Yol Yardım ve Gece Servisi | İstanbul Yol Yardım","description":"Çekmeköy, Taşdelen ve Şile Otoyolu hattında yerinde akü, lastik desteği ve gece açık oto tamirhanemize güvenli çekim için 0546 661 82 42.","inLanguage":"tr-TR","isPartOf":{"@id":"https://istanbulacilyolyardim.com/#website"},"about":{"@id":"https://istanbulacilyolyardim.com/#business"},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".hero-lead",".prose-article h2",".faq-ans"]}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"Çekmeköy Yol Yardım ve 7/24 Oto Servis","serviceType":"Oto yol yardım, çekici ve 7/24 açık oto tamirhane","description":"Çekmeköy, Taşdelen, Madenler ve Şile Otoyolu hattında 7/24 acil oto çekici ve yol yardım. Aracınızı güvenle çeker, dilerseniz gece açık servisimizde onarırız: 0546 661 82 42.","url":"https://istanbulacilyolyardim.com/bolgeler/cekmekoy-yol-yardim","image":"https://istanbulacilyolyardim.com/images/svc-motor-hararet.webp","areaServed":{"@type":"AdministrativeArea","name":"Çekmeköy, İstanbul"},"provider":{"@id":"https://istanbulacilyolyardim.com/#business"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://istanbulacilyolyardim.com/"},{"@type":"ListItem","position":2,"name":"Hizmet Bölgeleri","item":"https://istanbulacilyolyardim.com/bolgeler/"},{"@type":"ListItem","position":3,"name":"Çekmeköy"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Taşdelen ve Alemdağ tarafında gece saatlerinde lastik değişimi yapıyor musunuz?","acceptedAnswer":{"@type":"Answer","text":"Evet. Stepneniz hazırsa mobil aracımız torklu ekipmanla yerinde montaj yapar; stepne yoksa veya jant eğilmişse aracı lastik onarımının yapılabileceği noktaya ya da kendi açık servisimize çekiyoruz."}},{"@type":"Question","name":"Şile Otoyolu üzerinde hararet yapan aracım gece tamir edilir mi?","acceptedAnswer":{"@type":"Answer","text":"Aracı emniyetli biçimde yükleyip 7/24 çalışan kendi oto tamirhanemize getiriyoruz. Gece vardiyasındaki mekanik ustalarımız soğutma hattını basınç testine alır, OBD kayıtlarını inceler ve fiyat onayınızın ardından onarımı başlatır."}},{"@type":"Question","name":"Nişantepe veya Reşadiye sitelerindeki kapalı garajdan çekim mümkün mü?","acceptedAnswer":{"@type":"Answer","text":"Kapalı garaj tavan yüksekliği ve rampa açısı telefonda öğrenilir. Önce yerinde akü veya elektrik müdahalesiyle aracı kendi yürürüne getirmeye çalışırız; şartlar gerektirirse uygun alçak profilli ekipmanla güvenli çıkış sağlanır."}},{"@type":"Question","name":"Çekmeköy sınırından alınan aracı başka bir ilçedeki ustama götürebilir misiniz?","acceptedAnswer":{"@type":"Answer","text":"Elbette. Kendi 7/24 açık tamirhanemiz bir zorunluluk değil, gece beklememek isteyenler için sunduğumuz seçenektir. İstediğiniz yetkili servise, özel tamirciye veya ev adresinize teslimat yapıyoruz."}},{"@type":"Question","name":"Çağrı sonrası ulaşım süresini hangi etkenler belirler?","acceptedAnswer":{"@type":"Answer","text":"Şile Otoyolu yoğunluğu, Madenler kavşağındaki trafik akışı ve yağış durumu varış süresini etkiler. Konumunuzu paylaştığınız anda harita üzerinden gerçekçi zaman aralığını açıkça bildiririz."}}]},{"@type":"WebPage","@id":"https://istanbulacilyolyardim.com/bolgeler/cekmekoy-yol-yardim#webpage","url":"https://istanbulacilyolyardim.com/bolgeler/cekmekoy-yol-yardim","name":"Çekmeköy 7/24 Oto Çekici & Yol Yardım | İstanbul Yol Yardım","description":"Çekmeköy, Taşdelen, Madenler ve Şile Otoyolu hattında 7/24 acil oto çekici ve yol yardım. Aracınızı güvenle çeker, dilerseniz gece açık servisimizde onarırız: 0546 661 82 42.","inLanguage":"tr-TR","isPartOf":{"@id":"https://istanbulacilyolyardim.com/#website"},"about":{"@id":"https://istanbulacilyolyardim.com/#business"},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".hero-lead",".prose-article h2",".faq-ans"]}}]}</script>
 </head>
 <body data-theme="modern-bento">
 
@@ -72,7 +81,7 @@
       <img src="/images/logo.svg" alt="İstanbul Yol Yardım Logo" class="brand-logo" width="40" height="40">
       <div class="brand-text">
         <span class="brand-name">ÇEKMEKÖY YOL YARDIM</span>
-        <span class="brand-sub">7/24 Çekmeköy Yol Yardım &amp; Servis</span>
+        <span class="brand-sub">7/24 Çekmeköy Oto Çekici &amp; Yol Yardım</span>
       </div>
     </a>
     <nav class="main-nav" aria-label="Ana Menü">
@@ -116,12 +125,12 @@
     <div class="container hero-grid">
       <div class="hero-copy">
         <nav class="breadcrumb" aria-label="Sayfa Konumu"><a href="/">Ana Sayfa</a><span class="bc-sep" aria-hidden="true">/</span><a href="/bolgeler/">Hizmet Bölgeleri</a><span class="bc-sep" aria-hidden="true">/</span><span class="bc-current" aria-current="page">Çekmeköy</span></nav>
-        <h1>Çekmeköy Yol Yardım ve 7/24 Oto Servis</h1>
+        <h1>Çekmeköy 7/24 Oto Çekici &amp; Yol Yardım</h1>
         <p class="hero-lead">Orman kuşağı ile Şile Otoyolu aksı arasına yayılan Çekmeköy coğrafyası, sabahları nemli ve serin iklim koşulları ile akşamları yoğunlaşan Madenler kavşağı trafiğini bir arada yaşatır. İstanbul Yol Yardım olarak 0546 661 82 42 hattından gelen çağrılarda önce yerinde müdahale ihtimalini değerlendiriyor, yürüyemeyen araçları ise gece de kapıları açık kendi oto tamirhanemize veya talep ettiğiniz başka bir adrese güvenle taşıyoruz.</p>
         <ul class="hero-points">
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Çekmeköy yerinde akü takviye, lastik ve elektrik desteği</span></li>
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Yürümeyen araçları 7/24 açık tamirhanemize hasarsız çekim</span></li>
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>OBD arıza tespiti ve işlem öncesi şeffaf fiyat onayı</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Çekmeköy 7/24 acil oto çekici ve hasarsız araç kurtarma</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Yerinde akü takviye, elektrik ve hızlı yol yardım desteği</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Dilerseniz 7/24 açık nöbetçi servisimizde aynı gece onarım</span></li>
         </ul>
         <div class="hero-desktop-actions">
           <a href="tel:+905466618242" class="btn-cta-call" data-call-placement="hero_orta_arama_butonu">
@@ -256,7 +265,7 @@
             <h3>Başlıca Hizmetlerimiz</h3>
             <ul class="sidebar-links">
               <li><a href="/hizmetler/gece-acik-oto-tamirhane.html"><span>7/24 Gece Açık Oto Tamirhane</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
-              <li><a href="/hizmetler/arizali-arac-servise-cekim.html"><span>Yoldan Alıp Servise Çekim</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+              <li><a href="/hizmetler/arizali-arac-servise-cekim.html"><span>7/24 Acil Oto Çekici &amp; Servise Çekim</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
               <li><a href="/hizmetler/yerinde-aku-takviye-degisim.html"><span>Yerinde Akü Takviye &amp; Değişim</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
               <li><a href="/hizmetler/motor-hararet-acil-onarim.html"><span>Motor, Hararet &amp; Kayış Onarımı</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
               <li><a href="/hizmetler/oto-elektrik-mars-sarj.html"><span>Oto Elektrik, Marş &amp; Şarj Dinamosu</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
@@ -528,7 +537,7 @@
         <h3>Hizmetlerimiz</h3>
         <ul>
           <li><a href="/hizmetler/gece-acik-oto-tamirhane.html">7/24 Gece Açık Oto Tamirhane</a></li>
-          <li><a href="/hizmetler/arizali-arac-servise-cekim.html">Yoldan Alıp Servise Çekim</a></li>
+          <li><a href="/hizmetler/arizali-arac-servise-cekim.html">7/24 Acil Oto Çekici &amp; Servise Çekim</a></li>
           <li><a href="/hizmetler/yerinde-aku-takviye-degisim.html">Yerinde Akü Takviye &amp; Değişim</a></li>
           <li><a href="/hizmetler/motor-hararet-acil-onarim.html">Motor, Hararet &amp; Kayış Onarımı</a></li>
           <li><a href="/hizmetler/oto-elektrik-mars-sarj.html">Oto Elektrik, Marş &amp; Şarj Dinamosu</a></li>

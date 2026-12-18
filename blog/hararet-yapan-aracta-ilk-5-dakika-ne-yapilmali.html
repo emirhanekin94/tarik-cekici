@@ -7,9 +7,9 @@
   <meta name="description" content="Hararet ibresi 90 dereceyi geçtiğinde conta yakmadan aracı nasıl durdurmalısınız? Motor soğutma, genleşme kapağı ve çekim güvenlik rehberi.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="google-site-verification" content="Q500FDTjobdJGlszqLCttycecXhphoY6QrFsEDrO2_s">
-  <link rel="canonical" href="https://istanbulacilyolyardim.com/blog/hararet-yapan-aracta-ilk-5-dakika-ne-yapilmali.html">
-  <link rel="alternate" hreflang="tr" href="https://istanbulacilyolyardim.com/blog/hararet-yapan-aracta-ilk-5-dakika-ne-yapilmali.html">
-  <link rel="alternate" hreflang="x-default" href="https://istanbulacilyolyardim.com/blog/hararet-yapan-aracta-ilk-5-dakika-ne-yapilmali.html">
+  <link rel="canonical" href="https://istanbulacilyolyardim.com/blog/hararet-yapan-aracta-ilk-5-dakika-ne-yapilmali">
+  <link rel="alternate" hreflang="tr" href="https://istanbulacilyolyardim.com/blog/hararet-yapan-aracta-ilk-5-dakika-ne-yapilmali">
+  <link rel="alternate" hreflang="x-default" href="https://istanbulacilyolyardim.com/blog/hararet-yapan-aracta-ilk-5-dakika-ne-yapilmali">
   <meta name="theme-color" content="#0F172A">
   <meta name="geo.region" content="TR-34">
   <meta name="geo.placename" content="İstanbul, İstanbul">
@@ -19,7 +19,7 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Hararet Yapan Araçta İlk 5 Dakikada Ne Yapılmalı?">
   <meta property="og:description" content="Hararet ibresi 90 dereceyi geçtiğinde conta yakmadan aracı nasıl durdurmalısınız? Motor soğutma, genleşme kapağı ve çekim güvenlik rehberi.">
-  <meta property="og:url" content="https://istanbulacilyolyardim.com/blog/hararet-yapan-aracta-ilk-5-dakika-ne-yapilmali.html">
+  <meta property="og:url" content="https://istanbulacilyolyardim.com/blog/hararet-yapan-aracta-ilk-5-dakika-ne-yapilmali">
   <meta property="og:image" content="https://istanbulacilyolyardim.com/images/blog-hararet.webp">
   <meta property="og:image:width" content="800">
   <meta property="og:image:height" content="600">
@@ -57,11 +57,20 @@
       ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted',
       wait_for_update: 500
     });
+    window.updateConsent = function (granted) {
+      var st = granted ? 'granted' : 'denied';
+      gtag('consent', 'update', { ad_storage: st, ad_user_data: st, ad_personalization: st, analytics_storage: st });
+      try { localStorage.setItem('gp_cookie_consent', st); } catch (e) {}
+    };
+    try {
+      var savedC = localStorage.getItem('gp_cookie_consent');
+      if (savedC === 'granted' || savedC === 'denied') window.updateConsent(savedC === 'granted');
+    } catch (e) {}
     gtag('js', new Date());
     gtag('config', 'G-EXFC5Y2XTR', { anonymize_ip: true });
     gtag('config', 'AW-18637168942');
   </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Hararet Yapan Araçta İlk 5 Dakikada Yapılması Gerekenler","description":"Hararet ibresi 90 dereceyi geçtiğinde conta yakmadan aracı nasıl durdurmalısınız? Motor soğutma, genleşme kapağı ve çekim güvenlik rehberi.","image":"https://istanbulacilyolyardim.com/images/blog-hararet.webp","datePublished":"2026-04-08","dateModified":"2026-04-08","author":{"@id":"https://istanbulacilyolyardim.com/#business"},"publisher":{"@id":"https://istanbulacilyolyardim.com/#business"},"mainEntityOfPage":"https://istanbulacilyolyardim.com/blog/hararet-yapan-aracta-ilk-5-dakika-ne-yapilmali.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://istanbulacilyolyardim.com/"},{"@type":"ListItem","position":2,"name":"Sürücü Rehberi","item":"https://istanbulacilyolyardim.com/blog/"},{"@type":"ListItem","position":3,"name":"Hararet Yapan Araçta İlk 5 Dakikada Yapılması Gerekenler"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hararet yaptıktan sonra araç soğuyunca su ekleyip eve kadar gidebilir miyim?","acceptedAnswer":{"@type":"Answer","text":"Eğer su kaçağı yoksa ve arıza yalnızca geçici fan sıkışmasıysa bile neden bilinmeden yola çıkmak büyük risktir. Kaçak olan bir sistemde su dakikalar içinde boşalır ve ikinci hararette conta yanması neredeyse kesindir."}},{"@type":"Question","name":"Antifriz yerine acil durumda çeşme suyu koymak motora zarar verir mi?","acceptedAnswer":{"@type":"Answer","text":"Acil durumda soğuk motora kısa süreli saf su eklenmesi motoru anında bozmaz ancak çeşme suyundaki kireç ve antifrizsiz düşük kaynama noktası kısa sürede paslanma ve yeniden hararet yaratır; serviste sistem tamamen boşaltılıp uygun antifrizle yenilenmelidir."}},{"@type":"Question","name":"Hararet göstergesi dijital olan ve ibresi bulunmayan araçlarda durumu nasıl anlarım?","acceptedAnswer":{"@type":"Answer","text":"İbresiz araçlarda soğutma suyu tehlikeli eşiğe yaklaştığında mavi/sarı ön uyarı yerine kırmızı termometre simgesi ve sesli ikaz devreye girer. Bu uyarı yanar yanmaz klasik ibreli araçtaki 110 derece eşiği aşılmış kabul edilmelidir."}},{"@type":"Question","name":"Hararet yapan aracım gece serviste aynı gece onarılabilir mi?","acceptedAnswer":{"@type":"Answer","text":"Hortum, termostat, genleşme kabı, V kayışı veya fan müşürü kaynaklı hararetlerin büyük kısmı conta hasarı oluşmadıysa nöbetçi atölyemizde aynı gece onarılıp teslim edilir."}}]},{"@type":"WebPage","@id":"https://istanbulacilyolyardim.com/blog/hararet-yapan-aracta-ilk-5-dakika-ne-yapilmali.html#webpage","url":"https://istanbulacilyolyardim.com/blog/hararet-yapan-aracta-ilk-5-dakika-ne-yapilmali.html","name":"Hararet Yapan Araçta İlk 5 Dakikada Ne Yapılmalı?","description":"Hararet ibresi 90 dereceyi geçtiğinde conta yakmadan aracı nasıl durdurmalısınız? Motor soğutma, genleşme kapağı ve çekim güvenlik rehberi.","inLanguage":"tr-TR","isPartOf":{"@id":"https://istanbulacilyolyardim.com/#website"},"about":{"@id":"https://istanbulacilyolyardim.com/#business"},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".hero-lead",".prose-article h2",".faq-ans"]}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Hararet Yapan Araçta İlk 5 Dakikada Yapılması Gerekenler","description":"Hararet ibresi 90 dereceyi geçtiğinde conta yakmadan aracı nasıl durdurmalısınız? Motor soğutma, genleşme kapağı ve çekim güvenlik rehberi.","image":"https://istanbulacilyolyardim.com/images/blog-hararet.webp","datePublished":"2026-04-08","dateModified":"2026-04-08","author":{"@id":"https://istanbulacilyolyardim.com/#business"},"publisher":{"@id":"https://istanbulacilyolyardim.com/#business"},"mainEntityOfPage":"https://istanbulacilyolyardim.com/blog/hararet-yapan-aracta-ilk-5-dakika-ne-yapilmali"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://istanbulacilyolyardim.com/"},{"@type":"ListItem","position":2,"name":"Sürücü Rehberi","item":"https://istanbulacilyolyardim.com/blog/"},{"@type":"ListItem","position":3,"name":"Hararet Yapan Araçta İlk 5 Dakikada Yapılması Gerekenler"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hararet yaptıktan sonra araç soğuyunca su ekleyip eve kadar gidebilir miyim?","acceptedAnswer":{"@type":"Answer","text":"Eğer su kaçağı yoksa ve arıza yalnızca geçici fan sıkışmasıysa bile neden bilinmeden yola çıkmak büyük risktir. Kaçak olan bir sistemde su dakikalar içinde boşalır ve ikinci hararette conta yanması neredeyse kesindir."}},{"@type":"Question","name":"Antifriz yerine acil durumda çeşme suyu koymak motora zarar verir mi?","acceptedAnswer":{"@type":"Answer","text":"Acil durumda soğuk motora kısa süreli saf su eklenmesi motoru anında bozmaz ancak çeşme suyundaki kireç ve antifrizsiz düşük kaynama noktası kısa sürede paslanma ve yeniden hararet yaratır; serviste sistem tamamen boşaltılıp uygun antifrizle yenilenmelidir."}},{"@type":"Question","name":"Hararet göstergesi dijital olan ve ibresi bulunmayan araçlarda durumu nasıl anlarım?","acceptedAnswer":{"@type":"Answer","text":"İbresiz araçlarda soğutma suyu tehlikeli eşiğe yaklaştığında mavi/sarı ön uyarı yerine kırmızı termometre simgesi ve sesli ikaz devreye girer. Bu uyarı yanar yanmaz klasik ibreli araçtaki 110 derece eşiği aşılmış kabul edilmelidir."}},{"@type":"Question","name":"Hararet yapan aracım gece serviste aynı gece onarılabilir mi?","acceptedAnswer":{"@type":"Answer","text":"Hortum, termostat, genleşme kabı, V kayışı veya fan müşürü kaynaklı hararetlerin büyük kısmı conta hasarı oluşmadıysa nöbetçi atölyemizde aynı gece onarılıp teslim edilir."}}]},{"@type":"WebPage","@id":"https://istanbulacilyolyardim.com/blog/hararet-yapan-aracta-ilk-5-dakika-ne-yapilmali#webpage","url":"https://istanbulacilyolyardim.com/blog/hararet-yapan-aracta-ilk-5-dakika-ne-yapilmali","name":"Hararet Yapan Araçta İlk 5 Dakikada Ne Yapılmalı?","description":"Hararet ibresi 90 dereceyi geçtiğinde conta yakmadan aracı nasıl durdurmalısınız? Motor soğutma, genleşme kapağı ve çekim güvenlik rehberi.","inLanguage":"tr-TR","isPartOf":{"@id":"https://istanbulacilyolyardim.com/#website"},"about":{"@id":"https://istanbulacilyolyardim.com/#business"},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".hero-lead",".prose-article h2",".faq-ans"]}}]}</script>
 </head>
 <body data-theme="modern-bento">
 
@@ -354,7 +363,7 @@
         <h3>Hizmetlerimiz</h3>
         <ul>
           <li><a href="/hizmetler/gece-acik-oto-tamirhane.html">7/24 Gece Açık Oto Tamirhane</a></li>
-          <li><a href="/hizmetler/arizali-arac-servise-cekim.html">Yoldan Alıp Servise Çekim</a></li>
+          <li><a href="/hizmetler/arizali-arac-servise-cekim.html">7/24 Acil Oto Çekici &amp; Servise Çekim</a></li>
           <li><a href="/hizmetler/yerinde-aku-takviye-degisim.html">Yerinde Akü Takviye &amp; Değişim</a></li>
           <li><a href="/hizmetler/motor-hararet-acil-onarim.html">Motor, Hararet &amp; Kayış Onarımı</a></li>
           <li><a href="/hizmetler/oto-elektrik-mars-sarj.html">Oto Elektrik, Marş &amp; Şarj Dinamosu</a></li>

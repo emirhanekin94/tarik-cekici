@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kadıköy Yol Yardım ve 7/24 Açık Servis | İstanbul Yol Yardım</title>
-  <meta name="description" content="Kadıköy genelinde yerinde akü, lastik desteği ve yürüyemeyen araçlar için 7/24 açık tamirhanemize güvenli çekici hizmeti. Hemen 0546 661 82 42.">
+  <title>Kadıköy 7/24 Oto Çekici &amp; Yol Yardım | İstanbul Yol Yardım</title>
+  <meta name="description" content="Kadıköy, Bağdat Caddesi, Göztepe, Bostancı ve E-5 hattında 7/24 acil oto çekici ve yol yardım. Aracınızı güvenle çeker, dilerseniz 7/24 açık servisimizde onarırız: 0546 661 82 42.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="google-site-verification" content="Q500FDTjobdJGlszqLCttycecXhphoY6QrFsEDrO2_s">
-  <link rel="canonical" href="https://istanbulacilyolyardim.com/bolgeler/kadikoy-yol-yardim.html">
-  <link rel="alternate" hreflang="tr" href="https://istanbulacilyolyardim.com/bolgeler/kadikoy-yol-yardim.html">
-  <link rel="alternate" hreflang="x-default" href="https://istanbulacilyolyardim.com/bolgeler/kadikoy-yol-yardim.html">
+  <link rel="canonical" href="https://istanbulacilyolyardim.com/bolgeler/kadikoy-yol-yardim">
+  <link rel="alternate" hreflang="tr" href="https://istanbulacilyolyardim.com/bolgeler/kadikoy-yol-yardim">
+  <link rel="alternate" hreflang="x-default" href="https://istanbulacilyolyardim.com/bolgeler/kadikoy-yol-yardim">
   <meta name="theme-color" content="#0F172A">
   <meta name="geo.region" content="TR-34">
   <meta name="geo.placename" content="Kadıköy, İstanbul">
@@ -17,18 +17,18 @@
   <meta name="ICBM" content="40.9909, 29.0293">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Kadıköy Yol Yardım ve 7/24 Açık Servis | İstanbul Yol Yardım">
-  <meta property="og:description" content="Kadıköy genelinde yerinde akü, lastik desteği ve yürüyemeyen araçlar için 7/24 açık tamirhanemize güvenli çekici hizmeti. Hemen 0546 661 82 42.">
-  <meta property="og:url" content="https://istanbulacilyolyardim.com/bolgeler/kadikoy-yol-yardim.html">
+  <meta property="og:title" content="Kadıköy 7/24 Oto Çekici &amp; Yol Yardım | İstanbul Yol Yardım">
+  <meta property="og:description" content="Kadıköy, Bağdat Caddesi, Göztepe, Bostancı ve E-5 hattında 7/24 acil oto çekici ve yol yardım. Aracınızı güvenle çeker, dilerseniz 7/24 açık servisimizde onarırız: 0546 661 82 42.">
+  <meta property="og:url" content="https://istanbulacilyolyardim.com/bolgeler/kadikoy-yol-yardim">
   <meta property="og:image" content="https://istanbulacilyolyardim.com/images/blog-otoyol.webp">
   <meta property="og:image:width" content="800">
   <meta property="og:image:height" content="600">
-  <meta property="og:image:alt" content="Kadıköy Yol Yardım ve 7/24 Açık Servis | İstanbul Yol Yardım">
+  <meta property="og:image:alt" content="Kadıköy 7/24 Oto Çekici &amp; Yol Yardım | İstanbul Yol Yardım">
   <meta property="og:locale" content="tr_TR">
   <meta property="og:site_name" content="İstanbul Yol Yardım">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Kadıköy Yol Yardım ve 7/24 Açık Servis | İstanbul Yol Yardım">
-  <meta name="twitter:description" content="Kadıköy genelinde yerinde akü, lastik desteği ve yürüyemeyen araçlar için 7/24 açık tamirhanemize güvenli çekici hizmeti. Hemen 0546 661 82 42.">
+  <meta name="twitter:title" content="Kadıköy 7/24 Oto Çekici &amp; Yol Yardım | İstanbul Yol Yardım">
+  <meta name="twitter:description" content="Kadıköy, Bağdat Caddesi, Göztepe, Bostancı ve E-5 hattında 7/24 acil oto çekici ve yol yardım. Aracınızı güvenle çeker, dilerseniz 7/24 açık servisimizde onarırız: 0546 661 82 42.">
   <meta name="twitter:image" content="https://istanbulacilyolyardim.com/images/blog-otoyol.webp">
 
   <link rel="icon" type="image/svg+xml" href="/images/logo.svg">
@@ -57,11 +57,20 @@
       ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted',
       wait_for_update: 500
     });
+    window.updateConsent = function (granted) {
+      var st = granted ? 'granted' : 'denied';
+      gtag('consent', 'update', { ad_storage: st, ad_user_data: st, ad_personalization: st, analytics_storage: st });
+      try { localStorage.setItem('gp_cookie_consent', st); } catch (e) {}
+    };
+    try {
+      var savedC = localStorage.getItem('gp_cookie_consent');
+      if (savedC === 'granted' || savedC === 'denied') window.updateConsent(savedC === 'granted');
+    } catch (e) {}
     gtag('js', new Date());
     gtag('config', 'G-EXFC5Y2XTR', { anonymize_ip: true });
     gtag('config', 'AW-18637168942');
   </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"Kadıköy Yol Yardım ve 7/24 Oto Servis","serviceType":"Oto yol yardım, çekici ve 7/24 açık oto tamirhane","description":"Kadıköy genelinde yerinde akü, lastik desteği ve yürüyemeyen araçlar için 7/24 açık tamirhanemize güvenli çekici hizmeti. Hemen 0546 661 82 42.","url":"https://istanbulacilyolyardim.com/bolgeler/kadikoy-yol-yardim.html","image":"https://istanbulacilyolyardim.com/images/blog-otoyol.webp","areaServed":{"@type":"AdministrativeArea","name":"Kadıköy, İstanbul"},"provider":{"@id":"https://istanbulacilyolyardim.com/#business"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://istanbulacilyolyardim.com/"},{"@type":"ListItem","position":2,"name":"Hizmet Bölgeleri","item":"https://istanbulacilyolyardim.com/bolgeler/"},{"@type":"ListItem","position":3,"name":"Kadıköy"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Bağdat Caddesi üzerinde gece geç saatte aküm biterse çekici çağırmam şart mı?","acceptedAnswer":{"@type":"Answer","text":"Hayır, öncelikle mobil yol yardım ekibimiz yanınıza gelerek akü ve şarj sistemini test eder. Sorun yalnızca boşalmış veya ömrünü doldurmuş bir aküden kaynaklanıyorsa aracınız çekilmeden yerinde takviye veya değişim yapılır."}},{"@type":"Question","name":"Fikirtepe veya Kozyatağı kapalı otoparkındaki alçak tavanlı katlardan araç çıkarabiliyor musunuz?","acceptedAnswer":{"@type":"Answer","text":"Otopark giriş yüksekliğini telefon görüşmesinde paylaşırsanız buna uygun alçak profilli kurtarma ekipmanıyla yönlendirme yapıyoruz. Araç yürüyemez durumdaysa özel tekerlek kızaklarıyla rampadan güvenli alana çıkarılıp platforma alınır."}},{"@type":"Question","name":"Gece yarısı Bostancı sahilde hararet yapan aracımı hemen tamir ettirebilir miyim?","acceptedAnswer":{"@type":"Answer","text":"Evet. Aracınızı çekiciyle 7/24 açık kendi oto tamirhanemize getiriyoruz. Gece ustalarımız soğutma hortumu, termostat veya radyatör kaynağını tespit edip size fiyat bilgisini ilettikten sonra onayınızla onarıma başlar."}},{"@type":"Question","name":"Kadıköy içinden alınan araç mutlaka sizin tamirhanenize mi götürülür?","acceptedAnswer":{"@type":"Answer","text":"Kesinlikle zorunlu değildir. Karar tamamen araç sahibine aittir; dilerseniz gece açık atölyemizde hemen tamir sürecini başlatabilir, dilerseniz Bostancı sanayideki kendi ustanıza, yetkili bayiye ya da evinizin otoparkına sevk ettirebilirsiniz."}},{"@type":"Question","name":"Otomatik vitesli aracım Moda tarafında P konumunda kilitlendi, şanzımana zarar vermeden taşınır mı?","acceptedAnswer":{"@type":"Answer","text":"Kilitli şanzımanlı araçları asla sürükleyerek çekmiyoruz. Vites kilidi manuel tahliye edilemiyorsa dört tekerleğe uyumlu aparatlar yerleştirilerek kayar kasaya alınır ve aktarma organları korunur."}}]},{"@type":"WebPage","@id":"https://istanbulacilyolyardim.com/bolgeler/kadikoy-yol-yardim.html#webpage","url":"https://istanbulacilyolyardim.com/bolgeler/kadikoy-yol-yardim.html","name":"Kadıköy Yol Yardım ve 7/24 Açık Servis | İstanbul Yol Yardım","description":"Kadıköy genelinde yerinde akü, lastik desteği ve yürüyemeyen araçlar için 7/24 açık tamirhanemize güvenli çekici hizmeti. Hemen 0546 661 82 42.","inLanguage":"tr-TR","isPartOf":{"@id":"https://istanbulacilyolyardim.com/#website"},"about":{"@id":"https://istanbulacilyolyardim.com/#business"},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".hero-lead",".prose-article h2",".faq-ans"]}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"Kadıköy Yol Yardım ve 7/24 Oto Servis","serviceType":"Oto yol yardım, çekici ve 7/24 açık oto tamirhane","description":"Kadıköy, Bağdat Caddesi, Göztepe, Bostancı ve E-5 hattında 7/24 acil oto çekici ve yol yardım. Aracınızı güvenle çeker, dilerseniz 7/24 açık servisimizde onarırız: 0546 661 82 42.","url":"https://istanbulacilyolyardim.com/bolgeler/kadikoy-yol-yardim","image":"https://istanbulacilyolyardim.com/images/blog-otoyol.webp","areaServed":{"@type":"AdministrativeArea","name":"Kadıköy, İstanbul"},"provider":{"@id":"https://istanbulacilyolyardim.com/#business"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://istanbulacilyolyardim.com/"},{"@type":"ListItem","position":2,"name":"Hizmet Bölgeleri","item":"https://istanbulacilyolyardim.com/bolgeler/"},{"@type":"ListItem","position":3,"name":"Kadıköy"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Bağdat Caddesi üzerinde gece geç saatte aküm biterse çekici çağırmam şart mı?","acceptedAnswer":{"@type":"Answer","text":"Hayır, öncelikle mobil yol yardım ekibimiz yanınıza gelerek akü ve şarj sistemini test eder. Sorun yalnızca boşalmış veya ömrünü doldurmuş bir aküden kaynaklanıyorsa aracınız çekilmeden yerinde takviye veya değişim yapılır."}},{"@type":"Question","name":"Fikirtepe veya Kozyatağı kapalı otoparkındaki alçak tavanlı katlardan araç çıkarabiliyor musunuz?","acceptedAnswer":{"@type":"Answer","text":"Otopark giriş yüksekliğini telefon görüşmesinde paylaşırsanız buna uygun alçak profilli kurtarma ekipmanıyla yönlendirme yapıyoruz. Araç yürüyemez durumdaysa özel tekerlek kızaklarıyla rampadan güvenli alana çıkarılıp platforma alınır."}},{"@type":"Question","name":"Gece yarısı Bostancı sahilde hararet yapan aracımı hemen tamir ettirebilir miyim?","acceptedAnswer":{"@type":"Answer","text":"Evet. Aracınızı çekiciyle 7/24 açık kendi oto tamirhanemize getiriyoruz. Gece ustalarımız soğutma hortumu, termostat veya radyatör kaynağını tespit edip size fiyat bilgisini ilettikten sonra onayınızla onarıma başlar."}},{"@type":"Question","name":"Kadıköy içinden alınan araç mutlaka sizin tamirhanenize mi götürülür?","acceptedAnswer":{"@type":"Answer","text":"Kesinlikle zorunlu değildir. Karar tamamen araç sahibine aittir; dilerseniz gece açık atölyemizde hemen tamir sürecini başlatabilir, dilerseniz Bostancı sanayideki kendi ustanıza, yetkili bayiye ya da evinizin otoparkına sevk ettirebilirsiniz."}},{"@type":"Question","name":"Otomatik vitesli aracım Moda tarafında P konumunda kilitlendi, şanzımana zarar vermeden taşınır mı?","acceptedAnswer":{"@type":"Answer","text":"Kilitli şanzımanlı araçları asla sürükleyerek çekmiyoruz. Vites kilidi manuel tahliye edilemiyorsa dört tekerleğe uyumlu aparatlar yerleştirilerek kayar kasaya alınır ve aktarma organları korunur."}}]},{"@type":"WebPage","@id":"https://istanbulacilyolyardim.com/bolgeler/kadikoy-yol-yardim#webpage","url":"https://istanbulacilyolyardim.com/bolgeler/kadikoy-yol-yardim","name":"Kadıköy 7/24 Oto Çekici & Yol Yardım | İstanbul Yol Yardım","description":"Kadıköy, Bağdat Caddesi, Göztepe, Bostancı ve E-5 hattında 7/24 acil oto çekici ve yol yardım. Aracınızı güvenle çeker, dilerseniz 7/24 açık servisimizde onarırız: 0546 661 82 42.","inLanguage":"tr-TR","isPartOf":{"@id":"https://istanbulacilyolyardim.com/#website"},"about":{"@id":"https://istanbulacilyolyardim.com/#business"},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".hero-lead",".prose-article h2",".faq-ans"]}}]}</script>
 </head>
 <body data-theme="modern-bento">
 
@@ -72,7 +81,7 @@
       <img src="/images/logo.svg" alt="İstanbul Yol Yardım Logo" class="brand-logo" width="40" height="40">
       <div class="brand-text">
         <span class="brand-name">KADIKÖY YOL YARDIM</span>
-        <span class="brand-sub">7/24 Kadıköy Yol Yardım &amp; Servis</span>
+        <span class="brand-sub">7/24 Kadıköy Oto Çekici &amp; Yol Yardım</span>
       </div>
     </a>
     <nav class="main-nav" aria-label="Ana Menü">
@@ -116,12 +125,12 @@
     <div class="container hero-grid">
       <div class="hero-copy">
         <nav class="breadcrumb" aria-label="Sayfa Konumu"><a href="/">Ana Sayfa</a><span class="bc-sep" aria-hidden="true">/</span><a href="/bolgeler/">Hizmet Bölgeleri</a><span class="bc-sep" aria-hidden="true">/</span><span class="bc-current" aria-current="page">Kadıköy</span></nav>
-        <h1>Kadıköy Yol Yardım ve 7/24 Oto Servis</h1>
+        <h1>Kadıköy 7/24 Oto Çekici &amp; Yol Yardım</h1>
         <p class="hero-lead">Bağdat Caddesi akşam trafiğinden Fikirtepe rezidans garajlarına, Moda dar sokaklarından E-5 Göztepe bağlantı kollarına kadar Kadıköy trafiğinde arıza yaşamak zaman kaybına dönüşebilir. İstanbul Yol Yardım olarak yalnızca araç taşıyan klasik bir çekici düzeni yürütmüyoruz; akü, lastik ve basit elektrik aksaklıklarını bulunduğunuz noktada çözüyor, yürüyemeyecek durumdaki otomobilleri ise gece yarısında dahi ustalarının çalıştığı kendi 7/24 açık oto tamirhanemize ya da dilediğiniz adrese emniyetle taşıyoruz.</p>
         <ul class="hero-points">
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Kadıköy yerinde akü takviye, lastik ve elektrik desteği</span></li>
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Yürümeyen araçları 7/24 açık tamirhanemize hasarsız çekim</span></li>
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>OBD arıza tespiti ve işlem öncesi şeffaf fiyat onayı</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Kadıköy 7/24 acil oto çekici ve hasarsız araç kurtarma</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Yerinde akü takviye, elektrik ve hızlı yol yardım desteği</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Dilerseniz 7/24 açık nöbetçi servisimizde aynı gece onarım</span></li>
         </ul>
         <div class="hero-desktop-actions">
           <a href="tel:+905466618242" class="btn-cta-call" data-call-placement="hero_orta_arama_butonu">
@@ -256,7 +265,7 @@
             <h3>Başlıca Hizmetlerimiz</h3>
             <ul class="sidebar-links">
               <li><a href="/hizmetler/gece-acik-oto-tamirhane.html"><span>7/24 Gece Açık Oto Tamirhane</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
-              <li><a href="/hizmetler/arizali-arac-servise-cekim.html"><span>Yoldan Alıp Servise Çekim</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+              <li><a href="/hizmetler/arizali-arac-servise-cekim.html"><span>7/24 Acil Oto Çekici &amp; Servise Çekim</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
               <li><a href="/hizmetler/yerinde-aku-takviye-degisim.html"><span>Yerinde Akü Takviye &amp; Değişim</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
               <li><a href="/hizmetler/motor-hararet-acil-onarim.html"><span>Motor, Hararet &amp; Kayış Onarımı</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
               <li><a href="/hizmetler/oto-elektrik-mars-sarj.html"><span>Oto Elektrik, Marş &amp; Şarj Dinamosu</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
@@ -528,7 +537,7 @@
         <h3>Hizmetlerimiz</h3>
         <ul>
           <li><a href="/hizmetler/gece-acik-oto-tamirhane.html">7/24 Gece Açık Oto Tamirhane</a></li>
-          <li><a href="/hizmetler/arizali-arac-servise-cekim.html">Yoldan Alıp Servise Çekim</a></li>
+          <li><a href="/hizmetler/arizali-arac-servise-cekim.html">7/24 Acil Oto Çekici &amp; Servise Çekim</a></li>
           <li><a href="/hizmetler/yerinde-aku-takviye-degisim.html">Yerinde Akü Takviye &amp; Değişim</a></li>
           <li><a href="/hizmetler/motor-hararet-acil-onarim.html">Motor, Hararet &amp; Kayış Onarımı</a></li>
           <li><a href="/hizmetler/oto-elektrik-mars-sarj.html">Oto Elektrik, Marş &amp; Şarj Dinamosu</a></li>

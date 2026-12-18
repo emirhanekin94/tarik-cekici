@@ -10,9 +10,9 @@ module.exports = [
     heroAlt: 'Çekmeköy Şile Otoyolu hattında motor hararet kontrolü ve gece yol yardım desteği',
     lat: 41.0355,
     lng: 29.1794,
-    metaTitle: 'Çekmeköy Yol Yardım ve Gece Servisi | İstanbul Yol Yardım',
-    metaDesc: 'Çekmeköy, Taşdelen ve Şile Otoyolu hattında yerinde akü, lastik desteği ve gece açık oto tamirhanemize güvenli çekim için 0546 661 82 42.',
-    h1: 'Çekmeköy Yol Yardım ve 7/24 Oto Servis',
+    metaTitle: 'Çekmeköy 7/24 Oto Çekici & Yol Yardım | İstanbul Yol Yardım',
+    metaDesc: 'Çekmeköy, Taşdelen, Madenler ve Şile Otoyolu hattında 7/24 acil oto çekici ve yol yardım. Aracınızı güvenle çeker, dilerseniz gece açık servisimizde onarırız: 0546 661 82 42.',
+    h1: 'Çekmeköy 7/24 Oto Çekici & Yol Yardım',
     lead: 'Orman kuşağı ile Şile Otoyolu aksı arasına yayılan Çekmeköy coğrafyası, sabahları nemli ve serin iklim koşulları ile akşamları yoğunlaşan Madenler kavşağı trafiğini bir arada yaşatır. İstanbul Yol Yardım olarak 0546 661 82 42 hattından gelen çağrılarda önce yerinde müdahale ihtimalini değerlendiriyor, yürüyemeyen araçları ise gece de kapıları açık kendi oto tamirhanemize veya talep ettiğiniz başka bir adrese güvenle taşıyoruz.',
     sections: [
       {

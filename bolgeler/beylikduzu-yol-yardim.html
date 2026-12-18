@@ -7,9 +7,9 @@
   <meta name="description" content="Beylikdüzü, E-5 Haramidere rampası, Yakuplu ve Gürpınar hattında mobil yol yardım ve gece açık oto tamirhane hizmeti için 0546 661 82 42.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="google-site-verification" content="Q500FDTjobdJGlszqLCttycecXhphoY6QrFsEDrO2_s">
-  <link rel="canonical" href="https://istanbulacilyolyardim.com/bolgeler/beylikduzu-yol-yardim.html">
-  <link rel="alternate" hreflang="tr" href="https://istanbulacilyolyardim.com/bolgeler/beylikduzu-yol-yardim.html">
-  <link rel="alternate" hreflang="x-default" href="https://istanbulacilyolyardim.com/bolgeler/beylikduzu-yol-yardim.html">
+  <link rel="canonical" href="https://istanbulacilyolyardim.com/bolgeler/beylikduzu-yol-yardim">
+  <link rel="alternate" hreflang="tr" href="https://istanbulacilyolyardim.com/bolgeler/beylikduzu-yol-yardim">
+  <link rel="alternate" hreflang="x-default" href="https://istanbulacilyolyardim.com/bolgeler/beylikduzu-yol-yardim">
   <meta name="theme-color" content="#0F172A">
   <meta name="geo.region" content="TR-34">
   <meta name="geo.placename" content="Beylikdüzü, İstanbul">
@@ -19,7 +19,7 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Beylikdüzü Yol Yardım ve 7/24 Servis | İstanbul Yol Yardım">
   <meta property="og:description" content="Beylikdüzü, E-5 Haramidere rampası, Yakuplu ve Gürpınar hattında mobil yol yardım ve gece açık oto tamirhane hizmeti için 0546 661 82 42.">
-  <meta property="og:url" content="https://istanbulacilyolyardim.com/bolgeler/beylikduzu-yol-yardim.html">
+  <meta property="og:url" content="https://istanbulacilyolyardim.com/bolgeler/beylikduzu-yol-yardim">
   <meta property="og:image" content="https://istanbulacilyolyardim.com/images/gal-avrupa-otoyol.webp">
   <meta property="og:image:width" content="800">
   <meta property="og:image:height" content="600">
@@ -57,11 +57,20 @@
       ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted',
       wait_for_update: 500
     });
+    window.updateConsent = function (granted) {
+      var st = granted ? 'granted' : 'denied';
+      gtag('consent', 'update', { ad_storage: st, ad_user_data: st, ad_personalization: st, analytics_storage: st });
+      try { localStorage.setItem('gp_cookie_consent', st); } catch (e) {}
+    };
+    try {
+      var savedC = localStorage.getItem('gp_cookie_consent');
+      if (savedC === 'granted' || savedC === 'denied') window.updateConsent(savedC === 'granted');
+    } catch (e) {}
     gtag('js', new Date());
     gtag('config', 'G-EXFC5Y2XTR', { anonymize_ip: true });
     gtag('config', 'AW-18637168942');
   </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"Beylikdüzü Yol Yardım ve 7/24 Oto Servis","serviceType":"Oto yol yardım, çekici ve 7/24 açık oto tamirhane","description":"Beylikdüzü, E-5 Haramidere rampası, Yakuplu ve Gürpınar hattında mobil yol yardım ve gece açık oto tamirhane hizmeti için 0546 661 82 42.","url":"https://istanbulacilyolyardim.com/bolgeler/beylikduzu-yol-yardim.html","image":"https://istanbulacilyolyardim.com/images/gal-avrupa-otoyol.webp","areaServed":{"@type":"AdministrativeArea","name":"Beylikdüzü, İstanbul"},"provider":{"@id":"https://istanbulacilyolyardim.com/#business"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://istanbulacilyolyardim.com/"},{"@type":"ListItem","position":2,"name":"Hizmet Bölgeleri","item":"https://istanbulacilyolyardim.com/bolgeler/"},{"@type":"ListItem","position":3,"name":"Beylikdüzü"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Haramidere rampasında hararet yapan aracımı gece tamirhaneye çekiyor musunuz?","acceptedAnswer":{"@type":"Answer","text":"Evet. Aracınızı rampadan emniyetli biçimde yükleyip gece nöbetçi ustaların görev yaptığı kendi 7/24 açık oto tamirhanemize ulaştırıyoruz. Basınç testi ve OBD teşhisi sonrası onayınızla onarım yapılır."}},{"@type":"Question","name":"Adnan Kahveci veya Beykent sitelerinde sabah çalışmayan aracım için akü getiriyor musunuz?","acceptedAnswer":{"@type":"Answer","text":"Evet. Mobil ekibimiz akü ve alternatör ölçümü yapar; batarya ömrünü tamamlamışsa aracınızın teknik değerlerine uygun yeni aküyü yerinde monte eder."}},{"@type":"Question","name":"Yakuplu liman yolunda yarılan lastik için mobil destek nasıl işliyor?","acceptedAnswer":{"@type":"Answer","text":"Aracınızda sağlam stepne varsa torklu ekipmanla yerinde değişim yapıyoruz. Stepne yoksa veya jant hasar görmüşse güvenli kurtarıcıyla lastik/servis noktasına transfer sağlıyoruz."}},{"@type":"Question","name":"Beylikdüzü mesafesinde varış süresi neden sabit dakika olarak verilmiyor?","acceptedAnswer":{"@type":"Answer","text":"E-5 Haramidere ve Avcılar yönündeki anlık trafik yoğunluğu ile hava şartları ulaşım süresini doğrudan etkiler. Yanıltıcı sözler yerine konumunuza göre gerçekçi süreyi telefonda paylaşıyoruz."}},{"@type":"Question","name":"Aracımı Beylikdüzü içindeki yetkili servise bıraktırmak istersem yardımcı olur musunuz?","acceptedAnswer":{"@type":"Answer","text":"Elbette. Kendi 7/24 açık tamirhanemiz dışında istediğiniz herhangi bir yetkili servise, özel tamirciye veya ev adresinize güvenle teslimat yapıyoruz."}}]},{"@type":"WebPage","@id":"https://istanbulacilyolyardim.com/bolgeler/beylikduzu-yol-yardim.html#webpage","url":"https://istanbulacilyolyardim.com/bolgeler/beylikduzu-yol-yardim.html","name":"Beylikdüzü Yol Yardım ve 7/24 Servis | İstanbul Yol Yardım","description":"Beylikdüzü, E-5 Haramidere rampası, Yakuplu ve Gürpınar hattında mobil yol yardım ve gece açık oto tamirhane hizmeti için 0546 661 82 42.","inLanguage":"tr-TR","isPartOf":{"@id":"https://istanbulacilyolyardim.com/#website"},"about":{"@id":"https://istanbulacilyolyardim.com/#business"},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".hero-lead",".prose-article h2",".faq-ans"]}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"Beylikdüzü Yol Yardım ve 7/24 Oto Servis","serviceType":"Oto yol yardım, çekici ve 7/24 açık oto tamirhane","description":"Beylikdüzü, E-5 Haramidere rampası, Yakuplu ve Gürpınar hattında mobil yol yardım ve gece açık oto tamirhane hizmeti için 0546 661 82 42.","url":"https://istanbulacilyolyardim.com/bolgeler/beylikduzu-yol-yardim","image":"https://istanbulacilyolyardim.com/images/gal-avrupa-otoyol.webp","areaServed":{"@type":"AdministrativeArea","name":"Beylikdüzü, İstanbul"},"provider":{"@id":"https://istanbulacilyolyardim.com/#business"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://istanbulacilyolyardim.com/"},{"@type":"ListItem","position":2,"name":"Hizmet Bölgeleri","item":"https://istanbulacilyolyardim.com/bolgeler/"},{"@type":"ListItem","position":3,"name":"Beylikdüzü"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Haramidere rampasında hararet yapan aracımı gece tamirhaneye çekiyor musunuz?","acceptedAnswer":{"@type":"Answer","text":"Evet. Aracınızı rampadan emniyetli biçimde yükleyip gece nöbetçi ustaların görev yaptığı kendi 7/24 açık oto tamirhanemize ulaştırıyoruz. Basınç testi ve OBD teşhisi sonrası onayınızla onarım yapılır."}},{"@type":"Question","name":"Adnan Kahveci veya Beykent sitelerinde sabah çalışmayan aracım için akü getiriyor musunuz?","acceptedAnswer":{"@type":"Answer","text":"Evet. Mobil ekibimiz akü ve alternatör ölçümü yapar; batarya ömrünü tamamlamışsa aracınızın teknik değerlerine uygun yeni aküyü yerinde monte eder."}},{"@type":"Question","name":"Yakuplu liman yolunda yarılan lastik için mobil destek nasıl işliyor?","acceptedAnswer":{"@type":"Answer","text":"Aracınızda sağlam stepne varsa torklu ekipmanla yerinde değişim yapıyoruz. Stepne yoksa veya jant hasar görmüşse güvenli kurtarıcıyla lastik/servis noktasına transfer sağlıyoruz."}},{"@type":"Question","name":"Beylikdüzü mesafesinde varış süresi neden sabit dakika olarak verilmiyor?","acceptedAnswer":{"@type":"Answer","text":"E-5 Haramidere ve Avcılar yönündeki anlık trafik yoğunluğu ile hava şartları ulaşım süresini doğrudan etkiler. Yanıltıcı sözler yerine konumunuza göre gerçekçi süreyi telefonda paylaşıyoruz."}},{"@type":"Question","name":"Aracımı Beylikdüzü içindeki yetkili servise bıraktırmak istersem yardımcı olur musunuz?","acceptedAnswer":{"@type":"Answer","text":"Elbette. Kendi 7/24 açık tamirhanemiz dışında istediğiniz herhangi bir yetkili servise, özel tamirciye veya ev adresinize güvenle teslimat yapıyoruz."}}]},{"@type":"WebPage","@id":"https://istanbulacilyolyardim.com/bolgeler/beylikduzu-yol-yardim#webpage","url":"https://istanbulacilyolyardim.com/bolgeler/beylikduzu-yol-yardim","name":"Beylikdüzü Yol Yardım ve 7/24 Servis | İstanbul Yol Yardım","description":"Beylikdüzü, E-5 Haramidere rampası, Yakuplu ve Gürpınar hattında mobil yol yardım ve gece açık oto tamirhane hizmeti için 0546 661 82 42.","inLanguage":"tr-TR","isPartOf":{"@id":"https://istanbulacilyolyardim.com/#website"},"about":{"@id":"https://istanbulacilyolyardim.com/#business"},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".hero-lead",".prose-article h2",".faq-ans"]}}]}</script>
 </head>
 <body data-theme="modern-bento">
 
@@ -72,7 +81,7 @@
       <img src="/images/logo.svg" alt="İstanbul Yol Yardım Logo" class="brand-logo" width="40" height="40">
       <div class="brand-text">
         <span class="brand-name">BEYLIKDÜZÜ YOL YARDIM</span>
-        <span class="brand-sub">7/24 Beylikdüzü Yol Yardım &amp; Servis</span>
+        <span class="brand-sub">7/24 Beylikdüzü Oto Çekici &amp; Yol Yardım</span>
       </div>
     </a>
     <nav class="main-nav" aria-label="Ana Menü">
@@ -119,9 +128,9 @@
         <h1>Beylikdüzü Yol Yardım ve 7/24 Oto Servis</h1>
         <p class="hero-lead">E-5 Haramidere rampasının dik ve uzun eğimi, Yakuplu liman bağlantısının ağır yük trafiği ve Gürpınar ile Kavaklı sahil yamaçları Beylikdüzü yollarını mekanik dayanım açısından zorlu kılar. İstanbul Yol Yardım olarak 0546 661 82 42 hattından gelen çağrılarda yerinde akü, lastik ve elektrik desteği sunuyor; yürüyemeyen araçları ise gece dahi açık olan kendi oto tamirhanemize güvenle taşıyoruz.</p>
         <ul class="hero-points">
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Beylikdüzü yerinde akü takviye, lastik ve elektrik desteği</span></li>
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Yürümeyen araçları 7/24 açık tamirhanemize hasarsız çekim</span></li>
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>OBD arıza tespiti ve işlem öncesi şeffaf fiyat onayı</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Beylikdüzü 7/24 acil oto çekici ve hasarsız araç kurtarma</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Yerinde akü takviye, elektrik ve hızlı yol yardım desteği</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Dilerseniz 7/24 açık nöbetçi servisimizde aynı gece onarım</span></li>
         </ul>
         <div class="hero-desktop-actions">
           <a href="tel:+905466618242" class="btn-cta-call" data-call-placement="hero_orta_arama_butonu">
@@ -256,7 +265,7 @@
             <h3>Başlıca Hizmetlerimiz</h3>
             <ul class="sidebar-links">
               <li><a href="/hizmetler/gece-acik-oto-tamirhane.html"><span>7/24 Gece Açık Oto Tamirhane</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
-              <li><a href="/hizmetler/arizali-arac-servise-cekim.html"><span>Yoldan Alıp Servise Çekim</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+              <li><a href="/hizmetler/arizali-arac-servise-cekim.html"><span>7/24 Acil Oto Çekici &amp; Servise Çekim</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
               <li><a href="/hizmetler/yerinde-aku-takviye-degisim.html"><span>Yerinde Akü Takviye &amp; Değişim</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
               <li><a href="/hizmetler/motor-hararet-acil-onarim.html"><span>Motor, Hararet &amp; Kayış Onarımı</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
               <li><a href="/hizmetler/oto-elektrik-mars-sarj.html"><span>Oto Elektrik, Marş &amp; Şarj Dinamosu</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
@@ -528,7 +537,7 @@
         <h3>Hizmetlerimiz</h3>
         <ul>
           <li><a href="/hizmetler/gece-acik-oto-tamirhane.html">7/24 Gece Açık Oto Tamirhane</a></li>
-          <li><a href="/hizmetler/arizali-arac-servise-cekim.html">Yoldan Alıp Servise Çekim</a></li>
+          <li><a href="/hizmetler/arizali-arac-servise-cekim.html">7/24 Acil Oto Çekici &amp; Servise Çekim</a></li>
           <li><a href="/hizmetler/yerinde-aku-takviye-degisim.html">Yerinde Akü Takviye &amp; Değişim</a></li>
           <li><a href="/hizmetler/motor-hararet-acil-onarim.html">Motor, Hararet &amp; Kayış Onarımı</a></li>
           <li><a href="/hizmetler/oto-elektrik-mars-sarj.html">Oto Elektrik, Marş &amp; Şarj Dinamosu</a></li>

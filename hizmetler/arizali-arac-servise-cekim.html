@@ -7,9 +7,9 @@
   <meta name="description" content="Yürümeyen binek, SUV ve hafif ticari araçları İstanbul genelinden kayar kasayla hasarsız alıp nöbetçi tamirhanemize veya seçtiğiniz servise taşıyoruz.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="google-site-verification" content="Q500FDTjobdJGlszqLCttycecXhphoY6QrFsEDrO2_s">
-  <link rel="canonical" href="https://istanbulacilyolyardim.com/hizmetler/arizali-arac-servise-cekim.html">
-  <link rel="alternate" hreflang="tr" href="https://istanbulacilyolyardim.com/hizmetler/arizali-arac-servise-cekim.html">
-  <link rel="alternate" hreflang="x-default" href="https://istanbulacilyolyardim.com/hizmetler/arizali-arac-servise-cekim.html">
+  <link rel="canonical" href="https://istanbulacilyolyardim.com/hizmetler/arizali-arac-servise-cekim">
+  <link rel="alternate" hreflang="tr" href="https://istanbulacilyolyardim.com/hizmetler/arizali-arac-servise-cekim">
+  <link rel="alternate" hreflang="x-default" href="https://istanbulacilyolyardim.com/hizmetler/arizali-arac-servise-cekim">
   <meta name="theme-color" content="#0F172A">
   <meta name="geo.region" content="TR-34">
   <meta name="geo.placename" content="İstanbul, İstanbul">
@@ -19,7 +19,7 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Arızalı Araç Servise Çekim | İstanbul 7/24 Çekici">
   <meta property="og:description" content="Yürümeyen binek, SUV ve hafif ticari araçları İstanbul genelinden kayar kasayla hasarsız alıp nöbetçi tamirhanemize veya seçtiğiniz servise taşıyoruz.">
-  <meta property="og:url" content="https://istanbulacilyolyardim.com/hizmetler/arizali-arac-servise-cekim.html">
+  <meta property="og:url" content="https://istanbulacilyolyardim.com/hizmetler/arizali-arac-servise-cekim">
   <meta property="og:image" content="https://istanbulacilyolyardim.com/images/svc-servis-cekim.webp">
   <meta property="og:image:width" content="800">
   <meta property="og:image:height" content="600">
@@ -57,11 +57,20 @@
       ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted',
       wait_for_update: 500
     });
+    window.updateConsent = function (granted) {
+      var st = granted ? 'granted' : 'denied';
+      gtag('consent', 'update', { ad_storage: st, ad_user_data: st, ad_personalization: st, analytics_storage: st });
+      try { localStorage.setItem('gp_cookie_consent', st); } catch (e) {}
+    };
+    try {
+      var savedC = localStorage.getItem('gp_cookie_consent');
+      if (savedC === 'granted' || savedC === 'denied') window.updateConsent(savedC === 'granted');
+    } catch (e) {}
     gtag('js', new Date());
     gtag('config', 'G-EXFC5Y2XTR', { anonymize_ip: true });
     gtag('config', 'AW-18637168942');
   </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"Yoldan Alıp Servise Çekim","serviceType":"Yoldan Alıp Servise Çekim","description":"Yürümeyen binek, SUV ve hafif ticari araçları İstanbul genelinden kayar kasayla hasarsız alıp nöbetçi tamirhanemize veya seçtiğiniz servise taşıyoruz.","url":"https://istanbulacilyolyardim.com/hizmetler/arizali-arac-servise-cekim.html","image":"https://istanbulacilyolyardim.com/images/svc-servis-cekim.webp","areaServed":{"@type":"City","name":"İstanbul"},"provider":{"@id":"https://istanbulacilyolyardim.com/#business"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://istanbulacilyolyardim.com/"},{"@type":"ListItem","position":2,"name":"Hizmetler","item":"https://istanbulacilyolyardim.com/hizmetler/"},{"@type":"ListItem","position":3,"name":"Yoldan Alıp Servise Çekim"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Çekici aracın kabininde araç sahibi ya da bir yolcu seyahat edebilir mi?","acceptedAnswer":{"@type":"Answer","text":"Evet. Kurtarıcı kabinlerimizde sürücü haricinde emniyet kemerli yolcu koltukları bulunur; aracınızla birlikte servise ya da teslim noktasına kadar eşlik edebilirsiniz."}},{"@type":"Question","name":"Aracımı sizin tamirhaneniz yerine kendi yetkili servisime çektirebilir miyim?","acceptedAnswer":{"@type":"Answer","text":"Kesinlikle. Hedef adresi siz seçersiniz. Yetkili servis, özel ustanız, ekspertiz istasyonu ya da evinizin otoparkına hasarsız teslimat yapıyoruz."}},{"@type":"Question","name":"Aküsü tamamen bitmiş ve elektronik el freni kilitli aracı nasıl yüklüyorsunuz?","acceptedAnswer":{"@type":"Answer","text":"Önce 12V harici enerji beslemesiyle park frenini serbest bırakmayı deneriz. Sistem mekanik veya elektriksel olarak açılmıyorsa kilitli tekerleklerin altına yük kızakları yerleştirerek sürüklemeden platforma alırız."}},{"@type":"Question","name":"Kasko poliçemdeki çekici hakkı için fatura düzenleyebiliyor musunuz?","acceptedAnswer":{"@type":"Answer","text":"Evet. Hizmet sonunda plaka, güzergâh ve tarih bilgilerini içeren resmi fatura kesiyoruz; poliçe şartlarınız uygunsa sigorta şirketinize ibraz edebilirsiniz."}},{"@type":"Question","name":"İki yaka arası (örneğin Beylikdüzü’nden Kadıköy’e) araç taşıması yapıyor musunuz?","acceptedAnswer":{"@type":"Answer","text":"Evet. Anadolu ve Avrupa yakası arasında, ayrıca İstanbul çıkışlı yakın illere randevulu veya acil tek araçlık kayar kasa taşıması sağlıyoruz."}},{"@type":"Question","name":"Aracın başında olmadan yakınım ya da servis danışmanı aracılığıyla teslimat yapılabilir mi?","acceptedAnswer":{"@type":"Answer","text":"Ruhsat ve teslim yetkisi telefonla teyit edildikten sonra yükleme ve indirme anı fotoğraf-video ile paylaşılır; aracınız belirttiğiniz yetkili kişiye tutanakla bırakılır."}}]},{"@type":"WebPage","@id":"https://istanbulacilyolyardim.com/hizmetler/arizali-arac-servise-cekim.html#webpage","url":"https://istanbulacilyolyardim.com/hizmetler/arizali-arac-servise-cekim.html","name":"Arızalı Araç Servise Çekim | İstanbul 7/24 Çekici","description":"Yürümeyen binek, SUV ve hafif ticari araçları İstanbul genelinden kayar kasayla hasarsız alıp nöbetçi tamirhanemize veya seçtiğiniz servise taşıyoruz.","inLanguage":"tr-TR","isPartOf":{"@id":"https://istanbulacilyolyardim.com/#website"},"about":{"@id":"https://istanbulacilyolyardim.com/#business"},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".hero-lead",".prose-article h2",".faq-ans"]}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"7/24 Acil Oto Çekici & Servise Çekim","serviceType":"7/24 Acil Oto Çekici & Servise Çekim","description":"Yürümeyen binek, SUV ve hafif ticari araçları İstanbul genelinden kayar kasayla hasarsız alıp nöbetçi tamirhanemize veya seçtiğiniz servise taşıyoruz.","url":"https://istanbulacilyolyardim.com/hizmetler/arizali-arac-servise-cekim","image":"https://istanbulacilyolyardim.com/images/svc-servis-cekim.webp","areaServed":{"@type":"City","name":"İstanbul"},"provider":{"@id":"https://istanbulacilyolyardim.com/#business"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://istanbulacilyolyardim.com/"},{"@type":"ListItem","position":2,"name":"Hizmetler","item":"https://istanbulacilyolyardim.com/hizmetler/"},{"@type":"ListItem","position":3,"name":"7/24 Acil Oto Çekici & Servise Çekim"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Çekici aracın kabininde araç sahibi ya da bir yolcu seyahat edebilir mi?","acceptedAnswer":{"@type":"Answer","text":"Evet. Kurtarıcı kabinlerimizde sürücü haricinde emniyet kemerli yolcu koltukları bulunur; aracınızla birlikte servise ya da teslim noktasına kadar eşlik edebilirsiniz."}},{"@type":"Question","name":"Aracımı sizin tamirhaneniz yerine kendi yetkili servisime çektirebilir miyim?","acceptedAnswer":{"@type":"Answer","text":"Kesinlikle. Hedef adresi siz seçersiniz. Yetkili servis, özel ustanız, ekspertiz istasyonu ya da evinizin otoparkına hasarsız teslimat yapıyoruz."}},{"@type":"Question","name":"Aküsü tamamen bitmiş ve elektronik el freni kilitli aracı nasıl yüklüyorsunuz?","acceptedAnswer":{"@type":"Answer","text":"Önce 12V harici enerji beslemesiyle park frenini serbest bırakmayı deneriz. Sistem mekanik veya elektriksel olarak açılmıyorsa kilitli tekerleklerin altına yük kızakları yerleştirerek sürüklemeden platforma alırız."}},{"@type":"Question","name":"Kasko poliçemdeki çekici hakkı için fatura düzenleyebiliyor musunuz?","acceptedAnswer":{"@type":"Answer","text":"Evet. Hizmet sonunda plaka, güzergâh ve tarih bilgilerini içeren resmi fatura kesiyoruz; poliçe şartlarınız uygunsa sigorta şirketinize ibraz edebilirsiniz."}},{"@type":"Question","name":"İki yaka arası (örneğin Beylikdüzü’nden Kadıköy’e) araç taşıması yapıyor musunuz?","acceptedAnswer":{"@type":"Answer","text":"Evet. Anadolu ve Avrupa yakası arasında, ayrıca İstanbul çıkışlı yakın illere randevulu veya acil tek araçlık kayar kasa taşıması sağlıyoruz."}},{"@type":"Question","name":"Aracın başında olmadan yakınım ya da servis danışmanı aracılığıyla teslimat yapılabilir mi?","acceptedAnswer":{"@type":"Answer","text":"Ruhsat ve teslim yetkisi telefonla teyit edildikten sonra yükleme ve indirme anı fotoğraf-video ile paylaşılır; aracınız belirttiğiniz yetkili kişiye tutanakla bırakılır."}}]},{"@type":"WebPage","@id":"https://istanbulacilyolyardim.com/hizmetler/arizali-arac-servise-cekim#webpage","url":"https://istanbulacilyolyardim.com/hizmetler/arizali-arac-servise-cekim","name":"Arızalı Araç Servise Çekim | İstanbul 7/24 Çekici","description":"Yürümeyen binek, SUV ve hafif ticari araçları İstanbul genelinden kayar kasayla hasarsız alıp nöbetçi tamirhanemize veya seçtiğiniz servise taşıyoruz.","inLanguage":"tr-TR","isPartOf":{"@id":"https://istanbulacilyolyardim.com/#website"},"about":{"@id":"https://istanbulacilyolyardim.com/#business"},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".hero-lead",".prose-article h2",".faq-ans"]}}]}</script>
 </head>
 <body data-theme="modern-bento">
 
@@ -115,8 +124,8 @@
   <section class="hero-section hero-clean">
     <div class="container hero-grid">
       <div class="hero-copy">
-        <nav class="breadcrumb" aria-label="Sayfa Konumu"><a href="/">Ana Sayfa</a><span class="bc-sep" aria-hidden="true">/</span><a href="/hizmetler/">Hizmetler</a><span class="bc-sep" aria-hidden="true">/</span><span class="bc-current" aria-current="page">Yoldan Alıp Servise Çekim</span></nav>
-        <h1>Yoldan Alıp Servise Çekim</h1>
+        <nav class="breadcrumb" aria-label="Sayfa Konumu"><a href="/">Ana Sayfa</a><span class="bc-sep" aria-hidden="true">/</span><a href="/hizmetler/">Hizmetler</a><span class="bc-sep" aria-hidden="true">/</span><span class="bc-current" aria-current="page">7/24 Acil Oto Çekici &amp; Servise Çekim</span></nav>
+        <h1>7/24 Acil Oto Çekici &amp; Servise Çekim</h1>
         <p class="hero-lead">Yolda kalan bir taşıtı klasik halatla çekmeye çalışmak otomatik şanzıman, dört çeker aktarma ve elektrikli motorlarda ağır tahribata yol açar. Alçak yaklaşım açılı hidrolik kayar kasa filomuzla aracınızı şasi ve tampon teması olmadan yükleyip 7/24 açık atölyemize veya belirlediğiniz yetkili servise ulaştırıyoruz.</p>
         <ul class="hero-points">
           <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Dört tekerlek yerden kesik kayar kasa taşıma</span></li>
@@ -129,7 +138,7 @@
         <div class="hero-photo-frame">
           <picture>
             <source media="(max-width: 768px)" srcset="/images/svc-servis-cekim.webp">
-            <img src="/images/svc-servis-cekim.webp" alt="Yoldan Alıp Servise Çekim - İstanbul Yol Yardım" width="800" height="600" fetchpriority="high" loading="eager" decoding="async">
+            <img src="/images/svc-servis-cekim.webp" alt="7/24 Acil Oto Çekici &amp; Servise Çekim - İstanbul Yol Yardım" width="800" height="600" fetchpriority="high" loading="eager" decoding="async">
           </picture>
         </div>
         <figcaption class="hero-photo-caption">
@@ -176,7 +185,7 @@
           
           <div class="mid-call-banner">
             <div>
-              <strong>Yoldan Alıp Servise Çekim İçin Nöbetçi Ekibimize Ulaşın</strong>
+              <strong>7/24 Acil Oto Çekici &amp; Servise Çekim İçin Nöbetçi Ekibimize Ulaşın</strong>
               <p>Arızanızı anlatın; şeffaf ön fiyat bilgisi ve anında ekip yönlendirmesi alın.</p>
             </div>
             <a href="tel:+905466618242" class="mid-call-btn" data-call-placement="hizmet_ortasi_arizali-arac-servise-cekim">
@@ -274,7 +283,7 @@
   <section id="nasil-calisir" class="section section-tint">
     <div class="container">
       <div class="section-head">
-        <h2>Yoldan Alıp Servise Çekim Süreci Nasıl İşler?</h2>
+        <h2>7/24 Acil Oto Çekici &amp; Servise Çekim Süreci Nasıl İşler?</h2>
         <p>Şeffaf, güvenli ve tek muhataplı 4 adımlı müdahale akışımız.</p>
       </div>
       <ol class="steps-timeline">
@@ -308,7 +317,7 @@
       <div class="faq-layout">
         <div class="faq-main">
           <div class="section-head">
-            <h2>Yoldan Alıp Servise Çekim Sıkça Sorulan Sorular</h2>
+            <h2>7/24 Acil Oto Çekici &amp; Servise Çekim Sıkça Sorulan Sorular</h2>
             <p>Uygulama detayları, teknik standartlar ve ücretlendirme hakkında merak edilenler.</p>
           </div>
           <div class="faq-list">
@@ -413,7 +422,7 @@
         <h3>Hizmetlerimiz</h3>
         <ul>
           <li><a href="/hizmetler/gece-acik-oto-tamirhane.html">7/24 Gece Açık Oto Tamirhane</a></li>
-          <li><a href="/hizmetler/arizali-arac-servise-cekim.html">Yoldan Alıp Servise Çekim</a></li>
+          <li><a href="/hizmetler/arizali-arac-servise-cekim.html">7/24 Acil Oto Çekici &amp; Servise Çekim</a></li>
           <li><a href="/hizmetler/yerinde-aku-takviye-degisim.html">Yerinde Akü Takviye &amp; Değişim</a></li>
           <li><a href="/hizmetler/motor-hararet-acil-onarim.html">Motor, Hararet &amp; Kayış Onarımı</a></li>
           <li><a href="/hizmetler/oto-elektrik-mars-sarj.html">Oto Elektrik, Marş &amp; Şarj Dinamosu</a></li>

@@ -7,9 +7,9 @@
   <meta name="description" content="Etiler Nispetiye Cd., Akmerkez, Ulus ve Bebek Yokuşu hattında yerinde yol yardım ile 7/24 açık oto servise hasarsız çekici: 0546 661 82 42.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="google-site-verification" content="Q500FDTjobdJGlszqLCttycecXhphoY6QrFsEDrO2_s">
-  <link rel="canonical" href="https://istanbulacilyolyardim.com/bolgeler/etiler-yol-yardim.html">
-  <link rel="alternate" hreflang="tr" href="https://istanbulacilyolyardim.com/bolgeler/etiler-yol-yardim.html">
-  <link rel="alternate" hreflang="x-default" href="https://istanbulacilyolyardim.com/bolgeler/etiler-yol-yardim.html">
+  <link rel="canonical" href="https://istanbulacilyolyardim.com/bolgeler/etiler-yol-yardim">
+  <link rel="alternate" hreflang="tr" href="https://istanbulacilyolyardim.com/bolgeler/etiler-yol-yardim">
+  <link rel="alternate" hreflang="x-default" href="https://istanbulacilyolyardim.com/bolgeler/etiler-yol-yardim">
   <meta name="theme-color" content="#0F172A">
   <meta name="geo.region" content="TR-34">
   <meta name="geo.placename" content="Etiler, İstanbul">
@@ -19,7 +19,7 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Etiler Yol Yardım ve 7/24 Oto Servis | İstanbul Yol Yardım">
   <meta property="og:description" content="Etiler Nispetiye Cd., Akmerkez, Ulus ve Bebek Yokuşu hattında yerinde yol yardım ile 7/24 açık oto servise hasarsız çekici: 0546 661 82 42.">
-  <meta property="og:url" content="https://istanbulacilyolyardim.com/bolgeler/etiler-yol-yardim.html">
+  <meta property="og:url" content="https://istanbulacilyolyardim.com/bolgeler/etiler-yol-yardim">
   <meta property="og:image" content="https://istanbulacilyolyardim.com/images/svc-elektrik-marz.webp">
   <meta property="og:image:width" content="800">
   <meta property="og:image:height" content="600">
@@ -57,11 +57,20 @@
       ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted',
       wait_for_update: 500
     });
+    window.updateConsent = function (granted) {
+      var st = granted ? 'granted' : 'denied';
+      gtag('consent', 'update', { ad_storage: st, ad_user_data: st, ad_personalization: st, analytics_storage: st });
+      try { localStorage.setItem('gp_cookie_consent', st); } catch (e) {}
+    };
+    try {
+      var savedC = localStorage.getItem('gp_cookie_consent');
+      if (savedC === 'granted' || savedC === 'denied') window.updateConsent(savedC === 'granted');
+    } catch (e) {}
     gtag('js', new Date());
     gtag('config', 'G-EXFC5Y2XTR', { anonymize_ip: true });
     gtag('config', 'AW-18637168942');
   </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"Etiler Yol Yardım ve 7/24 Oto Servis","serviceType":"Oto yol yardım, çekici ve 7/24 açık oto tamirhane","description":"Etiler Nispetiye Cd., Akmerkez, Ulus ve Bebek Yokuşu hattında yerinde yol yardım ile 7/24 açık oto servise hasarsız çekici: 0546 661 82 42.","url":"https://istanbulacilyolyardim.com/bolgeler/etiler-yol-yardim.html","image":"https://istanbulacilyolyardim.com/images/svc-elektrik-marz.webp","areaServed":{"@type":"AdministrativeArea","name":"Etiler, İstanbul"},"provider":{"@id":"https://istanbulacilyolyardim.com/#business"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://istanbulacilyolyardim.com/"},{"@type":"ListItem","position":2,"name":"Hizmet Bölgeleri","item":"https://istanbulacilyolyardim.com/bolgeler/"},{"@type":"ListItem","position":3,"name":"Etiler"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Bebek Yokuşu üzerinde otomatik aracım arızalanıp kilitlendi, kaymadan nasıl yüklüyorsunuz?","acceptedAnswer":{"@type":"Answer","text":"Eğimli zeminde önce tekerlek takozları ve uyarı işaretleriyle güvenlik sağlanır. Vites kilidi açılamıyorsa özel kızak aparatları kullanılarak araç kontrollü vinç desteğiyle kayar platforma alınır."}},{"@type":"Question","name":"Akmerkez veya Alkent Etiler kapalı garajında alçak tavan var, müdahale edebilir misiniz?","acceptedAnswer":{"@type":"Answer","text":"Evet. Otopark yüksekliğini telefon görüşmesinde belirtmeniz yeterli. Akü ve lastik sorunları yerinde çözülür; çekim gerekiyorsa alçak profilli tahliye ekipmanlarıyla araç güvenli dış alana çıkarılır."}},{"@type":"Question","name":"Gece 01:00 civarında Nispetiye’de marş dinamosu arızalandı, sabaha kadar kalır mıyım?","acceptedAnswer":{"@type":"Answer","text":"Hayır. Yürümeyen aracınızı 7/24 açık kendi oto tamirhanemize çekiyoruz. Gece nöbetçi ustalarımız arıza tespitini yapıp ön fiyat onayınızla onarıma hemen başlayabilir."}},{"@type":"Question","name":"Lüks ve alçak şasili aracımın jantına veya tamponuna zarar gelmeden çekilir mi?","acceptedAnswer":{"@type":"Answer","text":"Yumuşak dokulu tekerlek kayışları ve uzatma rampaları kullanıyoruz. Metal kanca temasını önleyen sabitleme yöntemimiz sayesinde jant, tampon ve alt difüzör tam koruma altında taşınır."}},{"@type":"Question","name":"Etiler’den aldığınız aracı benim belirlediğim yetkili servise götürür müsünüz?","acceptedAnswer":{"@type":"Answer","text":"Elbette. Tamirhanemizde işlem yaptırma zorunluluğu bulunmaz; talebinize göre İstanbul içindeki herhangi bir yetkili bayiye, özel ustanıza ya da ev adresinize teslimat yapıyoruz."}}]},{"@type":"WebPage","@id":"https://istanbulacilyolyardim.com/bolgeler/etiler-yol-yardim.html#webpage","url":"https://istanbulacilyolyardim.com/bolgeler/etiler-yol-yardim.html","name":"Etiler Yol Yardım ve 7/24 Oto Servis | İstanbul Yol Yardım","description":"Etiler Nispetiye Cd., Akmerkez, Ulus ve Bebek Yokuşu hattında yerinde yol yardım ile 7/24 açık oto servise hasarsız çekici: 0546 661 82 42.","inLanguage":"tr-TR","isPartOf":{"@id":"https://istanbulacilyolyardim.com/#website"},"about":{"@id":"https://istanbulacilyolyardim.com/#business"},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".hero-lead",".prose-article h2",".faq-ans"]}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"Etiler Yol Yardım ve 7/24 Oto Servis","serviceType":"Oto yol yardım, çekici ve 7/24 açık oto tamirhane","description":"Etiler Nispetiye Cd., Akmerkez, Ulus ve Bebek Yokuşu hattında yerinde yol yardım ile 7/24 açık oto servise hasarsız çekici: 0546 661 82 42.","url":"https://istanbulacilyolyardim.com/bolgeler/etiler-yol-yardim","image":"https://istanbulacilyolyardim.com/images/svc-elektrik-marz.webp","areaServed":{"@type":"AdministrativeArea","name":"Etiler, İstanbul"},"provider":{"@id":"https://istanbulacilyolyardim.com/#business"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://istanbulacilyolyardim.com/"},{"@type":"ListItem","position":2,"name":"Hizmet Bölgeleri","item":"https://istanbulacilyolyardim.com/bolgeler/"},{"@type":"ListItem","position":3,"name":"Etiler"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Bebek Yokuşu üzerinde otomatik aracım arızalanıp kilitlendi, kaymadan nasıl yüklüyorsunuz?","acceptedAnswer":{"@type":"Answer","text":"Eğimli zeminde önce tekerlek takozları ve uyarı işaretleriyle güvenlik sağlanır. Vites kilidi açılamıyorsa özel kızak aparatları kullanılarak araç kontrollü vinç desteğiyle kayar platforma alınır."}},{"@type":"Question","name":"Akmerkez veya Alkent Etiler kapalı garajında alçak tavan var, müdahale edebilir misiniz?","acceptedAnswer":{"@type":"Answer","text":"Evet. Otopark yüksekliğini telefon görüşmesinde belirtmeniz yeterli. Akü ve lastik sorunları yerinde çözülür; çekim gerekiyorsa alçak profilli tahliye ekipmanlarıyla araç güvenli dış alana çıkarılır."}},{"@type":"Question","name":"Gece 01:00 civarında Nispetiye’de marş dinamosu arızalandı, sabaha kadar kalır mıyım?","acceptedAnswer":{"@type":"Answer","text":"Hayır. Yürümeyen aracınızı 7/24 açık kendi oto tamirhanemize çekiyoruz. Gece nöbetçi ustalarımız arıza tespitini yapıp ön fiyat onayınızla onarıma hemen başlayabilir."}},{"@type":"Question","name":"Lüks ve alçak şasili aracımın jantına veya tamponuna zarar gelmeden çekilir mi?","acceptedAnswer":{"@type":"Answer","text":"Yumuşak dokulu tekerlek kayışları ve uzatma rampaları kullanıyoruz. Metal kanca temasını önleyen sabitleme yöntemimiz sayesinde jant, tampon ve alt difüzör tam koruma altında taşınır."}},{"@type":"Question","name":"Etiler’den aldığınız aracı benim belirlediğim yetkili servise götürür müsünüz?","acceptedAnswer":{"@type":"Answer","text":"Elbette. Tamirhanemizde işlem yaptırma zorunluluğu bulunmaz; talebinize göre İstanbul içindeki herhangi bir yetkili bayiye, özel ustanıza ya da ev adresinize teslimat yapıyoruz."}}]},{"@type":"WebPage","@id":"https://istanbulacilyolyardim.com/bolgeler/etiler-yol-yardim#webpage","url":"https://istanbulacilyolyardim.com/bolgeler/etiler-yol-yardim","name":"Etiler Yol Yardım ve 7/24 Oto Servis | İstanbul Yol Yardım","description":"Etiler Nispetiye Cd., Akmerkez, Ulus ve Bebek Yokuşu hattında yerinde yol yardım ile 7/24 açık oto servise hasarsız çekici: 0546 661 82 42.","inLanguage":"tr-TR","isPartOf":{"@id":"https://istanbulacilyolyardim.com/#website"},"about":{"@id":"https://istanbulacilyolyardim.com/#business"},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".hero-lead",".prose-article h2",".faq-ans"]}}]}</script>
 </head>
 <body data-theme="modern-bento">
 
@@ -72,7 +81,7 @@
       <img src="/images/logo.svg" alt="İstanbul Yol Yardım Logo" class="brand-logo" width="40" height="40">
       <div class="brand-text">
         <span class="brand-name">ETILER YOL YARDIM</span>
-        <span class="brand-sub">7/24 Etiler Yol Yardım &amp; Servis</span>
+        <span class="brand-sub">7/24 Etiler Oto Çekici &amp; Yol Yardım</span>
       </div>
     </a>
     <nav class="main-nav" aria-label="Ana Menü">
@@ -119,9 +128,9 @@
         <h1>Etiler Yol Yardım ve 7/24 Oto Servis</h1>
         <p class="hero-lead">Nispetiye Caddesi’nin akşam canlılığı, Akmerkez çevresindeki yoğun park trafiği, Ulus ve Akatlar siteleri ile Bebek Yokuşu’nun dik eğimleri Etiler’de araç kurtarmayı özel bir uzmanlık alanına dönüştürür. Dar yokuşlarda fren veya şanzıman arızası yaşayan ya da geç saatte restoran çıkışında marş basmayan otomobiller için titiz, hasarsız ve hızlı müdahale gerekir. İstanbul Yol Yardım, yerinde çözülebilecek akü, lastik ve temel elektrik aksaklıklarını doğrudan aracınızın başında halleder; yürümeyen taşıtları ise gece gündüz nöbetçi ustaların çalıştığı 7/24 açık kendi oto tamirhanemize ulaştırır.</p>
         <ul class="hero-points">
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Etiler yerinde akü takviye, lastik ve elektrik desteği</span></li>
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Yürümeyen araçları 7/24 açık tamirhanemize hasarsız çekim</span></li>
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>OBD arıza tespiti ve işlem öncesi şeffaf fiyat onayı</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Etiler 7/24 acil oto çekici ve hasarsız araç kurtarma</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Yerinde akü takviye, elektrik ve hızlı yol yardım desteği</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Dilerseniz 7/24 açık nöbetçi servisimizde aynı gece onarım</span></li>
         </ul>
         <div class="hero-desktop-actions">
           <a href="tel:+905466618242" class="btn-cta-call" data-call-placement="hero_orta_arama_butonu">
@@ -256,7 +265,7 @@
             <h3>Başlıca Hizmetlerimiz</h3>
             <ul class="sidebar-links">
               <li><a href="/hizmetler/gece-acik-oto-tamirhane.html"><span>7/24 Gece Açık Oto Tamirhane</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
-              <li><a href="/hizmetler/arizali-arac-servise-cekim.html"><span>Yoldan Alıp Servise Çekim</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+              <li><a href="/hizmetler/arizali-arac-servise-cekim.html"><span>7/24 Acil Oto Çekici &amp; Servise Çekim</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
               <li><a href="/hizmetler/yerinde-aku-takviye-degisim.html"><span>Yerinde Akü Takviye &amp; Değişim</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
               <li><a href="/hizmetler/motor-hararet-acil-onarim.html"><span>Motor, Hararet &amp; Kayış Onarımı</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
               <li><a href="/hizmetler/oto-elektrik-mars-sarj.html"><span>Oto Elektrik, Marş &amp; Şarj Dinamosu</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
@@ -528,7 +537,7 @@
         <h3>Hizmetlerimiz</h3>
         <ul>
           <li><a href="/hizmetler/gece-acik-oto-tamirhane.html">7/24 Gece Açık Oto Tamirhane</a></li>
-          <li><a href="/hizmetler/arizali-arac-servise-cekim.html">Yoldan Alıp Servise Çekim</a></li>
+          <li><a href="/hizmetler/arizali-arac-servise-cekim.html">7/24 Acil Oto Çekici &amp; Servise Çekim</a></li>
           <li><a href="/hizmetler/yerinde-aku-takviye-degisim.html">Yerinde Akü Takviye &amp; Değişim</a></li>
           <li><a href="/hizmetler/motor-hararet-acil-onarim.html">Motor, Hararet &amp; Kayış Onarımı</a></li>
           <li><a href="/hizmetler/oto-elektrik-mars-sarj.html">Oto Elektrik, Marş &amp; Şarj Dinamosu</a></li>

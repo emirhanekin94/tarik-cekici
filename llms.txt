@@ -20,7 +20,7 @@
 
 ## Hizmetlerimiz (10 Kapsamlı Hizmet)
 - [7/24 Gece Açık Oto Tamirhane](https://istanbulacilyolyardim.com/hizmetler/gece-acik-oto-tamirhane.html): Mesai bitiminden sonra arızalanan aracınızı nöbetçi servisimize alıyor, arızayı gece vardiyasında giderip yürür halde teslim ediyoruz.
-- [Yoldan Alıp Servise Çekim](https://istanbulacilyolyardim.com/hizmetler/arizali-arac-servise-cekim.html): Hareket edemeyen aracınızı İstanbul’un 39 ilçesinden alçak açılı kayar kasayla hasarsız alıyor, nöbetçi servisimize ya da seçtiğiniz adrese taşıyoruz.
+- [7/24 Acil Oto Çekici & Servise Çekim](https://istanbulacilyolyardim.com/hizmetler/arizali-arac-servise-cekim.html): Hareket edemeyen aracınızı İstanbul’un 39 ilçesinden alçak açılı kayar kasayla hasarsız alıyor, nöbetçi servisimize ya da seçtiğiniz adrese taşıyoruz.
 - [Yerinde Akü Takviye & Değişim](https://istanbulacilyolyardim.com/hizmetler/yerinde-aku-takviye-degisim.html): Marş basmayan veya voltajı düşen araçlara akım korumalı endüstriyel booster ile güvenli takviye ya da hafıza korumalı sıfır akü değişimi.
 - [Motor, Hararet & Kayış Onarımı](https://istanbulacilyolyardim.com/hizmetler/motor-hararet-acil-onarim.html): Hararet yükselen, soğutma suyu kaçıran veya triger/V kayışı kopan araçlarda conta yanmadan servise alım ve eksiksiz soğutma onarımı.
 - [Oto Elektrik, Marş & Şarj Dinamosu](https://istanbulacilyolyardim.com/hizmetler/oto-elektrik-mars-sarj.html): Kontak çevirince tık sesi veren, şarj lambası yakan veya sigorta/sensör kesintisi yaşayan araçlara gece nöbetçi oto elektrik ustasıyla müdahale.

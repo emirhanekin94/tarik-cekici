@@ -7,9 +7,9 @@
   <meta name="description" content="Çengelköy Sahil Yolu, Bosna Bulvarı, Beylerbeyi ve Kuleli hattında yerinde akü, lastik desteği ile 7/24 açık tamirhanemize çekim: 0546 661 82 42.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="google-site-verification" content="Q500FDTjobdJGlszqLCttycecXhphoY6QrFsEDrO2_s">
-  <link rel="canonical" href="https://istanbulacilyolyardim.com/bolgeler/cengelkoy-yol-yardim.html">
-  <link rel="alternate" hreflang="tr" href="https://istanbulacilyolyardim.com/bolgeler/cengelkoy-yol-yardim.html">
-  <link rel="alternate" hreflang="x-default" href="https://istanbulacilyolyardim.com/bolgeler/cengelkoy-yol-yardim.html">
+  <link rel="canonical" href="https://istanbulacilyolyardim.com/bolgeler/cengelkoy-yol-yardim">
+  <link rel="alternate" hreflang="tr" href="https://istanbulacilyolyardim.com/bolgeler/cengelkoy-yol-yardim">
+  <link rel="alternate" hreflang="x-default" href="https://istanbulacilyolyardim.com/bolgeler/cengelkoy-yol-yardim">
   <meta name="theme-color" content="#0F172A">
   <meta name="geo.region" content="TR-34">
   <meta name="geo.placename" content="Çengelköy, İstanbul">
@@ -19,7 +19,7 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Çengelköy Yol Yardım ve Gece Servis | İstanbul Yol Yardım">
   <meta property="og:description" content="Çengelköy Sahil Yolu, Bosna Bulvarı, Beylerbeyi ve Kuleli hattında yerinde akü, lastik desteği ile 7/24 açık tamirhanemize çekim: 0546 661 82 42.">
-  <meta property="og:url" content="https://istanbulacilyolyardim.com/bolgeler/cengelkoy-yol-yardim.html">
+  <meta property="og:url" content="https://istanbulacilyolyardim.com/bolgeler/cengelkoy-yol-yardim">
   <meta property="og:image" content="https://istanbulacilyolyardim.com/images/blog-aku-mars.webp">
   <meta property="og:image:width" content="800">
   <meta property="og:image:height" content="600">
@@ -57,11 +57,20 @@
       ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted',
       wait_for_update: 500
     });
+    window.updateConsent = function (granted) {
+      var st = granted ? 'granted' : 'denied';
+      gtag('consent', 'update', { ad_storage: st, ad_user_data: st, ad_personalization: st, analytics_storage: st });
+      try { localStorage.setItem('gp_cookie_consent', st); } catch (e) {}
+    };
+    try {
+      var savedC = localStorage.getItem('gp_cookie_consent');
+      if (savedC === 'granted' || savedC === 'denied') window.updateConsent(savedC === 'granted');
+    } catch (e) {}
     gtag('js', new Date());
     gtag('config', 'G-EXFC5Y2XTR', { anonymize_ip: true });
     gtag('config', 'AW-18637168942');
   </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"Çengelköy Yol Yardım ve 7/24 Oto Servis","serviceType":"Oto yol yardım, çekici ve 7/24 açık oto tamirhane","description":"Çengelköy Sahil Yolu, Bosna Bulvarı, Beylerbeyi ve Kuleli hattında yerinde akü, lastik desteği ile 7/24 açık tamirhanemize çekim: 0546 661 82 42.","url":"https://istanbulacilyolyardim.com/bolgeler/cengelkoy-yol-yardim.html","image":"https://istanbulacilyolyardim.com/images/blog-aku-mars.webp","areaServed":{"@type":"AdministrativeArea","name":"Çengelköy, İstanbul"},"provider":{"@id":"https://istanbulacilyolyardim.com/#business"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://istanbulacilyolyardim.com/"},{"@type":"ListItem","position":2,"name":"Hizmet Bölgeleri","item":"https://istanbulacilyolyardim.com/bolgeler/"},{"@type":"ListItem","position":3,"name":"Çengelköy"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Çengelköy dar yokuş sokaklarına kurtarıcı aracınız girebiliyor mu?","acceptedAnswer":{"@type":"Answer","text":"Telefon görüşmesinde sokağın genişliğini ve aracın park açısını netleştiriyoruz. Yerinde elektrik veya akü müdahalesiyle çözülebilecek vakaları mobil araçla sonuçlandırıyor, çekim gerektiğinde dar alan manevrasına uygun ekipmanla güvenli tahliye yapıyoruz."}},{"@type":"Question","name":"Beylerbeyi sahilinde gece geç saatte marş basmayan aracım aynı gece tamir edilir mi?","acceptedAnswer":{"@type":"Answer","text":"Akü kaynaklıysa yerinde değiştirilip çalıştırılır. Marş dinamosu, yakıt pompası veya sensör arızası tespit edilirse aracınız 7/24 açık kendi tamirhanemize çekilir; OBD tespiti ve fiyat onayınızla aynı gece onarılır."}},{"@type":"Question","name":"Bosna Bulvarı üzerinde lastiğim patladı, yerinde stepne takıyor musunuz?","acceptedAnswer":{"@type":"Answer","text":"Evet. Mobil yol yardım ekibimiz trafik emniyeti sağlayarak stepne montajını ve bijon sıkımını yerinde gerçekleştirir. Stepne yoksa ya da jant eğildiyse araç servis noktasına çekilir."}},{"@type":"Question","name":"Çengelköy sınırından çekilen aracımı başka bir tamirciye veya yetkili servise bırakır mısınız?","acceptedAnswer":{"@type":"Answer","text":"Elbette. Kendi gece tamirhanemizde onarım yaptırmak zorunlu değildir; talebinize göre İstanbul içinde belirlediğiniz yetkili bayiye, kendi ustanıza veya evinizin önüne hasarsız teslimat sağlarız."}},{"@type":"Question","name":"Çağrı sonrası ücretlendirme hangi aşamada belli oluyor?","acceptedAnswer":{"@type":"Answer","text":"Konum, arıza belirtisi ve taşınacak mesafe netleştiğinde yol yardım veya çekici ücreti telefonda açıkça paylaşılır. Tamirhanemizde yapılacak mekanik işlemler için de ön onay alınmadan adım atılmaz."}}]},{"@type":"WebPage","@id":"https://istanbulacilyolyardim.com/bolgeler/cengelkoy-yol-yardim.html#webpage","url":"https://istanbulacilyolyardim.com/bolgeler/cengelkoy-yol-yardim.html","name":"Çengelköy Yol Yardım ve Gece Servis | İstanbul Yol Yardım","description":"Çengelköy Sahil Yolu, Bosna Bulvarı, Beylerbeyi ve Kuleli hattında yerinde akü, lastik desteği ile 7/24 açık tamirhanemize çekim: 0546 661 82 42.","inLanguage":"tr-TR","isPartOf":{"@id":"https://istanbulacilyolyardim.com/#website"},"about":{"@id":"https://istanbulacilyolyardim.com/#business"},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".hero-lead",".prose-article h2",".faq-ans"]}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"Çengelköy Yol Yardım ve 7/24 Oto Servis","serviceType":"Oto yol yardım, çekici ve 7/24 açık oto tamirhane","description":"Çengelköy Sahil Yolu, Bosna Bulvarı, Beylerbeyi ve Kuleli hattında yerinde akü, lastik desteği ile 7/24 açık tamirhanemize çekim: 0546 661 82 42.","url":"https://istanbulacilyolyardim.com/bolgeler/cengelkoy-yol-yardim","image":"https://istanbulacilyolyardim.com/images/blog-aku-mars.webp","areaServed":{"@type":"AdministrativeArea","name":"Çengelköy, İstanbul"},"provider":{"@id":"https://istanbulacilyolyardim.com/#business"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://istanbulacilyolyardim.com/"},{"@type":"ListItem","position":2,"name":"Hizmet Bölgeleri","item":"https://istanbulacilyolyardim.com/bolgeler/"},{"@type":"ListItem","position":3,"name":"Çengelköy"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Çengelköy dar yokuş sokaklarına kurtarıcı aracınız girebiliyor mu?","acceptedAnswer":{"@type":"Answer","text":"Telefon görüşmesinde sokağın genişliğini ve aracın park açısını netleştiriyoruz. Yerinde elektrik veya akü müdahalesiyle çözülebilecek vakaları mobil araçla sonuçlandırıyor, çekim gerektiğinde dar alan manevrasına uygun ekipmanla güvenli tahliye yapıyoruz."}},{"@type":"Question","name":"Beylerbeyi sahilinde gece geç saatte marş basmayan aracım aynı gece tamir edilir mi?","acceptedAnswer":{"@type":"Answer","text":"Akü kaynaklıysa yerinde değiştirilip çalıştırılır. Marş dinamosu, yakıt pompası veya sensör arızası tespit edilirse aracınız 7/24 açık kendi tamirhanemize çekilir; OBD tespiti ve fiyat onayınızla aynı gece onarılır."}},{"@type":"Question","name":"Bosna Bulvarı üzerinde lastiğim patladı, yerinde stepne takıyor musunuz?","acceptedAnswer":{"@type":"Answer","text":"Evet. Mobil yol yardım ekibimiz trafik emniyeti sağlayarak stepne montajını ve bijon sıkımını yerinde gerçekleştirir. Stepne yoksa ya da jant eğildiyse araç servis noktasına çekilir."}},{"@type":"Question","name":"Çengelköy sınırından çekilen aracımı başka bir tamirciye veya yetkili servise bırakır mısınız?","acceptedAnswer":{"@type":"Answer","text":"Elbette. Kendi gece tamirhanemizde onarım yaptırmak zorunlu değildir; talebinize göre İstanbul içinde belirlediğiniz yetkili bayiye, kendi ustanıza veya evinizin önüne hasarsız teslimat sağlarız."}},{"@type":"Question","name":"Çağrı sonrası ücretlendirme hangi aşamada belli oluyor?","acceptedAnswer":{"@type":"Answer","text":"Konum, arıza belirtisi ve taşınacak mesafe netleştiğinde yol yardım veya çekici ücreti telefonda açıkça paylaşılır. Tamirhanemizde yapılacak mekanik işlemler için de ön onay alınmadan adım atılmaz."}}]},{"@type":"WebPage","@id":"https://istanbulacilyolyardim.com/bolgeler/cengelkoy-yol-yardim#webpage","url":"https://istanbulacilyolyardim.com/bolgeler/cengelkoy-yol-yardim","name":"Çengelköy Yol Yardım ve Gece Servis | İstanbul Yol Yardım","description":"Çengelköy Sahil Yolu, Bosna Bulvarı, Beylerbeyi ve Kuleli hattında yerinde akü, lastik desteği ile 7/24 açık tamirhanemize çekim: 0546 661 82 42.","inLanguage":"tr-TR","isPartOf":{"@id":"https://istanbulacilyolyardim.com/#website"},"about":{"@id":"https://istanbulacilyolyardim.com/#business"},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".hero-lead",".prose-article h2",".faq-ans"]}}]}</script>
 </head>
 <body data-theme="modern-bento">
 
@@ -72,7 +81,7 @@
       <img src="/images/logo.svg" alt="İstanbul Yol Yardım Logo" class="brand-logo" width="40" height="40">
       <div class="brand-text">
         <span class="brand-name">ÇENGELKÖY YOL YARDIM</span>
-        <span class="brand-sub">7/24 Çengelköy Yol Yardım &amp; Servis</span>
+        <span class="brand-sub">7/24 Çengelköy Oto Çekici &amp; Yol Yardım</span>
       </div>
     </a>
     <nav class="main-nav" aria-label="Ana Menü">
@@ -119,9 +128,9 @@
         <h1>Çengelköy Yol Yardım ve 7/24 Oto Servis</h1>
         <p class="hero-lead">Boğaz kıyısının dar iki şeritli dokusunu dik yamaçlı mahallelerle birleştiren Çengelköy, araç arızalarında manevra planlaması gerektiren özel bir coğrafyaya sahiptir. Beylerbeyi ile Kuleli arasındaki sahil trafiğinde ya da Bosna Bulvarı tırmanışında yolda kalan sürücüler için İstanbul Yol Yardım kapsamlı bir çözüm sunar. Sahada çözülebilen elektrik, lastik ve batarya problemlerini yerinizde giderir; ağır arızalı taşıtları ise gece boyunca hizmet veren kendi tamirhanemize ya da istediğiniz adrese taşırız.</p>
         <ul class="hero-points">
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Çengelköy yerinde akü takviye, lastik ve elektrik desteği</span></li>
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Yürümeyen araçları 7/24 açık tamirhanemize hasarsız çekim</span></li>
-          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>OBD arıza tespiti ve işlem öncesi şeffaf fiyat onayı</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Çengelköy 7/24 acil oto çekici ve hasarsız araç kurtarma</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Yerinde akü takviye, elektrik ve hızlı yol yardım desteği</span></li>
+          <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Dilerseniz 7/24 açık nöbetçi servisimizde aynı gece onarım</span></li>
         </ul>
         <div class="hero-desktop-actions">
           <a href="tel:+905466618242" class="btn-cta-call" data-call-placement="hero_orta_arama_butonu">
@@ -256,7 +265,7 @@
             <h3>Başlıca Hizmetlerimiz</h3>
             <ul class="sidebar-links">
               <li><a href="/hizmetler/gece-acik-oto-tamirhane.html"><span>7/24 Gece Açık Oto Tamirhane</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
-              <li><a href="/hizmetler/arizali-arac-servise-cekim.html"><span>Yoldan Alıp Servise Çekim</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+              <li><a href="/hizmetler/arizali-arac-servise-cekim.html"><span>7/24 Acil Oto Çekici &amp; Servise Çekim</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
               <li><a href="/hizmetler/yerinde-aku-takviye-degisim.html"><span>Yerinde Akü Takviye &amp; Değişim</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
               <li><a href="/hizmetler/motor-hararet-acil-onarim.html"><span>Motor, Hararet &amp; Kayış Onarımı</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
               <li><a href="/hizmetler/oto-elektrik-mars-sarj.html"><span>Oto Elektrik, Marş &amp; Şarj Dinamosu</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
@@ -528,7 +537,7 @@
         <h3>Hizmetlerimiz</h3>
         <ul>
           <li><a href="/hizmetler/gece-acik-oto-tamirhane.html">7/24 Gece Açık Oto Tamirhane</a></li>
-          <li><a href="/hizmetler/arizali-arac-servise-cekim.html">Yoldan Alıp Servise Çekim</a></li>
+          <li><a href="/hizmetler/arizali-arac-servise-cekim.html">7/24 Acil Oto Çekici &amp; Servise Çekim</a></li>
           <li><a href="/hizmetler/yerinde-aku-takviye-degisim.html">Yerinde Akü Takviye &amp; Değişim</a></li>
           <li><a href="/hizmetler/motor-hararet-acil-onarim.html">Motor, Hararet &amp; Kayış Onarımı</a></li>
           <li><a href="/hizmetler/oto-elektrik-mars-sarj.html">Oto Elektrik, Marş &amp; Şarj Dinamosu</a></li>

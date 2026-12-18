@@ -8,9 +8,9 @@ module.exports = [
     heroAlt: 'Kadıköy Bağdat Caddesi ve E-5 Göztepe hattında gece yol yardım ve çekici operasyonu',
     lat: 40.9909,
     lng: 29.0293,
-    metaTitle: 'Kadıköy Yol Yardım ve 7/24 Açık Servis | İstanbul Yol Yardım',
-    metaDesc: 'Kadıköy genelinde yerinde akü, lastik desteği ve yürüyemeyen araçlar için 7/24 açık tamirhanemize güvenli çekici hizmeti. Hemen 0546 661 82 42.',
-    h1: 'Kadıköy Yol Yardım ve 7/24 Oto Servis',
+    metaTitle: 'Kadıköy 7/24 Oto Çekici & Yol Yardım | İstanbul Yol Yardım',
+    metaDesc: 'Kadıköy, Bağdat Caddesi, Göztepe, Bostancı ve E-5 hattında 7/24 acil oto çekici ve yol yardım. Aracınızı güvenle çeker, dilerseniz 7/24 açık servisimizde onarırız: 0546 661 82 42.',
+    h1: 'Kadıköy 7/24 Oto Çekici & Yol Yardım',
     lead: 'Bağdat Caddesi akşam trafiğinden Fikirtepe rezidans garajlarına, Moda dar sokaklarından E-5 Göztepe bağlantı kollarına kadar Kadıköy trafiğinde arıza yaşamak zaman kaybına dönüşebilir. İstanbul Yol Yardım olarak yalnızca araç taşıyan klasik bir çekici düzeni yürütmüyoruz; akü, lastik ve basit elektrik aksaklıklarını bulunduğunuz noktada çözüyor, yürüyemeyecek durumdaki otomobilleri ise gece yarısında dahi ustalarının çalıştığı kendi 7/24 açık oto tamirhanemize ya da dilediğiniz adrese emniyetle taşıyoruz.',
     sections: [
       {
@@ -71,9 +71,9 @@ module.exports = [
     heroAlt: 'Ümraniye TEM Kavşağı ve Dudullu sanayi aksında 7/24 yol yardım ve servis transferi',
     lat: 41.0256,
     lng: 29.0963,
-    metaTitle: 'Ümraniye Yol Yardım ve Gece Oto Servis | İstanbul Yol Yardım',
-    metaDesc: 'Ümraniye TEM, Alemdağ Caddesi ve Dudullu çevresinde yerinde yol yardım ve 7/24 açık oto tamirhane desteği. Destek hattı: 0546 661 82 42.',
-    h1: 'Ümraniye Yol Yardım ve 7/24 Oto Servis',
+    metaTitle: 'Ümraniye 7/24 Oto Çekici & Yol Yardım | İstanbul Yol Yardım',
+    metaDesc: 'Ümraniye TEM, Alemdağ Caddesi, İMES ve Dudullu çevresinde 7/24 acil oto çekici ve yol yardım. Aracınızı güvenle çeker, dilerseniz gece açık servisimizde onarırız: 0546 661 82 42.',
+    h1: 'Ümraniye 7/24 Oto Çekici & Yol Yardım',
     lead: 'Anadolu Yakası ticaretinin ve konut nüfusunun kesiştiği Ümraniye, hem TEM otoyolu geçişlerini hem de İMES ile Dudullu gibi geniş sanayi havzalarını barındırır. Gün boyu çalışan hafif ticari araçlar kadar aile otomobilleri de Şile Otoyolu rampalarında ya da Alemdağ Caddesi yoğunluğunda beklenmedik mekanik sorunlarla karşılaşabilir. İstanbul Yol Yardım ekibi, sahada çözülebilecek aksaklıkları beklemeden giderir; ağır arızalı taşıtları ise gece gündüz aktif tamir atölyemize ulaştırarak iş ve seyahat planınızın aksamasını önler.',
     sections: [
       {
@@ -134,9 +134,9 @@ module.exports = [
     heroAlt: 'Ataşehir Finans Merkezi ve TEM bağlantı yolunda lüks ve binek araç yol yardım hizmeti',
     lat: 40.9833,
     lng: 29.1278,
-    metaTitle: 'Ataşehir Yol Yardım ve 7/24 Oto Servis | İstanbul Yol Yardım',
-    metaDesc: 'Ataşehir Finans Merkezi, Kayışdağı ve TEM hattında hassas araç çekimi, yerinde akü desteği ve 7/24 açık tamirhane hizmeti için hemen arayın.',
-    h1: 'Ataşehir Yol Yardım ve 7/24 Oto Servis',
+    metaTitle: 'Ataşehir 7/24 Oto Çekici & Yol Yardım | İstanbul Yol Yardım',
+    metaDesc: 'Ataşehir Finans Merkezi, Kayışdağı, İçerenköy ve TEM hattında 7/24 acil oto çekici ve yol yardım. Aracınızı güvenle çeker, dilerseniz gece açık servisimizde onarırız.',
+    h1: 'Ataşehir 7/24 Oto Çekici & Yol Yardım',
     lead: 'İstanbul Finans Merkezi kulelerinden Batı Ataşehir bulvarlarına, Kayışdağı yokuşlarından İçerenköy bağlantı yollarına kadar Ataşehir ilçesi yoğun bir üst segment otomobil ve hibrit araç trafiğine ev sahipliği yapar. Elektronik el freni kilitlenmeleri, düşük yanaklı run-flat lastik hasarları veya 12 voltluk yardımcı akü düşüşleri bu bölgede sıradan çekici yaklaşımlarıyla çözülemez. İstanbul Yol Yardım olarak hassas şasiye uygun kurtarma donanımı, yerinde mobil destek ve gece boyunca çalışan kendi oto tamirhanemizle yanınızdayız.',
     sections: [
       {
@@ -197,9 +197,9 @@ module.exports = [
     heroAlt: 'Üsküdar Altunizade ve 15 Temmuz Şehitler Köprüsü hattında yol yardım ekibi',
     lat: 41.0234,
     lng: 29.0152,
-    metaTitle: 'Üsküdar Yol Yardım ve 7/24 Açık Servis | İstanbul Yol Yardım',
-    metaDesc: 'Üsküdar, Altunizade, Çengelköy ve 15 Temmuz Köprüsü çevresinde yerinde akü desteği, hasarsız çekici ve 7/24 açık oto tamirhane hizmeti.',
-    h1: 'Üsküdar Yol Yardım ve 7/24 Oto Servis',
+    metaTitle: 'Üsküdar 7/24 Oto Çekici & Yol Yardım | İstanbul Yol Yardım',
+    metaDesc: 'Üsküdar, Altunizade, Çengelköy ve 15 Temmuz Köprüsü çevresinde 7/24 acil oto çekici ve yol yardım. Aracınızı güvenle çeker, dilerseniz gece açık servisimizde onarırız.',
+    h1: 'Üsküdar 7/24 Oto Çekici & Yol Yardım',
     lead: '15 Temmuz Şehitler Köprüsü Anadolu çıkışı, Çamlıca tepesinin dik yokuşları ve Kuzguncuk ile Çengelköy arasındaki dar Boğaz sahil şeridi Üsküdar trafiğini kendine özgü kılar. Köprü bağlantı kolunda aniden hararet yapan bir otomobilden Harem arabalı vapur sırasındaki boşalmış aküye kadar her senaryo bölge yollarını iyi tanıyan bir müdahale ister. İstanbul Yol Yardım olarak saha onarımlarını yerinde tamamlıyor, yürümeyen araçları ise gece de kapıları açık kendi tamirhanemize ya da istediğiniz noktaya taşıyoruz.',
     sections: [
       {
@@ -386,9 +386,9 @@ module.exports = [
     heroAlt: 'Beykoz Riva Yolu ve Çubuklu sahil hattında SUV araç yol yardım ve kurtarma hizmeti',
     lat: 41.1325,
     lng: 29.0919,
-    metaTitle: 'Beykoz Yol Yardım ve 7/24 Oto Servis | İstanbul Yol Yardım',
-    metaDesc: 'Beykoz, Çubuklu, Riva Yolu, Polonezköy ve Acarkent çevresinde mobil yol yardım, çekici ve 7/24 açık oto tamirhane hizmeti: 0546 661 82 42.',
-    h1: 'Beykoz Yol Yardım ve 7/24 Oto Servis',
+    metaTitle: 'Beykoz 7/24 Oto Çekici & Yol Yardım | İstanbul Yol Yardım',
+    metaDesc: 'Beykoz, Kavacık, Çubuklu, Riva Yolu ve Acarkent çevresinde 7/24 acil oto çekici, yol yardım ve gece açık oto servis desteği: 0546 661 82 42.',
+    h1: 'Beykoz 7/24 Oto Çekici & Yol Yardım',
     lead: 'Anadolu Hisarı ve Kanlıca sahil şeridinden Riva Yolu orman geçişlerine, Acarkent ile Çavuşbaşı sırtlarından Polonezköy virajlarına kadar Beykoz geniş ve engebeli bir coğrafyaya yayılır. Aydınlatmanın azaldığı orman yollarında ya da gece geç saatte sahil hattında arıza yaşandığında güvenilir bir ekibe ulaşmak büyük önem taşır. İstanbul Yol Yardım olarak Beykoz merkezli 7/24 açık kendi oto tamirhanemiz ve bölge yollarına hakim mobil ekiplerimizle hem yerinde destek hem de gece boyunca aktif mekanik onarım sunuyoruz.',
     sections: [
       {
@@ -449,9 +449,9 @@ module.exports = [
     heroAlt: 'Kavacık FSM Köprüsü gişeleri ve O-2 bağlantısında 7/24 gece yol yardım hizmeti',
     lat: 41.0897,
     lng: 29.0908,
-    metaTitle: 'Kavacık Yol Yardım ve 7/24 Oto Servis | İstanbul Yol Yardım',
-    metaDesc: 'Kavacık, FSM Köprüsü gişeleri, O-2 ve Rüzgarlıbahçe çevresinde hızlı mobil destek ve 7/24 açık oto tamirhane hizmeti. Ara: 0546 661 82 42.',
-    h1: 'Kavacık Yol Yardım ve 7/24 Oto Servis',
+    metaTitle: 'Kavacık 7/24 Oto Çekici & Yol Yardım | İstanbul Yol Yardım',
+    metaDesc: 'Kavacık, FSM Köprüsü gişeleri, O-2 ve Rüzgarlıbahçe çevresinde 7/24 acil oto çekici ve yol yardım. Aracınızı güvenle çeker, dilerseniz gece açık servisimizde onarırız.',
+    h1: 'Kavacık 7/24 Oto Çekici & Yol Yardım',
     lead: 'Fatih Sultan Mehmet Köprüsü Anadolu ayağının hemen yanı başında yer alan Kavacık, hem İstanbul içi iki yaka geçişlerinin hem de şehirlerarası O-2 otoyolu trafiğinin ana kapısıdır. Rüzgarlıbahçe iş merkezlerinden Medipol Üniversitesi kampüsüne, Otağtepe yokuşlarından yeni Riva bağlantı yoluna kadar gün boyu binlerce araç bu düğümden geçer. İstanbul Yol Yardım, kendi 7/24 açık oto tamirhanesinin de hemen yanı başındaki bu stratejik noktada hem yerinde yol yardımı hem de gece açık servis avantajıyla sürücüleri yarı yolda bırakmaz.',
     sections: [
       {
@@ -638,9 +638,9 @@ module.exports = [
     heroAlt: 'Maltepe Küçükyalı ve sahil yolunda 7/24 SUV ve binek yol yardım hizmeti',
     lat: 40.9357,
     lng: 29.1551,
-    metaTitle: 'Maltepe Yol Yardım ve Gece Oto Servis | İstanbul Yol Yardım',
-    metaDesc: 'Maltepe, Küçükyalı, Cevizli, Zümrütevler ve Sahil Yolunda yerinde mobil yol yardım, çekici ve 7/24 açık oto tamirhane desteği: 0546 661 82 42.',
-    h1: 'Maltepe Yol Yardım ve 7/24 Oto Servis',
+    metaTitle: 'Maltepe 7/24 Oto Çekici & Yol Yardım | İstanbul Yol Yardım',
+    metaDesc: 'Maltepe, Küçükyalı, Cevizli, Zümrütevler ve Sahil Yolunda 7/24 acil oto çekici ve yol yardım. Aracınızı güvenle çeker, dilerseniz gece açık servisimizde onarırız: 0546 661 82 42.',
+    h1: 'Maltepe 7/24 Oto Çekici & Yol Yardım',
     lead: 'Turgut Özal Bulvarı sahil hattından E-5 Cevizli ve Küçükyalı kavşaklarına, Başıbüyük ve Zümrütevler yokuşlarından Hilltown ile Piazza alışveriş merkezlerine kadar Maltepe, sahil ile tepe yerleşimlerini birleştiren geniş bir ilçedir. Günün geç saatlerinde Orhangazi Şehir Parkı çıkışında çalışmayan bir araç ya da Süreyyapaşa rampasında hararet yapan bir motor sürücüyü zor durumda bırakabilir. İstanbul Yol Yardım olarak mobil ekibimizle yerinde destek sağlıyor, mekanik arızalı araçları ise gece de açık kendi tamirhanemize ya da dilediğiniz servise taşıyoruz.',
     sections: [
       {

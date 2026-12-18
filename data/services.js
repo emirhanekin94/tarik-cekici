@@ -11,7 +11,7 @@ module.exports = [
       'Parça ve işçilik onayı alınmadan söküm yapılmaz'
     ],
     metaTitle: '7/24 Gece Açık Oto Tamirhane | İstanbul Yol Yardım',
-    metaDesc: 'Gece yolda kalan aracınız sabaha kadar beklemesin. Beykoz merkezli 7/24 nöbetçi tamirhanemizde aynı gece arıza tespiti, onaylı onarım ve yürür teslim.',
+    metaDesc: 'Gece yolda kalan aracınız sabaha kadar beklemesin. Anadolu Yakası merkezli 7/24 nöbetçi servisimizde aynı gece arıza tespiti, onaylı onarım ve yürür teslim.',
     lead: 'Akşam kepenklerin kapandığı saatlerde arızalanan araçları sanayi sokaklarında sabaha bırakmak yerine, doğrudan tam donanımlı nöbetçi atölyemize alıyoruz. Mekanik ve oto elektrik ustalarımız gece vardiyasında lifte aldıkları aracı arıza kodundan fiziksel kontrole kadar inceleyip onayınızla aynı gece trafiğe döndürüyor.',
     sections: [
       {
@@ -37,7 +37,7 @@ module.exports = [
       {
         h2: 'Nöbetçi Atölye Ekipmanları, Teşhis Protokolü ve Araç Koruma',
         paragraphs: [
-          'Beykoz Yeni Mahalle Küçüksu Caddesi üzerindeki merkez atölyemizde gece vardiyası yalnızca temel anahtar takımıyla değil, gündüz servis standardındaki ekipmanla yürütülür. İki sütunlu hidrolik liftler, marka bağımsız OBD-II canlı veri okuyucuları, soğutma basınç test setleri, yakıt manometreleri ve kalibreli tork anahtarları 24 saat faaldir.',
+          'Anadolu Yakası’ndaki 7/24 açık merkez atölyemizde gece vardiyası yalnızca temel anahtar takımıyla değil, gündüz servis standardındaki ekipmanla yürütülür. İki sütunlu hidrolik liftler, marka bağımsız OBD-II canlı veri okuyucuları, soğutma basınç test setleri, yakıt manometreleri ve kalibreli tork anahtarları 24 saat faaldir.',
           'Servise giren her aracın çamurluk örtüleri ve koltuk kılıfları serilir, sökülen eski parçalar tezgâhta ayrıştırılarak sürücüye fiziki olarak ya da fotoğraf-video kaydıyla gösterilir. Onarım bitiminde soğuk-sıcak rölanti dengesi, fan açma eşiği ve kaçak kontrolü doğrulanmadan anahtar teslim edilmez.'
         ],
         bullets: [
@@ -123,7 +123,7 @@ module.exports = [
   },
   {
     slug: 'arizali-arac-servise-cekim',
-    title: 'Yoldan Alıp Servise Çekim',
+    title: '7/24 Acil Oto Çekici & Servise Çekim',
     shortDesc: 'Hareket edemeyen aracınızı İstanbul’un 39 ilçesinden alçak açılı kayar kasayla hasarsız alıyor, nöbetçi servisimize ya da seçtiğiniz adrese taşıyoruz.',
     badge: 'Tek Muhatap',
     image: '/images/svc-servis-cekim.webp',

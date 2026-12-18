@@ -161,6 +161,15 @@ function renderHead({ title, description, canonical, heroDesktop, heroMobile, sc
       ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted',
       wait_for_update: 500
     });
+    window.updateConsent = function (granted) {
+      var st = granted ? 'granted' : 'denied';
+      gtag('consent', 'update', { ad_storage: st, ad_user_data: st, ad_personalization: st, analytics_storage: st });
+      try { localStorage.setItem('gp_cookie_consent', st); } catch (e) {}
+    };
+    try {
+      var savedC = localStorage.getItem('gp_cookie_consent');
+      if (savedC === 'granted' || savedC === 'denied') window.updateConsent(savedC === 'granted');
+    } catch (e) {}
     gtag('js', new Date());${biz.analytics.ga4Id ? `\n    gtag('config', '${esc(biz.analytics.ga4Id)}', { anonymize_ip: true });` : ''}${biz.analytics.adsId ? `\n    gtag('config', '${esc(biz.analytics.adsId)}');` : ''}
   </script>` : ''}
   ${finalSchema ? `<script type="application/ld+json">${JSON.stringify(finalSchema)}</script>` : ''}
@@ -169,7 +178,7 @@ function renderHead({ title, description, canonical, heroDesktop, heroMobile, sc
 
 function renderHeader(activeKey = 'home', regionCtx = null) {
   const title = regionCtx ? `${regionCtx.name.toUpperCase()} YOL YARDIM` : biz.brandName.toUpperCase();
-  const sub = regionCtx ? `7/24 ${regionCtx.name} Yol Yardım & Servis` : biz.tagline;
+  const sub = regionCtx ? `7/24 ${regionCtx.name} Oto Çekici & Yol Yardım` : biz.tagline;
 
   const navLinks = [
     { key: 'home', href: '/', label: 'Ana Sayfa' },

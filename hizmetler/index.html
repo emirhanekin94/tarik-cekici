@@ -57,6 +57,15 @@
       ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted',
       wait_for_update: 500
     });
+    window.updateConsent = function (granted) {
+      var st = granted ? 'granted' : 'denied';
+      gtag('consent', 'update', { ad_storage: st, ad_user_data: st, ad_personalization: st, analytics_storage: st });
+      try { localStorage.setItem('gp_cookie_consent', st); } catch (e) {}
+    };
+    try {
+      var savedC = localStorage.getItem('gp_cookie_consent');
+      if (savedC === 'granted' || savedC === 'denied') window.updateConsent(savedC === 'granted');
+    } catch (e) {}
     gtag('js', new Date());
     gtag('config', 'G-EXFC5Y2XTR', { anonymize_ip: true });
     gtag('config', 'AW-18637168942');
@@ -143,11 +152,11 @@
         </article>
         <article class="service-card">
           <div class="service-media">
-            <img src="/images/svc-servis-cekim.webp" alt="Yoldan Alıp Servise Çekim - İstanbul Yol Yardım" width="640" height="400" loading="lazy" decoding="async">
+            <img src="/images/svc-servis-cekim.webp" alt="7/24 Acil Oto Çekici &amp; Servise Çekim - İstanbul Yol Yardım" width="640" height="400" loading="lazy" decoding="async">
           </div>
           <div class="service-body">
             <span class="service-cat">Tek Muhatap</span>
-            <h3>Yoldan Alıp Servise Çekim</h3>
+            <h3>7/24 Acil Oto Çekici &amp; Servise Çekim</h3>
             <p>Hareket edemeyen aracınızı İstanbul’un 39 ilçesinden alçak açılı kayar kasayla hasarsız alıyor, nöbetçi servisimize ya da seçtiğiniz adrese taşıyoruz.</p>
             <ul class="service-feats">
               <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Dört tekerlek yerden kesik kayar kasa taşıma</span></li><li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>İster 7/24 açık servisimize ister kendi ustanıza teslim</span></li><li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Sevk öncesi kilometre bazlı net taşıma bedeli</span></li>
@@ -542,7 +551,7 @@
         <h3>Hizmetlerimiz</h3>
         <ul>
           <li><a href="/hizmetler/gece-acik-oto-tamirhane.html">7/24 Gece Açık Oto Tamirhane</a></li>
-          <li><a href="/hizmetler/arizali-arac-servise-cekim.html">Yoldan Alıp Servise Çekim</a></li>
+          <li><a href="/hizmetler/arizali-arac-servise-cekim.html">7/24 Acil Oto Çekici &amp; Servise Çekim</a></li>
           <li><a href="/hizmetler/yerinde-aku-takviye-degisim.html">Yerinde Akü Takviye &amp; Değişim</a></li>
           <li><a href="/hizmetler/motor-hararet-acil-onarim.html">Motor, Hararet &amp; Kayış Onarımı</a></li>
           <li><a href="/hizmetler/oto-elektrik-mars-sarj.html">Oto Elektrik, Marş &amp; Şarj Dinamosu</a></li>

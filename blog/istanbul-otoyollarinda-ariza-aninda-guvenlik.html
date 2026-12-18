@@ -7,9 +7,9 @@
   <meta name="description" content="TEM, KMO ve E-5 emniyet şeridinde reflektör mesafesi, yolcu tahliyesi, doğru konum paylaşımı ve otomatik araç çekimi için kritik adımlar.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="google-site-verification" content="Q500FDTjobdJGlszqLCttycecXhphoY6QrFsEDrO2_s">
-  <link rel="canonical" href="https://istanbulacilyolyardim.com/blog/istanbul-otoyollarinda-ariza-aninda-guvenlik.html">
-  <link rel="alternate" hreflang="tr" href="https://istanbulacilyolyardim.com/blog/istanbul-otoyollarinda-ariza-aninda-guvenlik.html">
-  <link rel="alternate" hreflang="x-default" href="https://istanbulacilyolyardim.com/blog/istanbul-otoyollarinda-ariza-aninda-guvenlik.html">
+  <link rel="canonical" href="https://istanbulacilyolyardim.com/blog/istanbul-otoyollarinda-ariza-aninda-guvenlik">
+  <link rel="alternate" hreflang="tr" href="https://istanbulacilyolyardim.com/blog/istanbul-otoyollarinda-ariza-aninda-guvenlik">
+  <link rel="alternate" hreflang="x-default" href="https://istanbulacilyolyardim.com/blog/istanbul-otoyollarinda-ariza-aninda-guvenlik">
   <meta name="theme-color" content="#0F172A">
   <meta name="geo.region" content="TR-34">
   <meta name="geo.placename" content="İstanbul, İstanbul">
@@ -19,7 +19,7 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="TEM ve Kuzey Marmara Otoyolu Arıza Güvenlik Rehberi">
   <meta property="og:description" content="TEM, KMO ve E-5 emniyet şeridinde reflektör mesafesi, yolcu tahliyesi, doğru konum paylaşımı ve otomatik araç çekimi için kritik adımlar.">
-  <meta property="og:url" content="https://istanbulacilyolyardim.com/blog/istanbul-otoyollarinda-ariza-aninda-guvenlik.html">
+  <meta property="og:url" content="https://istanbulacilyolyardim.com/blog/istanbul-otoyollarinda-ariza-aninda-guvenlik">
   <meta property="og:image" content="https://istanbulacilyolyardim.com/images/blog-otoyol.webp">
   <meta property="og:image:width" content="800">
   <meta property="og:image:height" content="600">
@@ -57,11 +57,20 @@
       ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted',
       wait_for_update: 500
     });
+    window.updateConsent = function (granted) {
+      var st = granted ? 'granted' : 'denied';
+      gtag('consent', 'update', { ad_storage: st, ad_user_data: st, ad_personalization: st, analytics_storage: st });
+      try { localStorage.setItem('gp_cookie_consent', st); } catch (e) {}
+    };
+    try {
+      var savedC = localStorage.getItem('gp_cookie_consent');
+      if (savedC === 'granted' || savedC === 'denied') window.updateConsent(savedC === 'granted');
+    } catch (e) {}
     gtag('js', new Date());
     gtag('config', 'G-EXFC5Y2XTR', { anonymize_ip: true });
     gtag('config', 'AW-18637168942');
   </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"TEM ve Kuzey Marmara Otoyolu’nda Arıza Anında Güvenlik","description":"TEM, KMO ve E-5 emniyet şeridinde reflektör mesafesi, yolcu tahliyesi, doğru konum paylaşımı ve otomatik araç çekimi için kritik adımlar.","image":"https://istanbulacilyolyardim.com/images/blog-otoyol.webp","datePublished":"2026-03-26","dateModified":"2026-03-26","author":{"@id":"https://istanbulacilyolyardim.com/#business"},"publisher":{"@id":"https://istanbulacilyolyardim.com/#business"},"mainEntityOfPage":"https://istanbulacilyolyardim.com/blog/istanbul-otoyollarinda-ariza-aninda-guvenlik.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://istanbulacilyolyardim.com/"},{"@type":"ListItem","position":2,"name":"Sürücü Rehberi","item":"https://istanbulacilyolyardim.com/blog/"},{"@type":"ListItem","position":3,"name":"TEM ve Kuzey Marmara Otoyolu’nda Arıza Anında Güvenlik"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Otoyolda sol lastiğim patladı, kendim değiştirmeli miyim?","acceptedAnswer":{"@type":"Answer","text":"Trafik şeridine bakan sol tekerlekte kriko kurup diz çökerek lastik değiştirmek son derece tehlikelidir. Aracınız güvenli bir cepte değilse kendi başınıza şerit kenarında uğraşmak yerine tepe ikazlı mobil yol yardım ekibi çağırmanız gerekir."}},{"@type":"Question","name":"Emniyet şeridinde telefonumun şarjı bitmek üzereyse ilk ne yapmalıyım?","acceptedAnswer":{"@type":"Answer","text":"Önce 0546 661 82 42 hattını arayıp plaka, marka, seyir yönü ve en yakın kilometre/tabela bilgisini verin, ardından WhatsApp’tan tek bir sabit konum gönderip telefonu güç tasarrufuna alın."}},{"@type":"Question","name":"Otoyolda yakıtım biterse ceza kesilir mi veya araç çekilmek zorunda mı?","acceptedAnswer":{"@type":"Answer","text":"Trafiği aksatmadan emniyet şeridine çekildiyseniz mobil ekibimiz güvenli yakıt takviyesiyle aracınızı en yakın akaryakıt istasyonuna ulaştırabilir. Dizel araçlarda yakıt sistemi hava yaptıysa yerinde müdahale gerekebilir."}},{"@type":"Question","name":"Gece KMO veya TEM’den çekilen aracım aynı gece tamirhaneye alınır mı?","acceptedAnswer":{"@type":"Answer","text":"Evet. Otoyoldan tahliye edilen aracınızı doğrudan 7/24 açık atölyemize indiriyor, nöbetçi ustalarımızla aynı gece arıza tespiti ve onaylı onarım sürecini başlatıyoruz."}}]},{"@type":"WebPage","@id":"https://istanbulacilyolyardim.com/blog/istanbul-otoyollarinda-ariza-aninda-guvenlik.html#webpage","url":"https://istanbulacilyolyardim.com/blog/istanbul-otoyollarinda-ariza-aninda-guvenlik.html","name":"TEM ve Kuzey Marmara Otoyolu Arıza Güvenlik Rehberi","description":"TEM, KMO ve E-5 emniyet şeridinde reflektör mesafesi, yolcu tahliyesi, doğru konum paylaşımı ve otomatik araç çekimi için kritik adımlar.","inLanguage":"tr-TR","isPartOf":{"@id":"https://istanbulacilyolyardim.com/#website"},"about":{"@id":"https://istanbulacilyolyardim.com/#business"},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".hero-lead",".prose-article h2",".faq-ans"]}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"TEM ve Kuzey Marmara Otoyolu’nda Arıza Anında Güvenlik","description":"TEM, KMO ve E-5 emniyet şeridinde reflektör mesafesi, yolcu tahliyesi, doğru konum paylaşımı ve otomatik araç çekimi için kritik adımlar.","image":"https://istanbulacilyolyardim.com/images/blog-otoyol.webp","datePublished":"2026-03-26","dateModified":"2026-03-26","author":{"@id":"https://istanbulacilyolyardim.com/#business"},"publisher":{"@id":"https://istanbulacilyolyardim.com/#business"},"mainEntityOfPage":"https://istanbulacilyolyardim.com/blog/istanbul-otoyollarinda-ariza-aninda-guvenlik"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://istanbulacilyolyardim.com/"},{"@type":"ListItem","position":2,"name":"Sürücü Rehberi","item":"https://istanbulacilyolyardim.com/blog/"},{"@type":"ListItem","position":3,"name":"TEM ve Kuzey Marmara Otoyolu’nda Arıza Anında Güvenlik"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Otoyolda sol lastiğim patladı, kendim değiştirmeli miyim?","acceptedAnswer":{"@type":"Answer","text":"Trafik şeridine bakan sol tekerlekte kriko kurup diz çökerek lastik değiştirmek son derece tehlikelidir. Aracınız güvenli bir cepte değilse kendi başınıza şerit kenarında uğraşmak yerine tepe ikazlı mobil yol yardım ekibi çağırmanız gerekir."}},{"@type":"Question","name":"Emniyet şeridinde telefonumun şarjı bitmek üzereyse ilk ne yapmalıyım?","acceptedAnswer":{"@type":"Answer","text":"Önce 0546 661 82 42 hattını arayıp plaka, marka, seyir yönü ve en yakın kilometre/tabela bilgisini verin, ardından WhatsApp’tan tek bir sabit konum gönderip telefonu güç tasarrufuna alın."}},{"@type":"Question","name":"Otoyolda yakıtım biterse ceza kesilir mi veya araç çekilmek zorunda mı?","acceptedAnswer":{"@type":"Answer","text":"Trafiği aksatmadan emniyet şeridine çekildiyseniz mobil ekibimiz güvenli yakıt takviyesiyle aracınızı en yakın akaryakıt istasyonuna ulaştırabilir. Dizel araçlarda yakıt sistemi hava yaptıysa yerinde müdahale gerekebilir."}},{"@type":"Question","name":"Gece KMO veya TEM’den çekilen aracım aynı gece tamirhaneye alınır mı?","acceptedAnswer":{"@type":"Answer","text":"Evet. Otoyoldan tahliye edilen aracınızı doğrudan 7/24 açık atölyemize indiriyor, nöbetçi ustalarımızla aynı gece arıza tespiti ve onaylı onarım sürecini başlatıyoruz."}}]},{"@type":"WebPage","@id":"https://istanbulacilyolyardim.com/blog/istanbul-otoyollarinda-ariza-aninda-guvenlik#webpage","url":"https://istanbulacilyolyardim.com/blog/istanbul-otoyollarinda-ariza-aninda-guvenlik","name":"TEM ve Kuzey Marmara Otoyolu Arıza Güvenlik Rehberi","description":"TEM, KMO ve E-5 emniyet şeridinde reflektör mesafesi, yolcu tahliyesi, doğru konum paylaşımı ve otomatik araç çekimi için kritik adımlar.","inLanguage":"tr-TR","isPartOf":{"@id":"https://istanbulacilyolyardim.com/#website"},"about":{"@id":"https://istanbulacilyolyardim.com/#business"},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".hero-lead",".prose-article h2",".faq-ans"]}}]}</script>
 </head>
 <body data-theme="modern-bento">
 
@@ -353,7 +362,7 @@
         <h3>Hizmetlerimiz</h3>
         <ul>
           <li><a href="/hizmetler/gece-acik-oto-tamirhane.html">7/24 Gece Açık Oto Tamirhane</a></li>
-          <li><a href="/hizmetler/arizali-arac-servise-cekim.html">Yoldan Alıp Servise Çekim</a></li>
+          <li><a href="/hizmetler/arizali-arac-servise-cekim.html">7/24 Acil Oto Çekici &amp; Servise Çekim</a></li>
           <li><a href="/hizmetler/yerinde-aku-takviye-degisim.html">Yerinde Akü Takviye &amp; Değişim</a></li>
           <li><a href="/hizmetler/motor-hararet-acil-onarim.html">Motor, Hararet &amp; Kayış Onarımı</a></li>
           <li><a href="/hizmetler/oto-elektrik-mars-sarj.html">Oto Elektrik, Marş &amp; Şarj Dinamosu</a></li>
