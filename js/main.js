@@ -7,38 +7,16 @@
   var BRAND = cfg.brandName || 'İstanbul Yol Yardım';
   var lastCallConvTs = 0;
 
-  // Deferred GA4 & Google Ads Loader (PageSpeed 100 safe — zero render blocking)
-  var gtagLoaded = false;
+  // Eager <head> gtag.js loaded on all pages — keep safe queue fallback if blocked
   window.dataLayer = window.dataLayer || [];
   if (typeof window.gtag !== 'function') {
     window.gtag = function () { window.dataLayer.push(arguments); };
-  }
-  function loadGtagOnce() {
-    if (gtagLoaded) return;
-    var primaryId = cfg.ga4Id || cfg.adsId || '';
-    if (!primaryId) return;
-    gtagLoaded = true;
-    window.gtag('js', new Date());
-    if (cfg.ga4Id) window.gtag('config', cfg.ga4Id, { anonymize_ip: true });
-    if (cfg.adsId) window.gtag('config', cfg.adsId);
-    var s = document.createElement('script');
-    s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(primaryId);
-    document.head.appendChild(s);
-  }
-  ['pointerdown', 'click', 'touchstart', 'scroll', 'keydown'].forEach(function (evt) {
-    window.addEventListener(evt, loadGtagOnce, { once: true, passive: true });
-  });
-  if ('requestIdleCallback' in window) {
-    window.requestIdleCallback(loadGtagOnce, { timeout: 3500 });
-  } else {
-    setTimeout(loadGtagOnce, 3500);
   }
 
   window.gtag_report_conversion = function (sendTo, cb) {
     var target = sendTo || cfg.adsCallConversion || '';
     var now = Date.now();
-    if (!target || now - lastCallConvTs < 1500) {
+    if (!target || now - lastCallConvTs < 2000) {
       if (typeof cb === 'function') cb();
       return true;
     }
@@ -161,7 +139,7 @@
       updateStickyDesktop();
     }
 
-    // 6. Global Phone & WhatsApp Click Tracking (iOS-Safe)
+    // 6. Global Phone & WhatsApp Click Tracking (Capture-phase, iOS-Safe, instant beacon)
     document.addEventListener('click', function (e) {
       var tel = e.target.closest('a[href^="tel:"]');
       if (tel) {
@@ -174,7 +152,7 @@
       if (wp) {
         e.preventDefault();
         var region = wp.getAttribute('data-region') || 'İstanbul';
-        var msg = 'Merhaba ' + BRAND + ', acil yol yardım / 7/24 servis desteğine ihtiyacım var. Bulunduğum Bölge: ' + region + ' (Konumumu hemen paylaşıyorum.)';
+        var msg = 'Merhaba ' + BRAND + ', acil yol yardım / çekici desteğine ihtiyacım var. Bulunduğum Bölge: ' + region + ' (Konumumu hemen paylaşıyorum.)';
         var url = 'https://api.whatsapp.com/send?phone=' + PHONE + '&text=' + encodeURIComponent(msg);
         trackEvent('click_whatsapp', { region: region });
         if (cfg.adsWhatsappConversion) {
@@ -185,6 +163,6 @@
           setTimeout(function () { window.location.href = url; }, 90);
         }
       }
-    });
+    }, true);
   });
 })();

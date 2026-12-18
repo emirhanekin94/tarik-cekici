@@ -147,7 +147,22 @@ function renderHead({ title, description, canonical, heroDesktop, heroMobile, sc
   <noscript><link rel="stylesheet" href="${fontsUrl}"></noscript>
   <link rel="stylesheet" href="/css/style.css?v=5">
 
-  <script>window.__SITE_ADS__=${adsConfig};</script>
+  <script>window.__SITE_ADS__=${adsConfig};</script>${biz.analytics.adsId || biz.analytics.ga4Id ? `
+  <script async src="https://www.googletagmanager.com/gtag/js?id=${esc(biz.analytics.adsId || biz.analytics.ga4Id)}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+      region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB'],
+      wait_for_update: 500
+    });
+    gtag('consent', 'default', {
+      ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted',
+      wait_for_update: 500
+    });
+    gtag('js', new Date());${biz.analytics.ga4Id ? `\n    gtag('config', '${esc(biz.analytics.ga4Id)}', { anonymize_ip: true });` : ''}${biz.analytics.adsId ? `\n    gtag('config', '${esc(biz.analytics.adsId)}');` : ''}
+  </script>` : ''}
   ${finalSchema ? `<script type="application/ld+json">${JSON.stringify(finalSchema)}</script>` : ''}
 </head>`;
 }
@@ -299,7 +314,7 @@ function renderStickyActions(regionName = 'İstanbul') {
     <span>KONUM AT</span>
   </button>
 </div>
-<script src="/js/main.js?v=4" defer></script>
+<script src="/js/main.js?v=5" defer></script>
 <script src="https://getpin-ads-guard.getpindijital.workers.dev/guard.js?site=${biz.adsGuardSiteId}" defer></script>
 </body>
 </html>`;

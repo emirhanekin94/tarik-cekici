@@ -25,9 +25,9 @@ module.exports = {
   analytics: {
     searchConsoleVerification: 'Q500FDTjobdJGlszqLCttycecXhphoY6QrFsEDrO2_s',
     ga4Id: 'G-EXFC5Y2XTR',
-    adsId: '',
-    adsCallConversion: '',
-    adsWhatsappConversion: ''
+    adsId: 'AW-18637168942',
+    adsCallConversion: 'AW-18637168942/-M7uCL6wkc8dEK7C8rZF',
+    adsWhatsappConversion: 'AW-18637168942/WLqnCMGwkc8dEK7C8rZF'
   },
   adsGuardSiteId: 'istanbul-yolyardim'
 };
