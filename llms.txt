@@ -37,7 +37,7 @@
 - [Üsküdar Yol Yardım](https://istanbulacilyolyardim.com/bolgeler/uskudar-yol-yardim.html) (Anadolu Yakası): 15 Temmuz Köprüsü, Altunizade, Çengelköy
 - [Beşiktaş Yol Yardım](https://istanbulacilyolyardim.com/bolgeler/besiktas-yol-yardim.html) (Avrupa Yakası): Levent, Etiler, Barbaros Bulvarı, Ortaköy
 - [Şişli Yol Yardım](https://istanbulacilyolyardim.com/bolgeler/sisli-yol-yardim.html) (Avrupa Yakası): Mecidiyeköy, Çağlayan, Okmeydanı, Nişantaşı
-- [Beykoz Yol Yardım](https://istanbulacilyolyardim.com/bolgeler/beykoz-yol-yardim.html) (Anadolu Yakası): Kavacık, FSM Köprüsü, Çubuklu, Riva Yolu
+- [Beykoz Yol Yardım](https://istanbulacilyolyardim.com/bolgeler/beykoz-yol-yardim.html) (Anadolu Yakası): Kavacık, FSM Köprüsü, Çubuklu, Anadolu Hisarı, Paşabahçe
 - [Kavacık Yol Yardım](https://istanbulacilyolyardim.com/bolgeler/kavacik-yol-yardim.html) (Anadolu Yakası): FSM Gişeleri, O-2 Bağlantısı, Rüzgarlıbahçe
 - [Pendik Yol Yardım](https://istanbulacilyolyardim.com/bolgeler/pendik-yol-yardim.html) (Anadolu Yakası): E-5, Kurtköy, Sabiha Gökçen, Kaynarca
 - [Kartal Yol Yardım](https://istanbulacilyolyardim.com/bolgeler/kartal-yol-yardim.html) (Anadolu Yakası): D-100, Soğanlık, Yakacık, Sahil Yolu
@@ -53,8 +53,8 @@
 - [Beylikdüzü Yol Yardım](https://istanbulacilyolyardim.com/bolgeler/beylikduzu-yol-yardim.html) (Avrupa Yakası): E-5 Haramidere, Yakuplu, Gürpınar
 - [Esenyurt Yol Yardım](https://istanbulacilyolyardim.com/bolgeler/esenyurt-yol-yardim.html) (Avrupa Yakası): TEM Esenyurt, Hadımköy Bağlantısı, Kıraç
 - [Avcılar Yol Yardım](https://istanbulacilyolyardim.com/bolgeler/avcilar-yol-yardim.html) (Avrupa Yakası): E-5 Firuzköy, Ambarlı, Üniversite Kavşağı
-- [TEM Otoyolu Yol Yardım](https://istanbulacilyolyardim.com/bolgeler/tem-otoyolu-yol-yardim.html) (Otoyol Hattı): FSM & Mahmutbey – Çamlıca – Kurtköy Hattı
-- [Kuzey Marmara (KMO) Yol Yardım](https://istanbulacilyolyardim.com/bolgeler/kuzey-marmara-otoyolu-yol-yardim.html) (Otoyol Hattı): YSS Köprüsü, Paşaköy, Kurnaköy, Başakşehir
+- [TEM Otoyolu Yol Yardım](https://istanbulacilyolyardim.com/bolgeler/tem-otoyolu-yol-yardim.html) (Otoyol Hattı): FSM Köprüsü – Ümraniye – Çamlıca – Kurtköy – Gebze Hattı
+- [Kuzey Marmara (KMO) Yol Yardım](https://istanbulacilyolyardim.com/bolgeler/kuzey-marmara-otoyolu-yol-yardim.html) (Otoyol Hattı): 3. Köprü (YSS) – Çekmeköy – Sancaktepe/Paşaköy – Kurnaköy – Gebze
 - [Fatih Yol Yardım](https://istanbulacilyolyardim.com/bolgeler/fatih-yol-yardim.html) (Avrupa Yakası): Vatan Cd., Millet Cd., Aksaray, Yenikapı, Eminönü
 - [Beyoğlu Yol Yardım](https://istanbulacilyolyardim.com/bolgeler/beyoglu-yol-yardim.html) (Avrupa Yakası): Taksim, Karaköy, Tarlabaşı, Dolapdere, Kasımpaşa
 - [Kağıthane Yol Yardım](https://istanbulacilyolyardim.com/bolgeler/kagithane-yol-yardim.html) (Avrupa Yakası): Cendere Cd., Hasdal, Çağlayan, Seyrantepe, Tüneller
