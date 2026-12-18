@@ -354,6 +354,10 @@ ${renderHeader('home', null)}
       <div class="hero-copy">
         <h1>İstanbul 7/24 <span class="accent">Oto Çekici</span> &amp; Acil Yol Yardım</h1>
         <p class="hero-lead">Yolda kalan aracınız için 7/24 acil oto çekici ve yerinde yol yardım yönlendiriyoruz; yürümeyen araçları dilerseniz <strong>7/24 açık kendi servisimizde gece vakti bile onarıp teslim ediyoruz.</strong></p>
+        <a href="tel:${biz.phoneHref}" class="inline-call-cta home-mobile-call" data-call-placement="home_hero_mobile_call">
+          ${ICONS.phone}
+          <span>${biz.phoneDisplay} — Hemen Ara</span>
+        </a>
         <ul class="hero-points">
           <li>${ICONS.check}<span>7/24 acil oto çekici ve hasarsız araç kurtarma</span></li>
           <li>${ICONS.check}<span>Yerinde akü takviye, elektrik ve yol yardım desteği</span></li>
@@ -496,6 +500,21 @@ ${renderHeader('home', null)}
   </section>
 
   ${renderStepsSection('section-tint')}
+
+  <section class="home-mid-cta-band" aria-label="7/24 Acil Arama Hattı">
+    <div class="container">
+      <div class="midpage-call-box">
+        <div class="midpage-call-copy">
+          <strong>İstanbul’da Yolda mı Kaldınız? Hemen Ekip Yönlendirelim</strong>
+          <span>7/24 acil oto çekici, yerinde akü/lastik desteği ve gece açık tamirhane için tek telefon.</span>
+        </div>
+        <a href="tel:${biz.phoneHref}" class="inline-call-cta" data-call-placement="sayfa_ortasi_arama_butonu">
+          ${ICONS.phone}
+          <span>${biz.phoneDisplay} — Hemen Ara</span>
+        </a>
+      </div>
+    </div>
+  </section>
 
   <section id="bolgeler" class="section section-white">
     <div class="container">
@@ -845,27 +864,16 @@ function buildRegionPages() {
 ${renderHeader('regions', r)}
 
 <main id="main-content">
-  <section class="hero-section hero-clean">
+  <section class="hero-section hero-clean hero-region">
     <div class="container hero-grid">
       <div class="hero-copy">
         ${renderBreadcrumb(bc)}
         <h1>${esc(r.h1)}</h1>
         <p class="hero-lead">${esc(r.lead)}</p>
-        <ul class="hero-points">
-          <li>${ICONS.check}<span>${esc(r.name)} 7/24 acil oto çekici ve hasarsız araç kurtarma</span></li>
-          <li>${ICONS.check}<span>Yerinde akü takviye, elektrik ve hızlı yol yardım desteği</span></li>
-          <li>${ICONS.check}<span>Dilerseniz 7/24 açık nöbetçi servisimizde aynı gece onarım</span></li>
-        </ul>
-        <div class="hero-desktop-actions">
-          <a href="tel:${biz.phoneHref}" class="btn-cta-call" data-call-placement="hero_orta_arama_butonu">
-            ${ICONS.phone}
-            <span>${biz.phoneDisplay} · Hemen Ara</span>
-          </a>
-          <button type="button" class="btn-cta-wa btn-send-location" data-region="${esc(r.name)}">
-            ${ICONS.whatsapp}
-            <span>WhatsApp Konum Gönder</span>
-          </button>
-        </div>
+        <a href="tel:${biz.phoneHref}" class="inline-call-cta" data-call-placement="hero_orta_arama_butonu">
+          ${ICONS.phone}
+          <span>${biz.phoneDisplay} — Hemen Ara</span>
+        </a>
       </div>
 
       <figure class="hero-photo-wrap">
@@ -904,16 +912,16 @@ ${renderHeader('regions', r)}
           (sec, sIdx) => `
           <h2>${esc(sec.h2)}</h2>
           ${sec.paragraphs.map(p => `<p>${esc(p)}</p>`).join('\n          ')}
-          ${sIdx === 1
+          ${sIdx === 0
               ? `
-          <div class="mid-call-banner">
-            <div>
-              <strong>${esc(r.name)} Bölgesinde Yolda mı Kaldınız?</strong>
-              <p>Arızanızı anlatın; yerinde müdahale veya 7/24 açık servisimize çekim için anında destek alın.</p>
+          <div class="midpage-call-box">
+            <div class="midpage-call-copy">
+              <strong>${esc(r.name)} Bölgesinde Acil Çekici veya Yol Yardım mı Lazım?</strong>
+              <span>7/24 doğrudan saha ekibimize ulaşın; yerinde müdahale veya açık tamirhanemize çekim için net fiyat alın.</span>
             </div>
-            <a href="tel:${biz.phoneHref}" class="mid-call-btn" data-call-placement="sayfa_ortasi_arama_butonu">
+            <a href="tel:${biz.phoneHref}" class="inline-call-cta" data-call-placement="sayfa_ortasi_arama_butonu">
               ${ICONS.phone}
-              <span>${biz.phoneDisplay}</span>
+              <span>${biz.phoneDisplay} — Hemen Ara</span>
             </a>
           </div>`
               : ''

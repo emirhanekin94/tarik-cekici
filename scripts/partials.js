@@ -145,7 +145,7 @@ function renderHead({ title, description, canonical, heroDesktop, heroMobile, sc
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="${fontsUrl}" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="${fontsUrl}"></noscript>
-  <link rel="stylesheet" href="/css/style.css?v=5">
+  <link rel="stylesheet" href="/css/style.css?v=6">
 
   <script>window.__SITE_ADS__=${adsConfig};</script>${biz.analytics.adsId || biz.analytics.ga4Id ? `
   <script async src="https://www.googletagmanager.com/gtag/js?id=${esc(biz.analytics.adsId || biz.analytics.ga4Id)}"></script>

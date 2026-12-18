@@ -381,62 +381,62 @@ module.exports = [
     slug: 'beykoz',
     name: 'Beykoz',
     side: 'Anadolu Yakası',
-    arteries: 'Kavacık, FSM Köprüsü, Çubuklu, Riva Yolu',
+    arteries: 'Kavacık, FSM Köprüsü, Çubuklu, Anadolu Hisarı, Paşabahçe',
     hero: '/images/reg-suv-profil.webp',
-    heroAlt: 'Beykoz Riva Yolu ve Çubuklu sahil hattında SUV araç yol yardım ve kurtarma hizmeti',
+    heroAlt: 'Beykoz Kavacık, Çubuklu ve Anadolu Hisarı hattında 7/24 acil oto çekici ve yol yardım hizmeti',
     lat: 41.1325,
     lng: 29.0919,
     metaTitle: 'Beykoz 7/24 Oto Çekici & Yol Yardım | İstanbul Yol Yardım',
-    metaDesc: 'Beykoz, Kavacık, Çubuklu, Riva Yolu ve Acarkent çevresinde 7/24 acil oto çekici, yol yardım ve gece açık oto servis desteği: 0546 661 82 42.',
+    metaDesc: 'Beykoz Merkez, Kavacık, FSM Köprüsü, Çubuklu, Anadolu Hisarı, Paşabahçe ve Acarkent çevresinde 7/24 acil oto çekici, yol yardım ve gece açık servis: 0546 661 82 42.',
     h1: 'Beykoz 7/24 Oto Çekici & Yol Yardım',
-    lead: 'Anadolu Hisarı ve Kanlıca sahil şeridinden Riva Yolu orman geçişlerine, Acarkent ile Çavuşbaşı sırtlarından Polonezköy virajlarına kadar Beykoz geniş ve engebeli bir coğrafyaya yayılır. Aydınlatmanın azaldığı orman yollarında ya da gece geç saatte sahil hattında arıza yaşandığında güvenilir bir ekibe ulaşmak büyük önem taşır. İstanbul Yol Yardım olarak Beykoz merkezli 7/24 açık kendi oto tamirhanemiz ve bölge yollarına hakim mobil ekiplerimizle hem yerinde destek hem de gece boyunca aktif mekanik onarım sunuyoruz.',
+    lead: 'Anadolu Hisarı ve Kanlıca sahil şeridinden Kavacık ve FSM Köprüsü bağlantısına, Çubuklu ve Paşabahçe’den Acarkent ile Göksu tepelerine kadar Beykoz merkez hattında yolda kaldığınızda hızlı ve güvenilir bir ekibe ulaşmak büyük önem taşır. İstanbul Yol Yardım olarak 7/24 acil oto çekici, yerinde akü-elektrik desteği ve dilerseniz gece boyunca açık kendi oto servisimizde aynı gece onarım imkânı sunuyoruz.',
     sections: [
       {
-        h2: 'Riva Yolu, Polonezköy ve Çavuşbaşı Orman Güzergahlarında Güvenli Destek',
+        h2: 'Kavacık, FSM Köprüsü ve Anadolu Hisarı Hattında 7/24 Oto Çekici',
         paragraphs: [
-          'Mahmutşevketpaşa, Polonezköy, Cumhuriyet Köyü, Anadolufeneri ve Riva Yolu boyunca uzanan kırsal ve ormanlık yollarda yol kenarı taşları, gece soğuğu ve keskin virajlar lastik yarılmaları ile süspansiyon hasarlarını artırır. Cep telefonunun zayıf çektiği noktalarda dahi WhatsApp veya sesli konum tarifiyle sürücülerin yerini hızla tespit ediyoruz.',
-          'Stepne değişimi, akü takviyesi veya basit elektrik bağlantıları yerinde giderilir. Alt takım kırılması, radyatör delinmesi ya da şarjsız kalma gibi yürümeye engel durumlarda ise 4x4 ve SUV modeller dahil tüm binek araçları kayar kasalı çekicimizle emniyetle alıyoruz.'
+          'Kavacık O-2 bağlantısı, FSM Köprüsü Anadolu çıkışı, Küçüksu, Göksu ve Anadolu Hisarı geçişlerinde akşam yoğunluğunda veya gece saatlerinde yaşanan hararet, marş basmama, baskı balata ve lastik arızalarında dakikalar içinde koordinasyon kuruyoruz. Konumunuzu paylaştığınızda mobil ekibimiz ya da oto çekicimiz en kısa güzergâhtan yola çıkar.',
+          'Akü takviyesi veya basit elektrik aksaklıkları bulunduğunuz noktada çözülür. Yürümeyen, şanzımanı kilitlenen veya kazalı binek ve SUV araçları ise dört tekerlek sabitlemeli güvenli taşıma ile hasarsız şekilde alıyoruz.'
         ]
       },
       {
-        h2: 'Beykoz İçinde 7/24 Açık Kendi Oto Tamirhanemizle Kesintisiz Onarım',
+        h2: 'Beykoz Merkezde 7/24 Açık Kendi Oto Servisimizle Kesintisiz Çözüm',
         paragraphs: [
-          'İlçenin en büyük avantajlarından biri, aracınızı başka bir yakaya ya da sabaha kadar bekleyeceğiniz kapalı bir sanayi sitesine taşımak zorunda kalmamanızdır. Beykoz Kavacık ekseninde konumlanan ve gece boyunca açık olan kendi oto tamirhanemizde mekanik ve elektrik ustalarımız vardiyalı biçimde çalışır.',
-          'Paşabahçe, Soğuksu, Tokatköy veya Beykoz Konakları civarında gece saat 03:00 sularında hararet yapan, kayışı kopan ya da yakıt pompası arızalanan otomobiliniz doğrudan lifte alınır. OBD cihazıyla arıza kodları okunur, şeffaf fiyat bilgisi paylaşılır ve onayınızla onarım aynı gece yapılır. Elbette dilerseniz aracınızı tercih ettiğiniz başka bir yetkili servise de nakledebiliriz.'
+          'Bölgedeki en büyük avantajınız, arızalanan aracınızı sabaha kadar bekleyeceğiniz kapalı bir sanayi sitesine bırakmak zorunda kalmamanızdır. Kavacık ekseninde konumlanan ve gece boyunca açık olan kendi oto servisimizde mekanik ve elektrik ustalarımız vardiyalı biçimde çalışır.',
+          'Paşabahçe, Soğuksu, İncirköy veya Beykoz Konakları civarında gece saat 03:00 sularında hararet yapan, kayışı kopan ya da yakıt pompası arızalanan aracınızı dilerseniz doğrudan lifte alıyoruz. Bilgisayarlı arıza tespiti sonrası net fiyat onayı ile onarım aynı gece yapılır; dilerseniz seçtiğiniz başka bir servise veya adrese de teslim ederiz.'
         ]
       },
       {
         h2: 'Çubuklu, Kanlıca ve Acarkent Yokuşlarında SUV ve Binek Kurtarma',
         paragraphs: [
-          'Çubuklu-İstinye arabalı vapur iskelesi çevresi, Kanlıca sahil yolu ve Anadolu Hisarı dar geçişlerinde özellikle hafta sonları park ve trafik yoğunluğu artar. Acarkent, Göksu ve Ortaçeşme tepelerine çıkan dik eğimlerde ise kış aylarında don kaynaklı akü zayıflamaları ve fren-debriyaj arızaları sıklıkla yaşanır.',
-          'Saha araçlarımız Beykoz içi kestirme güzergahları ve güncel trafik akışını yakından bildiği için zaman kaybetmeden yola çıkar. Büyük hacimli SUV ve otomatik şanzımanlı araçlar, dört tekerlek sabitleme sistemleriyle hasar riski olmadan taşınır.'
+          'Çubuklu-İstinye arabalı vapur iskelesi çevresi, Kanlıca sahil yolu ve Anadolu Hisarı dar geçişlerinde özellikle hafta sonları park ve trafik yoğunluğu artar. Acarkent, Göksu ve Paşabahçe sırtlarına çıkan dik eğimlerde ise kış aylarında akü zayıflamaları ve fren-debriyaj arızaları sıklıkla yaşanır.',
+          'Saha araçlarımız Beykoz içi kestirme güzergâhları ve güncel trafik akışını yakından bildiği için zaman kaybetmeden yola çıkar. Büyük hacimli SUV ve otomatik şanzımanlı araçlar hasar riski olmadan güvenle taşınır.'
         ]
       }
     ],
     fieldNote: {
-      title: 'Beykoz Saha Hatırlatması: Kış Sabahları ve Orman Yolu Lastik Basıncı',
-      text: 'Polonezköy, Acarkent ve Çavuşbaşı gibi yüksek kesimlerde gece sıcaklığı sahile göre birkaç derece daha düşük seyreder. Zayıf aküler ilk soğuk gecede marş çevirmeyi bırakır; ayrıca Riva Yolu bozuk zeminlerinde düşük basınçlı lastikle ilerlemek yanak çatlamasına neden olur.'
+      title: 'Beykoz Saha Hatırlatması: Sahil ve Dik Yokuşlarda Akü & Fren Kontrolü',
+      text: 'Acarkent, Göksu ve Çubuklu sırtlarında kış sabahları zayıf aküler marş çevirmeyi bırakabilir. Elektronik park freni kilitlenen veya çalışmayan araçları zorlamadan hemen çekici talep etmek şanzıman ve fren sistemini korur.'
     },
     faqs: [
       {
-        q: 'Riva Yolu veya Polonezköy orman yolunda gece aracım arızalanırsa destek alabilir miyim?',
-        a: 'Evet. Beykoz kırsal ve orman yollarının tamamına 7/24 hizmet veriyoruz. Konumunuzu paylaştığınızda mobil ekibimiz veya çekicimiz en seri güzergahtan gelerek aracınızı güvenli şekilde alır.'
+        q: 'Kavacık, Çubuklu veya Paşabahçe’de gece aracım arızalanırsa çekici gelir mi?',
+        a: 'Evet. Kavacık, FSM Köprüsü, Anadolu Hisarı, Kanlıca, Çubuklu, Paşabahçe, Acarkent ve Beykoz Merkez hattında 7/24 acil oto çekici ve yol yardım hizmeti veriyoruz.'
       },
       {
-        q: 'Beykoz içindeki tamirhaneniz gerçekten gece saatlerinde ve pazar günleri açık mı?',
-        a: 'Evet, İstanbul Yol Yardım bünyesindeki kendi oto tamirhanemiz haftanın 7 günü 24 saat aktiftir. Gece nöbetçi ustalarımız OBD arıza teşhisi ve mekanik onarımları önceden onayladığınız fiyatla gerçekleştirir.'
+        q: '7/24 açık servisiniz gerçekten gece saatlerinde ve pazar günleri açık mı?',
+        a: 'Evet, İstanbul Yol Yardım bünyesindeki kendi oto servisimiz haftanın 7 günü 24 saat aktiftir. Yolda kalan aracınızı dilerseniz gece nöbetçi ustalarımıza çektirip onaylı fiyatla aynı gece onartabilirsiniz.'
       },
       {
         q: 'Çubuklu arabalı vapur iskelesinde aküm bitti, çekiciye gerek kalmadan yardım gelir mi?',
         a: 'Mobil yol yardım aracımız akü test cihazı ve yedek akülerle iskele alanına ulaşır. Sorun akü kaynaklıysa aracınız yerinden kımıldatılmadan takviye veya değişim işlemi tamamlanır.'
       },
       {
-        q: 'Acarkent veya Beykoz Konakları site içine çekici ve mobil servis giriş yapabiliyor mu?',
+        q: 'Acarkent veya Beykoz Konakları site içine çekici giriş yapabiliyor mu?',
         a: 'Site güvenliğine plaka ve yönlendirme bilgisini iletmeniz halinde kurallara uygun biçimde doğrudan villanızın veya otoparkınızın önüne kadar gelip yerinde müdahale ya da çekim yapıyoruz.'
       },
       {
         q: '4x4 otomatik SUV aracım arızalandı, çekim sırasında diferansiyele zarar gelir mi?',
-        a: 'Dört çeker ve otomatik araçları kesinlikle çekerek sürüklemiyoruz. Araç tamamen kayar platform üstüne alınır; tekerlekler kilitliyse özel aparatlar kullanılarak aktarma organları bütünüyle korunur.'
+        a: 'Dört çeker ve otomatik araçları kesinlikle sürüklemiyoruz. Araç tamamen platform üstüne alınır; tekerlekler kilitliyse uygun ekipmanla aktarma organları bütünüyle korunur.'
       }
     ]
   },

@@ -635,62 +635,62 @@ module.exports = [
     slug: 'tem-otoyolu',
     name: 'TEM Otoyolu',
     side: 'Otoyol Hattı',
-    arteries: 'FSM & Mahmutbey – Çamlıca – Kurtköy Hattı',
+    arteries: 'FSM Köprüsü – Ümraniye – Çamlıca – Kurtköy – Gebze Hattı',
     hero: '/images/svc-otoyol-yardim.webp',
-    heroAlt: 'TEM Otoyolu FSM Köprüsü ve Çamlıca hattında gece emniyet şeridi yol yardım ve çekim',
-    lat: 41.0558,
-    lng: 29.0481,
-    metaTitle: 'TEM Otoyolu 7/24 Yol Yardım ve Çekici | İstanbul Yol Yardım',
-    metaDesc: 'TEM Otoyolu Mahmutbey, FSM Köprüsü, Çamlıca ve Kurtköy hattında güvenli emniyet şeridi desteği ve 7/24 açık tamirhane hizmeti: 0546 661 82 42.',
-    h1: 'TEM Otoyolu Yol Yardım ve 7/24 Oto Servis',
-    lead: 'Mahmutbey gişelerinden Hasdal ve Seyrantepe aksına, Fatih Sultan Mehmet Köprüsü üzerinden Kavacık, Ümraniye, Ataşehir, Çamlıca gişeleri ve Kurtköy bağlantısına uzanan TEM Otoyolu, kıtalararası kesintisiz trafiğin ana damarıdır. İstanbul Yol Yardım olarak 0546 661 82 42 hattından gelen otoyol çağrılarında güvenlik protokolünü öne alıyor, yerinde çözülebilecek arızalara müdahale ederken yürüyemeyen araçları 7/24 açık kendi oto tamirhanemize çekiyoruz.',
+    heroAlt: 'TEM Otoyolu FSM Köprüsü, Çamlıca, Kurtköy ve Gebze hattında 7/24 oto çekici ve yol yardım',
+    lat: 40.9960,
+    lng: 29.1520,
+    metaTitle: 'TEM Otoyolu 7/24 Oto Çekici & Yol Yardım | İstanbul Yol Yardım',
+    metaDesc: 'TEM Otoyolu FSM Köprüsü, Kavacık, Ümraniye, Ataşehir, Çamlıca Gişeleri, Kurtköy, Şekerpınar ve Gebze hattında 7/24 acil oto çekici ve yol yardım: 0546 661 82 42.',
+    h1: 'TEM Otoyolu 7/24 Oto Çekici & Yol Yardım',
+    lead: 'Fatih Sultan Mehmet Köprüsü Anadolu ayağından Kavacık, Ümraniye, Ataşehir, Çamlıca Gişeleri, Samandıra, Sultanbeyli, Kurtköy, Tuzla, Şekerpınar ve Gebze Gişelerine kadar uzanan TEM Otoyolu hattında 7/24 acil oto çekici ve yol yardım sunuyoruz. Emniyet şeridinde kalan aracınızı güvenle çekiyor, dilerseniz 7/24 açık kendi oto servisimizde aynı gece onarıp teslim ediyoruz.',
     sections: [
       {
-        h2: 'Emniyet Şeridi Güvenlik Protokolü ve Hızlı Koordinasyon',
+        h2: 'Emniyet Şeridi Güvenlik Protokolü ve Hızlı Otoyol Kurtarma',
         paragraphs: [
-          'Yüksek süratli otoyol akışında araç arızası yaşamak, şehir içi bir sokakta kalmaktan tamamen farklı riskler barındırır. İlk adım dörtlü flaşörleri yakıp aracı mümkün olan en sağ emniyet cebine almak, reflektörü yeterli mesafeye yerleştirmek ve yolcuları aracın içinde değil bariyerin dış tarafında bekletmektir. Özellikle gece karanlığında ve yağışta şerit içinde uzun süre kalmak ağır kazalara davetiye çıkarır.',
-          'Çağrı hattımıza ulaştığınızda kilometreyi, en yakın kavşak tabelasını veya konum pinini alarak hangi yönde ilerlediğinizi netleştiririz. Otoyol yoğunluğu, FSM Köprüsü geçiş durumu ve gişe akışına göre gerçekçi varış bilgisini paylaşırız. Gereksiz şerit işgali oluşturmamak adına müdahale ya da yükleme sürecini yüksek görünürlüklü uyarı ışıkları altında disiplinle tamamlarız.'
+          'Yüksek süratli otoyol akışında araç arızası yaşamak, şehir içi bir sokakta kalmaktan tamamen farklı riskler barındırır. İlk adım dörtlü flaşörleri yakıp aracı mümkün olan en sağ emniyet cebine almak, reflektörü yeterli mesafeye yerleştirmek ve yolcuları aracın içinde değil bariyerin dış tarafında bekletmektir.',
+          '0546 661 82 42 hattımıza ulaştığınızda gidiş yönünüzü (Ankara/Gebze veya İstanbul/FSM istikameti), en yakın kavşak tabelasını veya WhatsApp konum pinini alarak çekicimizi en yakın bağlantıdan yönlendiriyoruz. Müdahale ve yükleme sürecini yüksek görünürlüklü uyarı ışıkları altında güvenle tamamlıyoruz.'
         ]
       },
       {
-        h2: 'Uzun Sabit Devir Sürüşlerinde Görülen Otoyol Arızaları',
+        h2: 'FSM Köprüsü, Çamlıca, Kurtköy ve Gebze TEM Hattında En Sık Arızalar',
         paragraphs: [
-          'TEM koridorunda sabit yüksek devirle uzun süre yol alan araçlarda V kayışı ve triger yıpranması, turbo hortumu yırtılması, su pompası kaçakları, aniden düşen yağ basıncı ve yüksek hızda lastik yarılması en sık karşılaşılan arızalardır. Şehir içinde belirti vermeyen zayıf bir radyatör hortumu ya da aşınmış bilye, Çamlıca ile Kurtköy arasındaki akıcı sürüşte aniden arıza verebilir.',
-          'Lastik değişimi, akü takviyesi veya yakıt bitmesi gibi otoyol kenarında güvenle giderilebilecek durumlarda mobil ekibimiz devreye girer. Ancak motor arıza lambasıyla birlikte güç kesen, hararet yapan ya da kayış koparan araçları emniyet şeridinde parça sökmeye çalışmak yerine kayar kasalı kurtarıcımızla alıp 7/24 açık kendi oto tamirhanemize ulaştırıyoruz.'
+          'TEM koridorunda sabit yüksek devirle yol alan araçlarda V kayışı ve triger yıpranması, turbo hortumu yırtılması, su pompası kaçağı, hararet, yağ basıncı uyarısı ve yüksek hızda lastik yarılması en sık görülen arızalardır. Çamlıca Gişeleri ile Şekerpınar-Gebze arasındaki akıcı sürüşte beklenmedik arızalar yaşanabilir.',
+          'Akü takviyesi veya güvenli emniyet cebinde stepne desteği gibi durumlarda mobil ekibimiz devreye girer. Motor arıza lambası yakan, hararet yapan ya da yürümeyen araçları ise emniyet şeridinde bekletmeden oto çekicimizle güvenli biçimde tahliye ediyoruz.'
         ]
       },
       {
-        h2: 'FSM Köprüsü, Çamlıca ve Kurtköy Hattında Gece Tamir Güvencesi',
+        h2: 'Gece Yarısı TEM’de Yolda Kaldığınızda 7/24 Açık Servis Avantajı',
         paragraphs: [
-          'Gece saat 02.00 civarında şehirlerarası yolculuk sırasında TEM üzerinde arıza yaşadığınızda en büyük endişe aracın sabaha kadar nerede bekleyeceği ve yolculuğun nasıl süreceğidir. Sadece çekici hizmeti veren yapılar aracı kapalı bir servisin önüne bırakırken, İstanbul Yol Yardım kendi 7/24 açık oto tamirhanesinde gece vardiyalı mekanik ve elektrik ustalarıyla doğrudan teşhis sunar.',
-          'OBD bilgisayarlı tarama ve mekanik kontrolün ardından tespit edilen arıza ile toplam tutar size bildirilir; onayınız olmadan işlem yapılmaz. Dilerseniz aracınızı TEM üzerindeki herhangi bir çıkıştan kendi belirlediğiniz yetkili servise, özel tamirciye veya ev adresinize de güvenle teslim edebiliriz.'
+          'Gece saat 02:00 civarında TEM Otoyolu üzerinde arıza yaşadığınızda en büyük endişe aracın sabaha kadar nerede kalacağıdır. Sadece aracı kenara bırakan klasik çekicilerin aksine, dilerseniz aracınızı 7/24 açık kendi oto servisimize çekip nöbetçi ustalarımızla aynı gece arıza tespiti ve onaylı onarım yapıyoruz.',
+          'Elbette tercihinize göre aracınızı TEM üzerindeki istediğiniz çıkıştan kendi yetkili servisinize, ustanıza veya ev adresinize de hasarsız şekilde teslim ediyoruz.'
         ]
       }
     ],
     fieldNote: {
-      title: 'Saha Notu: Otoyolda Bariyer Arkası Bekleme Kuralı',
-      text: 'TEM emniyet şeridinde durduğunuzda direksiyonu sağa kırık bırakmak, dörtlüleri açık tutmak ve araç içindeki herkesin bariyerin dış güvenli tarafında beklemesi hayati önem taşır. Aracın sol kapısından yola doğru inmek yerine sağ kapıyı kullanmanız güvenliği artırır.'
+      title: 'Saha Notu: TEM Emniyet Şeridinde Bariyer Arkası Bekleme',
+      text: 'TEM emniyet şeridinde durduğunuzda direksiyonu sağa kırık bırakmak, dörtlüleri açık tutmak ve araç içindeki herkesin bariyerin dış güvenli tarafında beklemesi hayati önem taşır. Sağ kapıdan inip gidiş yönünüzü telefonda paylaşmanız ulaşımı hızlandırır.'
     },
     faqs: [
       {
-        q: 'TEM Otoyolu üzerinde gece bozulan aracımı hemen tamir edebiliyor musunuz?',
-        a: 'Evet. Otoyol emniyet şeridinde tamir riskli olduğu için aracınızı güvenli biçimde yükleyip 7/24 açık kendi oto tamirhanemize getiriyoruz. Gece nöbetçi ustalarımız OBD kontrolü ve fiyat onayınızın ardından onarımı başlatır.'
+        q: 'TEM Otoyolu üzerinde FSM’den Gebze’ye kadar hangi noktalara çekici gönderiyorsunuz?',
+        a: 'FSM Köprüsü Anadolu çıkışı, Kavacık, Ümraniye, Ataşehir, Çamlıca Gişeleri, Samandıra, Sultanbeyli, Kurtköy, Tuzla, Şekerpınar ve Gebze Gişeleri dahil tüm Anadolu TEM koridorunda 7/24 oto çekici ve yol yardım veriyoruz.'
       },
       {
-        q: 'FSM Köprüsü yaklaşımında veya Kavacık-Seyrantepe hattında arıza yaşarsam ne yapmalıyım?',
-        a: 'Aracı mümkün olan en güvenli sağ kenara çekip dörtlüleri yakın, yolcuları bariyer dışına alın ve 0546 661 82 42 numarasından gidiş yönünüzü (Avrupa veya Anadolu istikameti) belirterek konum paylaşın.'
+        q: 'TEM Otoyolunda gece bozulan aracımı hemen tamir edebiliyor musunuz?',
+        a: 'Evet. Otoyol emniyet şeridinde tamir riskli olduğu için aracınızı güvenli biçimde çekip dilerseniz 7/24 açık kendi servisimize getiriyoruz. Gece nöbetçi ustalarımız arıza tespiti ve fiyat onayınızın ardından onarımı başlatır.'
       },
       {
-        q: 'TEM üzerinde patlayan lastik için emniyet şeridinde değişim yapılıyor mu?',
-        a: 'Emniyet şeridi genişliği ve trafik akışı güvenliyse uyarı ışıkları altında stepne montajı yapılır. Dar veya tehlikeli bir noktadaysanız aracınız önce en yakın güvenli cebe ya da servisimize çekilerek işlem tamamlanır.'
+        q: 'Çamlıca Gişeleri veya Şekerpınar–Gebze hattında konum verirken ne söylemeliyim?',
+        a: 'Gidiş yönünüzü (Ankara/Gebze yönü veya İstanbul/FSM yönü) ve son geçtiğiniz gişe ya da çıkış tabelasını paylaşmanız, çekicimizin ters şeride girmeden en hızlı bağlantıdan size ulaşmasını sağlar.'
       },
       {
-        q: 'Mahmutbey ile Kurtköy arasındaki uzun hatta hangi yönde olduğum neden önemli?',
-        a: 'Otoyollarda dönüş kavşakları arasındaki mesafe uzundur. Hangi istikamete gittiğinizi ve son geçtiğiniz gişe ya da çıkış tabelasını bilmek, ekibimizin en doğru bağlantıdan size ulaşmasını sağlar.'
+        q: 'TEM üzerinde patlayan lastik için emniyet şeridinde müdahale yapılıyor mu?',
+        a: 'Emniyet şeridi genişliği ve trafik akışı güvenliyse uyarı ışıkları altında stepne montajı yapılır. Dar veya riskli bir noktadaysanız aracınız önce en yakın güvenli alana çekilerek işlem tamamlanır.'
       },
       {
-        q: 'Otoyoldan çekilen aracımı şehir dışına devam etmeden önce kendi ustama bıraktırabilir miyim?',
-        a: 'Elbette. Kendi 7/24 açık tamirhanemiz dışında İstanbul içinde belirlediğiniz herhangi bir yetkili servise veya özel tamirhaneye de araç teslimatı yapıyoruz.'
+        q: 'TEM’den çekilen aracımı kendi istediğim servise veya eve bıraktırabilir miyim?',
+        a: 'Elbette. Dilerseniz 7/24 açık kendi servisimize alabildiğimiz gibi, İstanbul veya Gebze hattında seçtiğiniz herhangi bir yetkili servise, tamirhaneye ya da adrese de teslimat yapıyoruz.'
       }
     ]
   },
@@ -698,62 +698,62 @@ module.exports = [
     slug: 'kuzey-marmara-otoyolu',
     name: 'Kuzey Marmara (KMO)',
     side: 'Otoyol Hattı',
-    arteries: 'YSS Köprüsü, Paşaköy, Kurnaköy, Başakşehir',
+    arteries: '3. Köprü (YSS) – Çekmeköy – Sancaktepe/Paşaköy – Kurnaköy – Gebze',
     hero: '/images/blog-gece-servis.webp',
-    heroAlt: 'Kuzey Marmara Otoyolu YSS Köprüsü ve Kurnaköy hattında 7/24 yol yardım ve gece servis',
-    lat: 41.1867,
-    lng: 29.1136,
-    metaTitle: 'Kuzey Marmara KMO 7/24 Yol Yardım | İstanbul Yol Yardım',
-    metaDesc: 'Kuzey Marmara Otoyolu YSS Köprüsü, Paşaköy, Kurnaköy ve Havalimanı hattında yol yardım ve 7/24 açık tamirhane desteği için 0546 661 82 42.',
-    h1: 'Kuzey Marmara (KMO) Yol Yardım ve 7/24 Oto Servis',
-    lead: 'Yavuz Sultan Selim Köprüsü üzerinden Avrupa ile Asya yakasını kuzeyden bağlayan Kuzey Marmara Otoyolu; Garipçe, Poyrazköy, Riva, Hüseyinli, Paşaköy, Mecidiye, Kurnaköy, Başakşehir ve Tayakadın havalimanı kollarıyla şehir merkezinden uzak, çıkış mesafeleri geniş bir transit koridordur. İstanbul Yol Yardım ekibi, 0546 661 82 42 hattından gelen KMO çağrılarında hem yerinde destek hem de gece açık kendi oto tamirhanemize güvenli tahliye sağlar.',
+    heroAlt: 'Kuzey Marmara Otoyolu 3. Köprü, Sancaktepe Paşaköy, Kurnaköy ve Gebze hattında 7/24 oto çekici',
+    lat: 41.0220,
+    lng: 29.2720,
+    metaTitle: 'Kuzey Marmara Otoyolu (KMO) 7/24 Oto Çekici & Yol Yardım',
+    metaDesc: 'Kuzey Marmara Otoyolu (KMO) 3. Köprü YSS Anadolu çıkışı, Çekmeköy, Sancaktepe, Paşaköy, Mecidiye, Kurnaköy ve Gebze hattında 7/24 acil oto çekici: 0546 661 82 42.',
+    h1: 'Kuzey Marmara Otoyolu (KMO) 7/24 Oto Çekici',
+    lead: 'Yavuz Sultan Selim (3. Köprü) Anadolu çıkışından Çekmeköy, Sancaktepe, Paşaköy, Mecidiye, Kurnaköy, Kurtköy ve Gebze KMO kavşaklarına kadar uzanan Kuzey Marmara Otoyolu hattında 7/24 acil oto çekici ve yol yardım hizmeti veriyoruz. Çıkış mesafeleri uzun bu otoyolda yolda kalan aracınızı güvenle tahliye ediyor, dilerseniz 7/24 açık kendi servisimizde aynı gece onarıyoruz.',
     sections: [
       {
-        h2: 'Çıkış Aralıkları Uzun Otoyol Lojistiği ve Güvenli Bekleme',
+        h2: '3. Köprü (YSS) – Sancaktepe – Gebze KMO Hattında Hızlı Oto Çekici',
         paragraphs: [
-          'Kuzey Marmara Otoyolu şehir içi arterlerden farklı olarak yerleşim alanlarına ve sanayi sitelerine uzaktır; iki kavşak arasındaki mesafe kilometrelerce sürebilir. Riva ve Çamlık tünelleri, yüksek viyadükler ve YSS Köprüsü üzerindeki sert yan rüzgarlar nedeniyle arıza anında doğru konum bildirimi kritik hale gelir. Tünellerin içinde kalındığında imdat ceplerine ulaşmak ve uyarı sistemlerini aktif etmek ilk önceliktir.',
-          'Çağrı aldığımızda bulunduğunuz istikameti (Ankara/Kocaeli veya Edirne/Havalimanı yönü), en yakın gişe adını ve konum pininizi netleştiririz. KMO gibi uzun mesafeli bir otoyolda gerçekçi olmayan dakika sözleri vermek yerine harita üzerindeki gerçek rota ve trafik durumuna göre net varış aralığını paylaşırız.'
+          'Kuzey Marmara Otoyolu yerleşim alanlarına ve sanayi bölgelerine uzak, iki kavşak arası mesafelerin uzun olduğu yüksek süratli bir transit otoyoldur. Tüneller, yüksek viyadükler ve YSS Köprüsü yaklaşımındaki sert rüzgârlar nedeniyle arıza anında hızlı ve yön bilgili kurtarma kritik önem taşır.',
+          '0546 661 82 42 numaramızı aradığınızda bulunduğunuz istikameti (Ankara/Gebze yönü veya 3. Köprü/İstanbul yönü), son geçtiğiniz gişe adını (Paşaköy, Mecidiye, Kurnaköy, Köseler vb.) ve konum pininizi netleştirip en yakın çekicimizi anında yönlendiriyoruz.'
         ]
       },
       {
-        h2: 'Yüksek Süratli Transit Sürüşte Karşılaşılan Mekanik Vakalar',
+        h2: 'KMO Yüksek Süratli Transit Sürüşte Görülen Arızalar ve Güvenli Tahliye',
         paragraphs: [
-          'KMO üzerinde araçlar uzun süre kesintisiz yüksek süratle ilerlediği için soğutma suyu kaçakları, enjektör ve turbo basınç kesintileri, alternatör kayışı kopmaları, yakıt bitmesi ve yüksek ısıda lastik yarılması sıkça görülür. Özellikle gece saatlerinde aydınlatması sınırlı orman kesimlerinde lastik değiştirmeye çalışmak veya arızanın kaynağını tahmin etmeye uğraşmak zaman kaybı ve güvenlik riski doğurur.',
-          'Stepne montajı, akü desteği veya temel elektrik kontrolü gibi emniyet şeridinde güvenle uygulanabilecek işlemler mobil ekibimizle çözülür. Ancak motor arıza lambası yakan, hararet yükselten ya da şanzıman uyarısı veren araçları zorla yürütmeden kayar kasalı kurtarıcımızla güvenli biçimde tahliye ediyoruz.'
+          'Kuzey Marmara Otoyolunda kesintisiz yüksek süratle ilerleyen araçlarda hararet, soğutma suyu kaçağı, turbo basınç kesintisi, alternatör kayışı kopması, yakıt bitmesi ve yüksek ısıda lastik yarılması sıkça yaşanır. Gece saatlerinde aydınlatmanın sınırlı olduğu otoyol kesimlerinde araç başında uzun süre beklemek ciddi risk oluşturur.',
+          'Emniyet şeridinde güvenle çözülebilecek stepne veya akü desteği için mobil müdahale sağlarken; yürümeyen, motor arıza ışığı yakan veya kazalı tüm araçları güvenli platformlu oto çekicimizle hızla tahliye ediyoruz.'
         ]
       },
       {
-        h2: 'Havalimanı Bağlantısı ve Gece 03.00 Saatinde Açık Tamirhane Avantajı',
+        h2: 'Paşaköy, Kurnaköy ve Gebze KMO Hattında 7/24 Gece Açık Servis Desteği',
         paragraphs: [
-          'Tayakadın üzerinden İstanbul Havalimanı yönüne yetişmeye çalışan ya da Kurnaköy ve Paşaköy hattından uzun yola çıkan sürücüler için gece yarısı yolda kalmak ağır bir plan aksamasıdır. Aracınızı yalnızca bir otoparka çekmek yerine, 7/24 açık kendi oto tamirhanemize getirerek gece vardiyasındaki ustalarımızla hemen OBD diyagnoz ve mekanik inceleme başlatıyoruz.',
-          'Tespit edilen arıza ve onarım maliyeti size şeffaf biçimde sunulur; onayınız olmadan hiçbir işlem yapılmaz. Dilerseniz aracınızı KMO çıkışından sonra kendi tercih ettiğiniz yetkili servise, özel tamirhaneye veya ikamet adresinize de güvenle teslim edebiliriz.'
+          'Gece yarısı Kuzey Marmara Otoyolunda uzun yol yaparken yolda kalmak ağır bir plan aksamasıdır. Aracınızı yalnızca kapalı bir sokağa çekmek yerine, dilerseniz 7/24 açık kendi oto servisimize getirerek gece nöbetçi ustalarımızla hemen bilgisayarlı arıza tespiti ve onaylı onarım başlatıyoruz.',
+          'Onayınız olmadan hiçbir işlem yapılmaz; isterseniz aracınızı KMO çıkışından sonra tercih ettiğiniz yetkili servise, özel tamirhaneye veya ev adresinize de güvenle teslim ederiz.'
         ]
       }
     ],
     fieldNote: {
       title: 'Saha Notu: KMO Tünel ve Viyadük Geçişlerinde Konum Paylaşımı',
-      text: 'Kuzey Marmara tünellerinde telefon sinyali düşebildiği için aracınız tünel çıkışı imdat cebine ulaştığında acil telefon noktalarını kullanabilir, sinyal geldiği anda gidiş yönünüzle birlikte WhatsApp konum pini paylaşarak ekibin ters yöne girmesini önleyebilirsiniz.'
+      text: 'Kuzey Marmara tünellerinde telefon sinyali düşebildiği için aracınızı tünel çıkışı imdat cebine alıp bariyer dışına geçin; gidiş yönünüzle birlikte WhatsApp konum pini paylaşmanız çekicimizin ters şeride girmeden size ulaşmasını sağlar.'
     },
     faqs: [
       {
-        q: 'Kuzey Marmara Otoyolu üzerinde gece saatlerinde çekici ve tamir desteği alabilir miyim?',
-        a: 'Evet. YSS Köprüsü, Paşaköy, Kurnaköy, Başakşehir ve Havalimanı bağlantıları dahil tüm KMO hattında 7/24 hizmet veriyoruz. Yürüyemeyen araçlar gece açık kendi tamirhanemize çekilerek onaylı onarıma alınır.'
+        q: 'Kuzey Marmara Otoyolunda hangi kesimlere 7/24 çekici gönderiyorsunuz?',
+        a: '3. Köprü (Yavuz Sultan Selim) Anadolu çıkışı, Çekmeköy bağlantısı, Sancaktepe, Paşaköy, Mecidiye, Kurnaköy, Kurtköy ve Gebze KMO hattının tamamında 7/24 acil oto çekici ve yol yardım veriyoruz.'
       },
       {
-        q: 'İstanbul Havalimanı yolunda Tayakadın mevkiinde lastiğim patladı, yerinde çözüm var mı?',
-        a: 'Emniyet şeridi koşulları uygunsa mobil ekibimiz reflektör ve tepe lambası korumasıyla stepne değişimini yapar. Stepne yoksa veya lastik/jant hasarlıysa aracınızı güvenle çekiyoruz.'
+        q: 'KMO üzerinde gece saatlerinde çekici ve aynı gece tamir desteği alabilir miyim?',
+        a: 'Evet. Otoyoldan çekilen aracınızı dilerseniz 7/24 açık kendi oto servisimize alıyor, arıza tespiti ve fiyat onayınızın ardından gece vardiyasındaki ustalarımızla onarıyoruz.'
       },
       {
-        q: 'Yavuz Sultan Selim Köprüsü ve Riva tünelleri çevresinde konum verirken nelere dikkat etmeliyim?',
-        a: 'Gidiş istikametiniz (Avrupa veya Anadolu yönü) ile son geçtiğiniz kavşak ya da tünel adını belirtmeniz çok önemlidir; KMO üzerinde kavşak aralıkları uzun olduğu için doğru yön bilgisi ulaşımı hızlandırır.'
+        q: '3. Köprü veya Paşaköy–Kurnaköy hattında konum verirken nelere dikkat etmeliyim?',
+        a: 'Gidiş istikametiniz (Gebze/Ankara yönü veya 3. Köprü yönü) ile son geçtiğiniz gişe ya da kavşak adını belirtmeniz çok önemlidir; KMO üzerinde kavşak aralıkları uzun olduğu için doğru yön bilgisi ulaşımı ciddi biçimde hızlandırır.'
       },
       {
-        q: 'Paşaköy veya Kurnaköy gişeleri civarında yakıt biterse ya da akü boşalırsa yardımcı olur musunuz?',
-        a: 'Evet. Otoyol emniyet kurallarına uygun olarak mobil destek ekibimizle yerinde müdahale ediyor, sorunun mekanik olduğu anlaşılırsa kurtarıcımızla servisimize transfer sağlıyoruz.'
+        q: 'Paşaköy veya Kurnaköy gişeleri civarında akü biterse ya da lastik patlarsa destek var mı?',
+        a: 'Evet. Emniyet şeridi koşulları uygunsa mobil yol yardım ekibimizle yerinde destek veriyor, mekanik arıza veya riskli konum varsa aracınızı oto çekicimizle güvenle tahliye ediyoruz.'
       },
       {
         q: 'KMO hattından alınan aracımı kendi servisiniz yerine başka bir adrese teslim edebilir misiniz?',
-        a: 'Elbette. Gece tamir ihtiyacı olan araçları kendi 7/24 açık servisimize alabildiğimiz gibi, talebinize göre istediğiniz yetkili servise, özel tamirciye ya da ev adresinize de teslim ediyoruz.'
+        a: 'Elbette. Talebinize göre istediğiniz yetkili servise, özel tamirhaneye ya da ev adresinize güvenle teslimat yapıyoruz.'
       }
     ]
   }
