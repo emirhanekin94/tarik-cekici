@@ -239,14 +239,38 @@ function renderGalleryPreview(items, bgClass = 'section-white', heading = 'Sahad
 
 function renderBusinessEntitySchema() {
   return {
-    '@type': 'AutomotiveBusiness',
+    '@type': ['AutomotiveBusiness', 'AutoRepair', 'EmergencyService'],
     '@id': `${biz.domain}/#business`,
     name: biz.brandName,
+    legalName: biz.legalEntity,
     url: `${biz.domain}/`,
+    logo: `${biz.domain}/images/logo.svg`,
     telephone: biz.phoneHref,
     email: biz.email,
     image: `${biz.domain}/images/hero-gece-yolyardim.webp`,
     hasMap: biz.address.mapsUrl,
+    priceRange: '₺₺',
+    currenciesAccepted: 'TRY',
+    paymentAccepted: 'Nakit, Kredi Kartı, Kurumsal Fatura',
+    knowsAbout: [
+      '7/24 Açık Oto Tamirhane',
+      'İstanbul Gece Yol Yardım',
+      'Yerinde Akü Takviye ve Değişim',
+      'Motor Hararet ve Soğutma Sistemi Onarımı',
+      'Oto Elektrik, Marş ve Şarj Dinamosu Tamiri',
+      'Şanzıman ve Baskı Balata Kurtarma',
+      'Yerinde Lastik ve Stepne Değişimi',
+      'Kapalı Otopark Araç Çekimi',
+      'TEM ve Kuzey Marmara Otoyolu Acil Yol Yardım',
+      'Fren, Ön Takım ve Kaza Kurtarma'
+    ],
+    contactPoint: {
+      '@type': 'ContactPoint',
+      telephone: biz.phoneHref,
+      contactType: 'emergency',
+      areaServed: 'TR',
+      availableLanguage: ['Turkish']
+    },
     address: {
       '@type': 'PostalAddress',
       streetAddress: biz.address.street,
@@ -812,6 +836,9 @@ function buildRegionPages() {
       canonical,
       heroDesktop: r.hero,
       heroMobile: r.hero,
+      geoPlace: r.name,
+      geoLat: r.lat,
+      geoLng: r.lng,
       schemaObj
     })}
 <body data-theme="${biz.themeId}">

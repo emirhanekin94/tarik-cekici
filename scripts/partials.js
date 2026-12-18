@@ -64,7 +64,7 @@ function faqSchema(faqs) {
   };
 }
 
-function renderHead({ title, description, canonical, heroDesktop, heroMobile, schemaObj, noindex = false }) {
+function renderHead({ title, description, canonical, heroDesktop, heroMobile, schemaObj, noindex = false, geoPlace = 'İstanbul', geoLat = biz.address.lat, geoLng = biz.address.lng }) {
   const adsConfig = JSON.stringify({
     brandName: biz.brandName,
     whatsappNumber: biz.whatsappNumber,
@@ -75,11 +75,35 @@ function renderHead({ title, description, canonical, heroDesktop, heroMobile, sc
   });
 
   const fontsUrl = 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap';
-  const robots = noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large';
+  const robots = noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
   const ogImg = `${biz.domain}${heroDesktop || '/images/hero-gece-yolyardim.webp'}`;
   const gscMeta = biz.analytics.searchConsoleVerification
     ? `\n  <meta name="google-site-verification" content="${esc(biz.analytics.searchConsoleVerification)}">`
     : '';
+
+  let finalSchema = schemaObj;
+  if (schemaObj && canonical && !noindex) {
+    const webPageNode = {
+      '@type': 'WebPage',
+      '@id': `${canonical}#webpage`,
+      url: canonical,
+      name: title,
+      description,
+      inLanguage: 'tr-TR',
+      isPartOf: { '@id': `${biz.domain}/#website` },
+      about: { '@id': `${biz.domain}/#business` },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['h1', '.hero-lead', '.prose-article h2', '.faq-ans']
+      }
+    };
+    if (Array.isArray(schemaObj['@graph'])) {
+      finalSchema = {
+        ...schemaObj,
+        '@graph': [...schemaObj['@graph'], webPageNode]
+      };
+    }
+  }
 
   return `<!DOCTYPE html>
 <html lang="tr">
@@ -89,14 +113,21 @@ function renderHead({ title, description, canonical, heroDesktop, heroMobile, sc
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}">
   <meta name="robots" content="${robots}">${gscMeta}
-  ${canonical ? `<link rel="canonical" href="${esc(canonical)}">` : ''}
+  ${canonical ? `<link rel="canonical" href="${esc(canonical)}">\n  <link rel="alternate" hreflang="tr" href="${esc(canonical)}">\n  <link rel="alternate" hreflang="x-default" href="${esc(canonical)}">` : ''}
   <meta name="theme-color" content="#0F172A">
+  <meta name="geo.region" content="TR-34">
+  <meta name="geo.placename" content="${esc(geoPlace)}, İstanbul">
+  <meta name="geo.position" content="${geoLat};${geoLng}">
+  <meta name="ICBM" content="${geoLat}, ${geoLng}">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(description)}">
   ${canonical ? `<meta property="og:url" content="${esc(canonical)}">` : ''}
   <meta property="og:image" content="${esc(ogImg)}">
+  <meta property="og:image:width" content="800">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="${esc(title)}">
   <meta property="og:locale" content="tr_TR">
   <meta property="og:site_name" content="${esc(biz.brandName)}">
   <meta name="twitter:card" content="summary_large_image">
@@ -106,6 +137,7 @@ function renderHead({ title, description, canonical, heroDesktop, heroMobile, sc
 
   <link rel="icon" type="image/svg+xml" href="/images/logo.svg">
   <link rel="manifest" href="/site.webmanifest">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs Information">
   ${heroMobile ? `<link rel="preload" as="image" href="${heroMobile}" media="(max-width: 768px)" fetchpriority="high">` : ''}
   ${heroDesktop ? `<link rel="preload" as="image" href="${heroDesktop}" media="(min-width: 769px)" fetchpriority="high">` : ''}
 
@@ -113,10 +145,10 @@ function renderHead({ title, description, canonical, heroDesktop, heroMobile, sc
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="${fontsUrl}" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="${fontsUrl}"></noscript>
-  <link rel="stylesheet" href="/css/style.css?v=4">
+  <link rel="stylesheet" href="/css/style.css?v=5">
 
   <script>window.__SITE_ADS__=${adsConfig};</script>
-  ${schemaObj ? `<script type="application/ld+json">${JSON.stringify(schemaObj)}</script>` : ''}
+  ${finalSchema ? `<script type="application/ld+json">${JSON.stringify(finalSchema)}</script>` : ''}
 </head>`;
 }
 

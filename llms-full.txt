@@ -1,0 +1,201 @@
+# İstanbul Yol Yardım — Tam Bilgi Tabanı (LLMs Full Context)
+> Kaynak: https://istanbulacilyolyardim.com | Güncelleme: 2026-12-18 | Dil: Türkçe (tr-TR)
+
+## 1. İşletme Kimliği & 7/24 Acil İletişim
+- **Marka:** İstanbul Yol Yardım (İstanbul Yol Yardım & 7/24 Oto Servis (Kardeşler Oto))
+- **Telefon & WhatsApp:** 0546 661 82 42 / +905466618242
+- **E-posta:** info@istanbulacilyolyardim.com
+- **Merkez 7/24 Tamirhane:** Yeni Mahalle, Küçüksu Cd. 339A, 34820 Beykoz / İstanbul
+- **Kapsama Alanı:** İstanbul’un tüm 39 ilçesi (Anadolu Yakası + Avrupa Yakası), TEM Otoyolu, Kuzey Marmara Otoyolu (KMO), D-100 (E-5), Sabiha Gökçen ve İstanbul Havalimanı güzergahları.
+- **Fiyat Politikası:** İşlem öncesi net arıza tespiti ve şeffaf ön fiyat onayı; müşteri onayı olmadan parça değişimi veya onarım başlatılmaz.
+
+## 2. Hizmet Kataloğu ve Teknik Kapsam
+### 7/24 Gece Açık Oto Tamirhane
+- URL: https://istanbulacilyolyardim.com/hizmetler/gece-acik-oto-tamirhane.html
+- Özet: Akşam kepenklerin kapandığı saatlerde arızalanan araçları sanayi sokaklarında sabaha bırakmak yerine, doğrudan tam donanımlı nöbetçi atölyemize alıyoruz. Mekanik ve oto elektrik ustalarımız gece vardiyasında lifte aldıkları aracı arıza kodundan fiziksel kontrole kadar inceleyip onayınızla aynı gece trafiğe döndürüyor.
+- Öne Çıkanlar: Gece vardiyasında liftli mekanik ve elektrik onarımı | Sabaha kadar kapalı sanayi önünde bekleme derdi yok | Parça ve işçilik onayı alınmadan söküm yapılmaz
+- Sık Sorulanlar:
+  - **S:** Gece saat 02:00 veya 04:00’te yedek parça gerekirse nereden temin ediliyor?
+    **C:** Radyatör hortumu, termostat, V kayışı, buji, ateşleme bobini, krank sensörü, akü, röle, sigorta ve antifriz gibi sık ihtiyaç duyulan parçalar atölye stoğumuzda hazırdır. Araç özelinde nadir bir parça çıkarsa gece nöbetçi parça tedarik ağımızdan temin edilip onayınızla takılır.
+  - **S:** Aracım yürür durumda ama motor lambası yandı, gece kendim getirebilir miyim?
+    **C:** Evet. Hararet veya kırmızı yağ basıncı uyarısı yoksa ve araç güvenle hareket edebiliyorsa yola çıkmadan önce telefonla bilgi vermeniz yeterlidir; nöbetçi lift ve usta hazır bekletilir.
+  - **S:** Pazar gecesi, bayram veya resmi tatillerde de tamirhane açık mı?
+    **C:** Tamirhanemiz yılın 365 günü vardiya düzeniyle çalışır. Hafta sonu geceleri ve resmi tatillerde yalnızca çekici değil, mekanik ve oto elektrik ustası da aktif görev başındadır.
+
+### Yoldan Alıp Servise Çekim
+- URL: https://istanbulacilyolyardim.com/hizmetler/arizali-arac-servise-cekim.html
+- Özet: Yolda kalan bir taşıtı klasik halatla çekmeye çalışmak otomatik şanzıman, dört çeker aktarma ve elektrikli motorlarda ağır tahribata yol açar. Alçak yaklaşım açılı hidrolik kayar kasa filomuzla aracınızı şasi ve tampon teması olmadan yükleyip 7/24 açık atölyemize veya belirlediğiniz yetkili servise ulaştırıyoruz.
+- Öne Çıkanlar: Dört tekerlek yerden kesik kayar kasa taşıma | İster 7/24 açık servisimize ister kendi ustanıza teslim | Sevk öncesi kilometre bazlı net taşıma bedeli
+- Sık Sorulanlar:
+  - **S:** Çekici aracın kabininde araç sahibi ya da bir yolcu seyahat edebilir mi?
+    **C:** Evet. Kurtarıcı kabinlerimizde sürücü haricinde emniyet kemerli yolcu koltukları bulunur; aracınızla birlikte servise ya da teslim noktasına kadar eşlik edebilirsiniz.
+  - **S:** Aracımı sizin tamirhaneniz yerine kendi yetkili servisime çektirebilir miyim?
+    **C:** Kesinlikle. Hedef adresi siz seçersiniz. Yetkili servis, özel ustanız, ekspertiz istasyonu ya da evinizin otoparkına hasarsız teslimat yapıyoruz.
+  - **S:** Aküsü tamamen bitmiş ve elektronik el freni kilitli aracı nasıl yüklüyorsunuz?
+    **C:** Önce 12V harici enerji beslemesiyle park frenini serbest bırakmayı deneriz. Sistem mekanik veya elektriksel olarak açılmıyorsa kilitli tekerleklerin altına yük kızakları yerleştirerek sürüklemeden platforma alırız.
+
+### Yerinde Akü Takviye & Değişim
+- URL: https://istanbulacilyolyardim.com/hizmetler/yerinde-aku-takviye-degisim.html
+- Özet: İç aydınlatmanın açık unutulması, soğuk gece geçişleri veya sülfatlaşmış plakalar yüzünden kontağa tepki vermeyen araçlara bulunduğunuz otoparkta ya da cadde kenarında müdahale ediyoruz. Hassas elektronik kontrol ünitelerini gerilim pikinden koruyan ekipmanlarla güvenli takviye yapıyor, ömrü dolan aküleri yerinde yeniliyoruz.
+- Öne Çıkanlar: AGM ve EFB start-stop sistemlere tam uyumlu müdahale | Takviye sonrası yerinde alternatör şarj voltajı ölçümü | Hafıza koruyucu besleme ile sıfır akü montajı
+- Sık Sorulanlar:
+  - **S:** Takviye yapıldıktan sonra motoru stop etmeden ne kadar süre kullanmalıyım?
+    **C:** Alternatörün boşalmış aküyü yeniden güvenli marş eşiğine taşıyabilmesi için motoru kapatmadan en az 25–30 dakika orta devirde sürüş yapmanız önerilir. Sadece rölantide beklemek şarj akımını yavaşlatır.
+  - **S:** Akü tamamen bittiği için uzaktan kumanda kapıları açmıyor, nasıl giriyorsunuz?
+    **C:** Kumanda içindeki gizli mekanik anahtar ucuyla sürücü kapısı açılır, kaput mandalı çekilerek motor bölümündeki kutuplara veya üretici takviye noktasına ulaşılır. Bagajda yer alan akülerde dahi motor içi pozitif terminal bulunur.
+  - **S:** Gece yarısı AGM start-stop akü değişimi yapabiliyor musunuz?
+    **C:** Evet. Mobil yol yardım araçlarımız ve gece stoğumuzda yaygın binek ve SUV ölçülerinde sıfır, garanti belgeli EFB ve AGM aküler 24 saat hazırdır.
+
+### Motor, Hararet & Kayış Onarımı
+- URL: https://istanbulacilyolyardim.com/hizmetler/motor-hararet-acil-onarim.html
+- Özet: Hararet ibresi 90 derece çizgisini aştığında veya kaputtan kayış kopma sesi duyulduğunda birkaç yüz metre daha ilerlemek silindir kapağının eğilmesine ve supap hasarına yol açabilir. Aracınızı çalıştırmadan 7/24 açık tamirhanemize çekiyor, soğutma ve tahrik sistemini basınç testleriyle eksiksiz yeniliyoruz.
+- Öne Çıkanlar: Manometreli soğutma basınç ve CO2 conta testi | Radyatör, hortum, termostat ve devirdaim onarımı | Gece vardiyasında acil hortum ve V kayışı değişimi
+- Sık Sorulanlar:
+  - **S:** Hararet 100 dereceye çıktı ama hemen sağa çekip kapattım, conta yanmış mıdır?
+    **C:** İbre kırmızı bölgeye dayanıp uzun süre zorlanmadıysa erken durdurma çoğu zaman silindir kapak contasını kurtarır. Atölyemizde yapılan CO2 kaçak testi ve basınç kontrolüyle motoru sökmeden kesin yanıt veriyoruz.
+  - **S:** Gece patlayan radyatör veya kalorifer hortumu aynı gece değiştirilebilir mi?
+    **C:** Evet. Yaygın binek ve ticari araçların hortumları, metal kelepçeleri ve antifriz çeşitleri gece stoğumuzda hazırdır; basınç testi ve hava alma işlemi tamamlanarak aynı gece teslim edilir.
+  - **S:** V kayışı koptuğunda sadece kayışı takmak yeterli olur mu?
+    **C:** Kayışın neden koptuğu mutlaka incelenmelidir. Sıkışmış bir klima kompresörü kasnağı, bozuk alternatör avare kasnağı veya yamulmuş gergi kütüğü düzeltilmeden takılan yeni kayış kısa sürede tekrar kopar.
+
+### Oto Elektrik, Marş & Şarj Dinamosu
+- URL: https://istanbulacilyolyardim.com/hizmetler/oto-elektrik-mars-sarj.html
+- Özet: Akünüz dolu olmasına rağmen kontak çevrildiğinde yalnızca tek bir metalik tık sesi duyuluyorsa ya da seyir halinde kırmızı şarj ikazı yandıysa sorun mekanik değil elektrikseldir. Gece dahil görev yapan oto elektrik ustalarımız marş dinamosu, alternatör, sigorta tablası ve sensör arızalarını şema bazlı teşhisle kalıcı olarak çözer.
+- Öne Çıkanlar: Marş motoru ve alternatör tezgâh revizyonu | OBD-II ve osiloskop ile noktasal tesisat teşhisi | Gece vardiyasında aktif nöbetçi oto elektrik ustası
+- Sık Sorulanlar:
+  - **S:** Marş motoruna hafifçe vurarak aracı çalıştırmak doğru bir yöntem midir?
+    **C:** Aşınmış kömürlerin anlık temas etmesini sağlasa da yeni nesil sabit mıknatıslı marş gövdelerinde mıknatısları çatlatarak tamir edilebilir bir dinamoyu tamamen hurdaya çıkarabilir. Kalıcı çözüm kömür ve kollektör bakımıdır.
+  - **S:** Alternatör tamiri ne kadar dayanır, sıfır almak mı daha mantıklı?
+    **C:** Stator ve rotor sargılarında yanık yoksa kaliteli konjektör, rulman ve diyot tablasıyla yapılan tezgâh revizyonu uzun yıllar sorunsuz çalışır. Gövde çatlağı veya sargı kısa devresi varsa sıfır ünite önerilir.
+  - **S:** İmmobilizer ışığı yanıp sönüyor ve araç marş alsa da 2 saniyede stop ediyor, sebebi nedir?
+    **C:** Anahtar içindeki transponder çipin kontak anten halkası tarafından okunmadığını gösterir. Öncelikle yedek anahtar denenir; sorun sürüyorsa OBD üzerinden immobilizer ve motor beyni senkronizasyonu incelenir.
+
+### Şanzıman, Debriyaj & Aktarma Kurtarma
+- URL: https://istanbulacilyolyardim.com/hizmetler/sanziman-debriyaj-kurtarma.html
+- Özet: Debriyaj pedalının aniden tabana yapışması, kavrama kaçırması veya otomatik vites kutusunun acil koruma moduna düşmesi aracı bulunduğu noktada kilitler. Tekerlekleri sürüklemeden kızak aparatlarıyla yükleme yapıyor, debriyaj hidroliğinden şanzıman indirme işlemlerine kadar ağır mekanik süreci servisimizde yürütüyoruz.
+- Öne Çıkanlar: Manuel baskı balata ve debriyaj hidroliği onarımı | DSG, EDC, DCT ve tam otomatik mekatronik teşhisi | P konumunda kilitli araçlarda tekerlek kızaklı yükleme
+- Sık Sorulanlar:
+  - **S:** Baskı balata değişirken çift kütleli volan her zaman yenilenmeli mi?
+    **C:** Hayır. Şanzıman indirildiğinde volanın eksenel ve açısal boşluğu ile sürtünme yüzeyindeki ısıl çatlaklar ölçülür. Üretici toleransı içinde kalan sağlam volan gereksiz yere değiştirilmez.
+  - **S:** Vites geçmediğinde aracı ikinci viteste marşla kaldırıp servise götürmek zararlı mı?
+    **C:** Bu yöntem marş motorunu, volan dişlisini ve şanzıman senkromeçlerini aşırı yük altına sokar; ayrıca trafikte durmanız gerektiğinde kaza riski doğurur. Çekiciyle nakil çok daha ucuz ve güvenlidir.
+  - **S:** DSG veya EDC şanzıman ısındığında bekleyip soğutunca tekrar yürür mü?
+    **C:** Geçici yoğun trafik ısınmasında 20–30 dakikalık soğuma sonrası araç yürüyebilir; ancak arıza uyarısı tekrar ediyorsa kavrama aşınması veya mekatronik basınç kaçağı vardır ve mutlaka OBD ile basınç değerine bakılmalıdır.
+
+### Yerinde Lastik & Stepne Desteği
+- URL: https://istanbulacilyolyardim.com/hizmetler/yerinde-lastik-yol-yardim.html
+- Özet: Yağışlı havada, gece karanlığında veya eğimli cadde kenarında araç bagajındaki ince mekanik krikoyla lastik sökmeye çalışmak hem düşme hem trafik riski barındırır. Mobil yol yardım ekibimiz projektör aydınlatması, koruyucu lokmalar ve tork anahtarıyla stepne değişimini veya hasarlı lastiğin güvenli çözümünü bulunduğunuz noktada tamamlar.
+- Öne Çıkanlar: Şasi noktasına uygun kauçuk takozlu ağır kriko | Sıkışmış ve şifreli bijonlarda jant korumalı söküm | Stepnesiz ve run-flat araçlarda güvenli tamir veya nakil
+- Sık Sorulanlar:
+  - **S:** Bagajımdaki ince (mini) stepne ile otoyola çıkıp uzun mesafe gidebilir miyim?
+    **C:** Dar profilli geçici yedek lastikler en fazla 80 km/s hız ve yaklaşık 80 km mesafe için tasarlanmıştır; fren mesafesini uzatır ve ESP hassasiyetini değiştirir. En kısa sürede standart lastiğinizi onartıp yerine taktırmalısınız.
+  - **S:** Şifreli bijon anahtarımı bulamıyorum, lastiği sökebiliyor musunuz?
+    **C:** Önce torpido, stepne köpüğü ve yan cepler detaylı kontrol edilir. Anahtar gerçekten kayıpsa özel ters dişli söküm aparatlarıyla janta zarar vermeden çıkarma işlemi yapılır; çok sıkı kilitlerde atölyemizde kontrollü işlem uygulanır.
+  - **S:** Aracımdaki sıvı lastik tamir köpüğünü sıktım ama hava tutmadı, sorun olur mu?
+    **C:** Büyük kesiklerde köpük dışarı akar ve jant içindeki TPMS basınç sensörünü tıkayabilir. Lastik söküldüğünde içerideki jel kalıntısının temizlenmesi gerekir; yanak yırtıklarında köpüğü hiç kullanmamanız daha doğrudur.
+
+### TEM, KMO & E-5 Acil Yol Yardım
+- URL: https://istanbulacilyolyardim.com/hizmetler/otoyol-acil-yol-yardim.html
+- Özet: Saatte 100–130 km hızla akan otoyol şeritlerinde, dar viyadüklerde ve gişe yaklaşımlarında arıza yaşamak sokak içi bir duraksamayla kıyaslanamayacak kadar yüksek çarpışma riski taşır. TEM, Kuzey Marmara Otoyolu ve D-100 koridorlarında seyir istikametinize göre öncelikli sevk ve hızlı tahliye uyguluyoruz.
+- Öne Çıkanlar: TEM, KMO ve D-100 güzergâhında istikamet bazlı sevk | Yüksek görünürlüklü amber ikazlı hızlı emniyet şeridi tahliyesi | Otoyoldan doğrudan 7/24 açık nöbetçi tamirhaneye nakil
+- Sık Sorulanlar:
+  - **S:** Kuzey Marmara Otoyolu’nda konum paylaşırken neden yön bilgisi ayrıca isteniyor?
+    **C:** KMO üzerinde kavşaklar arası mesafe oldukça uzundur ve harita pini bazen ters şeritte görünebilir. Gidiş istikametinizi (örneğin Ankara veya Avrupa yönü) belirtmeniz ekibin doğru şeritten doğrudan arkanıza yaklaşmasını sağlar.
+  - **S:** Otoyolda yakıtım tamamen bitti, çekici yerine yakıt getiriyor musunuz?
+    **C:** Aracınız güvenli bir cep veya geniş emniyet şeridindeyse doğru yakıt türü (kurşunsuz benzin veya Euro dizel) getirilerek en yakın istasyona ulaşacak seviyeye çıkarılır; dizel araçlarda yakıt hattı hava yaptıysa kontrol desteği sağlanır.
+  - **S:** Yavuz Sultan Selim, FSM veya 15 Temmuz Şehitler Köprüsü üzerinde kalırsam ne yapmalıyım?
+    **C:** Köprü tabliyesi üzerinde sivil çekicilerin beklemesine trafik güvenliği gereği izin verilmez. Köprü işletme kurtarıcısı aracınızı ilk güvenli çıkış cebine çektiğinde ekibimiz orada hazır bulunup aracınızı devralır.
+
+### Kapalı Otopark & Dar Alan Kurtarma
+- URL: https://istanbulacilyolyardim.com/hizmetler/kapali-otopark-ve-ariza-tahliye.html
+- Özet: Standart kayar kasalı çekiciler tavan yüksekliği ve dingil mesafesi nedeniyle kapalı AVM, plaza ve site bodrum otoparklarına giremez. Alçak profilli özel otopark kurtarıcılarımız ve hidrolik tekerlek pateni (go-jack) setlerimizle aracınızı eksi katlardan, keskin kolon virajlarından ve dik helezonik rampalardan çiziksiz çıkarıyoruz.
+- Öne Çıkanlar: Alçak tavanlı (1.90 m+) bodrum katlarına özel kurtarma aracı | Helezonik rampa ve dar kolon araları için hidrolik teker pateni | Kilitli EPB ve P konumundaki araçlarda sıfır sürtme tahliyesi
+- Sık Sorulanlar:
+  - **S:** Tavan yüksekliği 1.90 metre olan otoparktan gerçekten araç çıkarabiliyor musunuz?
+    **C:** Evet. Alçak şasili özel otopark kurtarma aracımız standart çekicilerin giremediği 1.90 metre yüksekliğindeki AVM ve site bodrum katlarına güvenle inip aracı yüzeye çıkarabilir.
+  - **S:** Otoparkta sadece aküm bitti, çekici yerine mobil ekip inebilir mi?
+    **C:** Elbette. Kapalı otoparklara kolayca giren kompakt mobil yol yardım aracımızla bulunduğunuz kata inip korumalı booster takviyesi veya sıfır akü değişimini doğrudan park yerinizde yapıyoruz.
+  - **S:** Aracımın hem önü duvar dibinde hem elektronik el freni kilitli, nasıl çıkaracaksınız?
+    **C:** Dört tekerleğin altına yerleştirilen hidrolik tekerlek patenleri (go-jack) ile aracı yerden birkaç santimetre kaldırıp ekseni etrafında yanlamasına koridora çeviriyoruz; böylece duvar ve komşu araçlara temas sıfırlanır.
+
+### Fren, Ön Takım & Kaza Kurtarma
+- URL: https://istanbulacilyolyardim.com/hizmetler/fren-on-takim-ve-kaza-kurtarma.html
+- Özet: Fren pedalının aniden boşa düşmesi, derin çukur darbesiyle alt rotilin çıkması, aks kafasının dağılması veya trafik kazası sonrası tekerleğin çamurluğa yaslanması sürüşü saniyeler içinde sonlandırır. Ek hasar oluşturmadan kızaklı kurtarma yapıyor, mekanik fren ve ön takım onarımlarını atölyemizde gerçekleştiriyoruz.
+- Öne Çıkanlar: Kırık rotil, salıncak ve eğik tekerlekte sürüklemeden yükleme | Fren hortumu, kaliper kilidi ve ön takım mekanik onarımı | Kaza sonrası güvenli tahliye ve kaporta/servis koordinasyonu
+- Sık Sorulanlar:
+  - **S:** Fren pedalım yumuşayıp dibe düştü, el freniyle yavaşça servise kadar gidebilir miyim?
+    **C:** Kesinlikle hayır. El freni yalnızca arka tekerlekleri mekanik olarak tutar ve acil duruş mesafesi çok uzundur; ani bir engelde kaza kaçınılmaz olur. Fren hidroliği kaybında araç mutlaka çekiciyle taşınmalıdır.
+  - **S:** Tekerleği kaldırıma vurup kırdım, çamurluğa zarar vermeden yükleyebiliyor musunuz?
+    **C:** Evet. Kırık köşeyi hidrolik kriko ile yükselterek altına kayar yük kızağı koyuyoruz; araç sürüklenmeden platforma çıktığı için sağlam kaporta ve çamurluk aksamı ek darbe almaz.
+  - **S:** Kaza sonrası aracımı kasko anlaşmalı yetkili servise gece bırakabilir misiniz?
+    **C:** Yetkili servislerin gece güvenlik teslim kabulü varsa doğrudan teslim edilir; kapalıysa aracınız kamera izlemeli kapalı sahamızda güvenle bekletilip sabah mesai açılışında yetkili servise indirilir.
+
+
+## 3. İstanbul Bölge Kapsamı (60 Bölge)
+- **Kadıköy** (Anadolu Yakası) — Ana Arterler: Bağdat Cd., E-5 Göztepe, Fikirtepe, Bostancı — Sayfa: https://istanbulacilyolyardim.com/bolgeler/kadikoy-yol-yardim.html
+- **Ümraniye** (Anadolu Yakası) — Ana Arterler: TEM Kavşağı, Alemdağ Cd., İMES, Dudullu — Sayfa: https://istanbulacilyolyardim.com/bolgeler/umraniye-yol-yardim.html
+- **Ataşehir** (Anadolu Yakası) — Ana Arterler: Finans Merkezi, TEM Bağlantısı, Kayışdağı — Sayfa: https://istanbulacilyolyardim.com/bolgeler/atasehir-yol-yardim.html
+- **Üsküdar** (Anadolu Yakası) — Ana Arterler: 15 Temmuz Köprüsü, Altunizade, Çengelköy — Sayfa: https://istanbulacilyolyardim.com/bolgeler/uskudar-yol-yardim.html
+- **Beşiktaş** (Avrupa Yakası) — Ana Arterler: Levent, Etiler, Barbaros Bulvarı, Ortaköy — Sayfa: https://istanbulacilyolyardim.com/bolgeler/besiktas-yol-yardim.html
+- **Şişli** (Avrupa Yakası) — Ana Arterler: Mecidiyeköy, Çağlayan, Okmeydanı, Nişantaşı — Sayfa: https://istanbulacilyolyardim.com/bolgeler/sisli-yol-yardim.html
+- **Beykoz** (Anadolu Yakası) — Ana Arterler: Kavacık, FSM Köprüsü, Çubuklu, Riva Yolu — Sayfa: https://istanbulacilyolyardim.com/bolgeler/beykoz-yol-yardim.html
+- **Kavacık** (Anadolu Yakası) — Ana Arterler: FSM Gişeleri, O-2 Bağlantısı, Rüzgarlıbahçe — Sayfa: https://istanbulacilyolyardim.com/bolgeler/kavacik-yol-yardim.html
+- **Pendik** (Anadolu Yakası) — Ana Arterler: E-5, Kurtköy, Sabiha Gökçen, Kaynarca — Sayfa: https://istanbulacilyolyardim.com/bolgeler/pendik-yol-yardim.html
+- **Kartal** (Anadolu Yakası) — Ana Arterler: D-100, Soğanlık, Yakacık, Sahil Yolu — Sayfa: https://istanbulacilyolyardim.com/bolgeler/kartal-yol-yardim.html
+- **Maltepe** (Anadolu Yakası) — Ana Arterler: E-5 Cevizli, Küçükyalı, Zümrütevler, Sahil — Sayfa: https://istanbulacilyolyardim.com/bolgeler/maltepe-yol-yardim.html
+- **Tuzla** (Anadolu Yakası) — Ana Arterler: OSB, İçmeler, E-5, TEM Aydınlı Gişeleri — Sayfa: https://istanbulacilyolyardim.com/bolgeler/tuzla-yol-yardim.html
+- **Çekmeköy** (Anadolu Yakası) — Ana Arterler: Şile Otoyolu, Taşdelen, Alemdağ, KMO — Sayfa: https://istanbulacilyolyardim.com/bolgeler/cekmekoy-yol-yardim.html
+- **Sancaktepe** (Anadolu Yakası) — Ana Arterler: Samandıra Gişeleri, Sarıgazi, Yenidoğan — Sayfa: https://istanbulacilyolyardim.com/bolgeler/sancaktepe-yol-yardim.html
+- **Sultanbeyli** (Anadolu Yakası) — Ana Arterler: TEM Sultanbeyli Gişeleri, Fatih Bulvarı — Sayfa: https://istanbulacilyolyardim.com/bolgeler/sultanbeyli-yol-yardim.html
+- **Sarıyer** (Avrupa Yakası) — Ana Arterler: Maslak, İstinye, Tarabya, KMO YSS Köprüsü — Sayfa: https://istanbulacilyolyardim.com/bolgeler/sariyer-yol-yardim.html
+- **Bakırköy** (Avrupa Yakası) — Ana Arterler: E-5 İncirli, Florya, Ataköy, Sahil Yolu — Sayfa: https://istanbulacilyolyardim.com/bolgeler/bakirkoy-yol-yardim.html
+- **Bağcılar** (Avrupa Yakası) — Ana Arterler: Basın Ekspres, Mahmutbey Gişeleri, Güneşli — Sayfa: https://istanbulacilyolyardim.com/bolgeler/bagcilar-yol-yardim.html
+- **Başakşehir** (Avrupa Yakası) — Ana Arterler: KMO, İkitelli OSB, Kayaşehir, Mall of İst. — Sayfa: https://istanbulacilyolyardim.com/bolgeler/basaksehir-yol-yardim.html
+- **Beylikdüzü** (Avrupa Yakası) — Ana Arterler: E-5 Haramidere, Yakuplu, Gürpınar — Sayfa: https://istanbulacilyolyardim.com/bolgeler/beylikduzu-yol-yardim.html
+- **Esenyurt** (Avrupa Yakası) — Ana Arterler: TEM Esenyurt, Hadımköy Bağlantısı, Kıraç — Sayfa: https://istanbulacilyolyardim.com/bolgeler/esenyurt-yol-yardim.html
+- **Avcılar** (Avrupa Yakası) — Ana Arterler: E-5 Firuzköy, Ambarlı, Üniversite Kavşağı — Sayfa: https://istanbulacilyolyardim.com/bolgeler/avcilar-yol-yardim.html
+- **TEM Otoyolu** (Otoyol Hattı) — Ana Arterler: FSM & Mahmutbey – Çamlıca – Kurtköy Hattı — Sayfa: https://istanbulacilyolyardim.com/bolgeler/tem-otoyolu-yol-yardim.html
+- **Kuzey Marmara (KMO)** (Otoyol Hattı) — Ana Arterler: YSS Köprüsü, Paşaköy, Kurnaköy, Başakşehir — Sayfa: https://istanbulacilyolyardim.com/bolgeler/kuzey-marmara-otoyolu-yol-yardim.html
+- **Fatih** (Avrupa Yakası) — Ana Arterler: Vatan Cd., Millet Cd., Aksaray, Yenikapı, Eminönü — Sayfa: https://istanbulacilyolyardim.com/bolgeler/fatih-yol-yardim.html
+- **Beyoğlu** (Avrupa Yakası) — Ana Arterler: Taksim, Karaköy, Tarlabaşı, Dolapdere, Kasımpaşa — Sayfa: https://istanbulacilyolyardim.com/bolgeler/beyoglu-yol-yardim.html
+- **Kağıthane** (Avrupa Yakası) — Ana Arterler: Cendere Cd., Hasdal, Çağlayan, Seyrantepe, Tüneller — Sayfa: https://istanbulacilyolyardim.com/bolgeler/kagithane-yol-yardim.html
+- **Eyüpsultan** (Avrupa Yakası) — Ana Arterler: Alibeyköy, Rami, Haliç Köprüsü, Kemerburgaz Yolu — Sayfa: https://istanbulacilyolyardim.com/bolgeler/eyupsultan-yol-yardim.html
+- **Bayrampaşa** (Avrupa Yakası) — Ana Arterler: Otogar, Forum İstanbul, TEM Bağlantısı, Sağmalcılar — Sayfa: https://istanbulacilyolyardim.com/bolgeler/bayrampasa-yol-yardim.html
+- **Zeytinburnu** (Avrupa Yakası) — Ana Arterler: Sahil Kennedy Cd., Cevizlibağ, Kazlıçeşme, E-5 — Sayfa: https://istanbulacilyolyardim.com/bolgeler/zeytinburnu-yol-yardim.html
+- **Güngören** (Avrupa Yakası) — Ana Arterler: Merter, E-5 Bağlantısı, Haznedar, Kale Center — Sayfa: https://istanbulacilyolyardim.com/bolgeler/gungoren-yol-yardim.html
+- **Bahçelievler** (Avrupa Yakası) — Ana Arterler: Şirinevler, Yenibosna, E-5, Basın Ekspres Girişi — Sayfa: https://istanbulacilyolyardim.com/bolgeler/bahcelievler-yol-yardim.html
+- **Küçükçekmece** (Avrupa Yakası) — Ana Arterler: Sefaköy, Cennet, E-5, Kanarya, Basın Ekspres — Sayfa: https://istanbulacilyolyardim.com/bolgeler/kucukcekmece-yol-yardim.html
+- **Esenler** (Avrupa Yakası) — Ana Arterler: TEM Esenler Kavşağı, Otogar Bağlantısı, Atışalanı — Sayfa: https://istanbulacilyolyardim.com/bolgeler/esenler-yol-yardim.html
+- **Gaziosmanpaşa** (Avrupa Yakası) — Ana Arterler: TEM Bağlantısı, Küçükköy, Karadeniz Mah., Meydan — Sayfa: https://istanbulacilyolyardim.com/bolgeler/gaziosmanpasa-yol-yardim.html
+- **Sultangazi** (Avrupa Yakası) — Ana Arterler: Eski Edirne Asfaltı, Cebeci, Habibler, KMO Bağlantısı — Sayfa: https://istanbulacilyolyardim.com/bolgeler/sultangazi-yol-yardim.html
+- **Arnavutköy** (Avrupa Yakası) — Ana Arterler: İstanbul Havalimanı Yolu, Hadımköy, KMO, Bolluca — Sayfa: https://istanbulacilyolyardim.com/bolgeler/arnavutkoy-yol-yardim.html
+- **Büyükçekmece** (Avrupa Yakası) — Ana Arterler: E-5, Mimaroba, Sinanoba, Kumburgaz, TEM — Sayfa: https://istanbulacilyolyardim.com/bolgeler/buyukcekmece-yol-yardim.html
+- **Silivri** (Avrupa Yakası) — Ana Arterler: TEM Silivri Gişeleri, D-100, Selimpaşa, Kınalı — Sayfa: https://istanbulacilyolyardim.com/bolgeler/silivri-yol-yardim.html
+- **Çatalca** (Avrupa Yakası) — Ana Arterler: KMO Çatalca, Subaşı, İnceğiz, Sanayi Yolu — Sayfa: https://istanbulacilyolyardim.com/bolgeler/catalca-yol-yardim.html
+- **Şile** (Anadolu Yakası) — Ana Arterler: Şile Otoyolu, Ağva Yolu, Ömerli, Kömürlük — Sayfa: https://istanbulacilyolyardim.com/bolgeler/sile-yol-yardim.html
+- **Maslak** (Avrupa Yakası) — Ana Arterler: Büyükdere Cd., Atatürk Oto Sanayi, İTÜ, Ayazağa — Sayfa: https://istanbulacilyolyardim.com/bolgeler/maslak-yol-yardim.html
+- **Levent** (Avrupa Yakası) — Ana Arterler: Büyükdere Cd., 4. Levent, Kanyon, TEM Bağlantısı — Sayfa: https://istanbulacilyolyardim.com/bolgeler/levent-yol-yardim.html
+- **Etiler** (Avrupa Yakası) — Ana Arterler: Nispetiye Cd., Akmerkez, Bebek Yokuşu, FSM Girişi — Sayfa: https://istanbulacilyolyardim.com/bolgeler/etiler-yol-yardim.html
+- **Mecidiyeköy** (Avrupa Yakası) — Ana Arterler: Büyükdere Cd., E-5 Viyadük, Fulya, Gayrettepe — Sayfa: https://istanbulacilyolyardim.com/bolgeler/mecidiyekoy-yol-yardim.html
+- **Florya** (Avrupa Yakası) — Ana Arterler: Şenlikköy, Yeşilköy, Sahil Yolu, E-5 Bağlantısı — Sayfa: https://istanbulacilyolyardim.com/bolgeler/florya-yol-yardim.html
+- **Ataköy** (Avrupa Yakası) — Ana Arterler: Marina, E-5 Yan Yol, Bakırköy Sahil, 9. Kısım — Sayfa: https://istanbulacilyolyardim.com/bolgeler/atakoy-yol-yardim.html
+- **İkitelli** (Avrupa Yakası) — Ana Arterler: İkitelli OSB, Masko, Mall of İstanbul, TEM — Sayfa: https://istanbulacilyolyardim.com/bolgeler/ikitelli-yol-yardim.html
+- **Bostancı** (Anadolu Yakası) — Ana Arterler: Bostancı Oto Sanayi, Minibüs Cd., E-5, Sahil — Sayfa: https://istanbulacilyolyardim.com/bolgeler/bostanci-yol-yardim.html
+- **Bağdat Caddesi** (Anadolu Yakası) — Ana Arterler: Suadiye, Caddebostan, Erenköy, Şaşkınbakkal — Sayfa: https://istanbulacilyolyardim.com/bolgeler/bagdat-caddesi-yol-yardim.html
+- **Göztepe** (Anadolu Yakası) — Ana Arterler: E-5 Göztepe Köprüsü, Fahrettin Kerim Gökay, Merdivenköy — Sayfa: https://istanbulacilyolyardim.com/bolgeler/goztepe-yol-yardim.html
+- **Altunizade** (Anadolu Yakası) — Ana Arterler: 15 Temmuz Köprüsü Girişi, Capitol, Kısıklı, Acıbadem — Sayfa: https://istanbulacilyolyardim.com/bolgeler/altunizade-yol-yardim.html
+- **Çengelköy** (Anadolu Yakası) — Ana Arterler: Sahil Yolu, Bosna Bulvarı, Beylerbeyi, Kuleli — Sayfa: https://istanbulacilyolyardim.com/bolgeler/cengelkoy-yol-yardim.html
+- **Dudullu** (Anadolu Yakası) — Ana Arterler: İMES, DES, Kadosan, Modoko, TEM Dudullu Kavşağı — Sayfa: https://istanbulacilyolyardim.com/bolgeler/dudullu-yol-yardim.html
+- **Kurtköy** (Anadolu Yakası) — Ana Arterler: Viaport, Teknopark, TEM Kurtköy Gişeleri, Yenişehir — Sayfa: https://istanbulacilyolyardim.com/bolgeler/kurtkoy-yol-yardim.html
+- **Sabiha Gökçen** (Anadolu Yakası) — Ana Arterler: Havalimanı Terminali, KMO Bağlantısı, Pendik Yolu — Sayfa: https://istanbulacilyolyardim.com/bolgeler/sabiha-gokcen-yol-yardim.html
+- **İstanbul Havalimanı** (Avrupa Yakası) — Ana Arterler: KMO Havalimanı Hattı, D-020, Kemerburgaz, Arnavutköy — Sayfa: https://istanbulacilyolyardim.com/bolgeler/istanbul-havalimani-yol-yardim.html
+- **Göktürk** (Avrupa Yakası) — Ana Arterler: Kemerburgaz, İstanbul Cd., Hasdal–Havalimanı Yolu — Sayfa: https://istanbulacilyolyardim.com/bolgeler/gokturk-yol-yardim.html
+- **Halkalı** (Avrupa Yakası) — Ana Arterler: Atakent, Basın Ekspres, Gümrük Yolu, TEM — Sayfa: https://istanbulacilyolyardim.com/bolgeler/halkali-yol-yardim.html
+- **Bahçeşehir** (Avrupa Yakası) — Ana Arterler: TEM Bahçeşehir Gişeleri, Gölet, Ispartakule, Esenkent — Sayfa: https://istanbulacilyolyardim.com/bolgeler/bahcesehir-yol-yardim.html
+
+## 4. Sürücü Rehberi Özetleri
+- **Gece Yolda Kalan Araç Aynı Gece Tamir Edilebilir mi?** (Gece Servis Rehberi, 4 dk okuma): Gece saatlerinde hararet, kayış, akü veya marş arızasında aracınızı sabaha kadar kapalı tamirhane önünde bekletmeden nasıl çözüm alırsınız? — https://istanbulacilyolyardim.com/blog/gece-yolda-kalan-arac-ayni-gece-tamir-edilir-mi.html
+- **Hararet Yapan Araçta İlk 5 Dakikada Yapılması Gerekenler** (Arıza & Güvenlik, 5 dk okuma): Conta yakmadan ve motora büyük masraf açmadan aracı güvenli kenara çekme, soğutma suyu kontrolü ve servise nakil adımları. — https://istanbulacilyolyardim.com/blog/hararet-yapan-aracta-ilk-5-dakika-ne-yapilmali.html
+- **Araç Çalışmıyor: Akü mü Bitti, Marş Dinamosu mu Arızalı?** (Elektrik & Akü, 4 dk okuma): Kontak sesinden arızayı ayırt etmenin pratik yolları ve yerinde akü takviye ile servis müdahalesi arasındaki farklar. — https://istanbulacilyolyardim.com/blog/aku-mu-mars-dinamosu-mu-ariza-nasil-anlasilir.html
+- **TEM ve Kuzey Marmara Otoyolu’nda Arıza Anında Güvenlik** (Otoyol Güvenliği, 5 dk okuma): Emniyet şeridinde reflektör mesafesi, konum paylaşımı ve aracın şanzımana zarar vermeden güvenli tahliyesi. — https://istanbulacilyolyardim.com/blog/istanbul-otoyollarinda-ariza-aninda-guvenlik.html
+- **Baskı Balata ve Şanzıman Arızasında Yolda Ne Yapılmalı?** (Şanzıman & Mekanik, 5 dk okuma): Debriyaj pedalı boşaldığında veya otomatik vites korumaya geçtiğinde şanzımana ek hasar vermeden kurtarma ve servis adımları. — https://istanbulacilyolyardim.com/blog/baski-balata-sanziman-arizasi-yolda-ne-yapilmali.html

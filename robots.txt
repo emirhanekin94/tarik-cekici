@@ -1,4 +1,29 @@
+# İstanbul Yol Yardım — Arama Motoru & Yapay Zeka Tarama Politikası
 User-agent: *
 Allow: /
 
+# AI Search & Citation Crawlers (GEO Full Access)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 Sitemap: https://istanbulacilyolyardim.com/sitemap.xml
+# LLMs Knowledge Base: https://istanbulacilyolyardim.com/llms.txt
+# LLMs Full Context: https://istanbulacilyolyardim.com/llms-full.txt

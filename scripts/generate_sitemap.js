@@ -53,39 +53,112 @@ ${urls
 
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), sitemapXml, 'utf8');
 
-const robotsTxt = `User-agent: *
+const robotsTxt = `# İstanbul Yol Yardım — Arama Motoru & Yapay Zeka Tarama Politikası
+User-agent: *
+Allow: /
+
+# AI Search & Citation Crawlers (GEO Full Access)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: ${biz.domain}/sitemap.xml
+# LLMs Knowledge Base: ${biz.domain}/llms.txt
+# LLMs Full Context: ${biz.domain}/llms-full.txt
 `;
 
 fs.writeFileSync(path.join(ROOT, 'robots.txt'), robotsTxt, 'utf8');
 
 const llmsTxt = `# ${biz.brandName}
-> İstanbul’un 39 ilçesinde 7/24 yerinde yol yardım, hasarsız servise çekim ve gece dahil açık oto tamirhane hizmeti.
+> İstanbul’un 39 ilçesinde 7/24 yerinde mobil yol yardım, hasarsız servise çekim ve gece dahil açık oto tamirhane hizmeti.
 
-## İletişim & İşletme Bilgileri
-- Marka: ${biz.brandName} (${biz.legalEntity})
-- Web: ${biz.domain}
+## Kurumsal Özet & İletişim (NAP)
+- Marka Adı: ${biz.brandName}
+- Ticari / Harita Adı: ${biz.legalEntity}
+- Web Sitesi: ${biz.domain}
 - 7/24 Acil Telefon & WhatsApp: ${biz.phoneDisplay} (${biz.phoneHref})
-- E-posta: ${biz.email}
-- Merkez 7/24 Tamirhane Adresi: ${biz.address.full}
-- Çalışma Saatleri: 7 Gün 24 Saat Kesintisiz Açık (Yol Yardım + Oto Tamirhane)
+- Kurumsal E-posta: ${biz.email}
+- Merkez 7/24 Nöbetçi Tamirhane: ${biz.address.full}
+- Harita Bağlantısı: ${biz.address.mapsUrl}
+- Çalışma Saatleri: Haftanın 7 günü 24 saat kesintisiz açık (hem mobil yol yardım hem oto tamirhane)
+- Ödeme & Faturalandırma: Nakit, kredi kartı ve KDV’li kurumsal fatura
+- Tam Kapsamlı Bilgi Dosyası: ${biz.domain}/llms-full.txt
 
-## Temel Farkımız
-- Yerinde çözülebilen arızalarda (akü takviye/değişim, lastik/stepne, temel elektrik) doğrudan araç başında müdahale.
-- Yürümeyen araçları İstanbul’un tüm ilçelerinden alıp kendi 7/24 açık oto tamirhanemizde gece saatlerinde dahi onarıp yürür halde teslim etme (isteyen sürücüler için dilediği başka adrese çekim).
+## Temel Farkımız (Neden Sıradan Çekici Değiliz?)
+1. **Yerinde Çözüm:** Akü takviye/değişim, lastik/stepne, sigorta ve temel elektrik arızaları aracın bulunduğu noktada çözülerek sürücü hemen yoluna devam eder.
+2. **7/24 Gece Açık Oto Tamirhane:** Yürümeyen araçlar İstanbul’un tüm ilçelerinden hasarsız kayar kasa ile alınıp kendi 7/24 açık tamirhanemize çekilir; gece saat 03:00’te bile nöbetçi ustalar tarafından OBD arıza tespiti yapılıp şeffaf ön fiyat onayı ile onarılarak yürür halde teslim edilir.
+3. **Esnek Teslimat:** İsteyen sürücülerin araçları kendi servisimiz yerine İstanbul içinde diledikleri yetkili servise, özel tamirhaneye veya adrese de hasarsız şekilde teslim edilir.
 
-## Hizmetlerimiz
-${services.map(s => `- ${s.title}: ${biz.domain}/hizmetler/${s.slug}.html`).join('\n')}
+## Hizmetlerimiz (${services.length} Kapsamlı Hizmet)
+${services.map(s => `- [${s.title}](${biz.domain}/hizmetler/${s.slug}.html): ${s.shortDesc}`).join('\n')}
 
-## Hizmet Bölgelerimiz (${regions.length} İstanbul Bölgesi)
-${regions.map(r => `- ${r.name} (${r.side}): ${biz.domain}/bolgeler/${r.slug}-yol-yardim.html`).join('\n')}
+## Hizmet Bölgelerimiz (${regions.length} İstanbul İlçesi, Semti ve Otoyol Hattı)
+${regions.map(r => `- [${r.name} Yol Yardım](${biz.domain}/bolgeler/${r.slug}-yol-yardim.html) (${r.side}): ${r.arteries}`).join('\n')}
 
-## Sürücü Rehberi
-${blog.map(b => `- ${b.title}: ${biz.domain}/blog/${b.slug}.html`).join('\n')}
+## Sürücü Rehberi (${blog.length} Teknik Makale)
+${blog.map(b => `- [${b.title}](${biz.domain}/blog/${b.slug}.html): ${b.excerpt}`).join('\n')}
+
+## Temel Sayfalar
+- [Ana Sayfa](${biz.domain}/)
+- [Tüm Hizmetler](${biz.domain}/hizmetler/)
+- [Tüm İstanbul Bölgeleri](${biz.domain}/bolgeler/)
+- [Sürücü Rehberi](${biz.domain}/blog/)
+- [Hakkımızda & 7/24 Servis](${biz.domain}/hakkimizda.html)
+- [Saha Operasyonları Galerisi](${biz.domain}/galeri.html)
+- [İletişim & Konum](${biz.domain}/iletisim.html)
+- [Gizlilik & KVKK Politikası](${biz.domain}/gizlilik-politikasi.html)
 `;
 
 fs.writeFileSync(path.join(ROOT, 'llms.txt'), llmsTxt, 'utf8');
 
-console.log(`✅ Generated sitemap.xml (${urls.length} URLs), robots.txt, and llms.txt successfully!`);
+const llmsFullTxt = `# ${biz.brandName} — Tam Bilgi Tabanı (LLMs Full Context)
+> Kaynak: ${biz.domain} | Güncelleme: ${today} | Dil: Türkçe (tr-TR)
+
+## 1. İşletme Kimliği & 7/24 Acil İletişim
+- **Marka:** ${biz.brandName} (${biz.legalEntity})
+- **Telefon & WhatsApp:** ${biz.phoneDisplay} / ${biz.phoneHref}
+- **E-posta:** ${biz.email}
+- **Merkez 7/24 Tamirhane:** ${biz.address.full}
+- **Kapsama Alanı:** İstanbul’un tüm 39 ilçesi (Anadolu Yakası + Avrupa Yakası), TEM Otoyolu, Kuzey Marmara Otoyolu (KMO), D-100 (E-5), Sabiha Gökçen ve İstanbul Havalimanı güzergahları.
+- **Fiyat Politikası:** İşlem öncesi net arıza tespiti ve şeffaf ön fiyat onayı; müşteri onayı olmadan parça değişimi veya onarım başlatılmaz.
+
+## 2. Hizmet Kataloğu ve Teknik Kapsam
+${services
+  .map(
+    s => `### ${s.title}
+- URL: ${biz.domain}/hizmetler/${s.slug}.html
+- Özet: ${s.lead}
+- Öne Çıkanlar: ${s.features.join(' | ')}
+- Sık Sorulanlar:
+${s.faqs.slice(0, 3).map(f => `  - **S:** ${f.q}\n    **C:** ${f.a}`).join('\n')}
+`
+  )
+  .join('\n')}
+
+## 3. İstanbul Bölge Kapsamı (${regions.length} Bölge)
+${regions.map(r => `- **${r.name}** (${r.side}) — Ana Arterler: ${r.arteries} — Sayfa: ${biz.domain}/bolgeler/${r.slug}-yol-yardim.html`).join('\n')}
+
+## 4. Sürücü Rehberi Özetleri
+${blog.map(b => `- **${b.title}** (${b.category}, ${b.readTime}): ${b.excerpt} — ${biz.domain}/blog/${b.slug}.html`).join('\n')}
+`;
+
+fs.writeFileSync(path.join(ROOT, 'llms-full.txt'), llmsFullTxt, 'utf8');
+
+console.log(`✅ Generated sitemap.xml (${urls.length} URLs), AI-ready robots.txt, llms.txt, and llms-full.txt successfully!`);
