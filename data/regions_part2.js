@@ -756,5 +756,68 @@ module.exports = [
         a: 'Elbette. Talebinize göre istediğiniz yetkili servise, özel tamirhaneye ya da ev adresinize güvenle teslimat yapıyoruz.'
       }
     ]
+  },
+  {
+    slug: 'e5-d100',
+    name: 'E-5 & D-100 Karayolu',
+    side: 'Otoyol Hattı',
+    arteries: 'Kadıköy – Göztepe – Bostancı – Küçükyalı – Maltepe – Cevizli – Kartal E-5 Hattı',
+    hero: '/images/svc-otoyol-yardim.webp',
+    heroAlt: 'Anadolu Yakası E-5 ve D-100 Karayolu Kadıköy, Göztepe, Bostancı, Maltepe ve Kartal hattında 7/24 oto çekici',
+    lat: 40.9495,
+    lng: 29.1380,
+    metaTitle: 'E-5 & D-100 Karayolu 7/24 Oto Çekici & Yol Yardım | İstanbul Yol Yardım',
+    metaDesc: 'Anadolu Yakası E-5 (D-100) Kadıköy, Göztepe, Kozyatağı, Bostancı, Küçükyalı, Maltepe, Cevizli ve Kartal hattında 7/24 acil oto çekici ve yol yardım: 0546 661 82 42.',
+    h1: 'E-5 & D-100 Karayolu 7/24 Oto Çekici & Yol Yardım',
+    lead: 'Kadıköy ve Göztepe köprüsünden Kozyatağı, Bostancı, Küçükyalı, İdealtepe, Maltepe, Cevizli ve Kartal E-5 (D-100) hattına kadar yolda kalan aracınız için 7/24 acil oto çekici ve yol yardım yönlendiriyoruz. Yoğun E-5 trafiğinde aracınızı güvenle tahliye ediyor, dilerseniz 7/24 açık kendi oto servisimizde aynı gece onarıp teslim ediyoruz.',
+    sections: [
+      {
+        h2: 'E-5 (D-100) Yoğun Trafiğinde Hızlı Emniyet Şeridi Kurtarma',
+        paragraphs: [
+          'Anadolu Yakası E-5 (D-100) Karayolu günün neredeyse her saatinde yoğun akan, emniyet cebinin dar olduğu kritik bir ana arterdir. Göztepe, Bostancı, Maltepe veya Kartal köprü yaklaşımında aracın aniden stop etmesi, hararet yapması veya baskı balata boşalması hem sürücüyü hem trafik akışını zor durumda bırakır.',
+          '0546 661 82 42 numaramızı arayıp gidiş yönünüzü (Kadıköy/Avrupa istikameti veya Maltepe/Kartal istikameti) ve en yakın köprü/durak adını paylaştığınızda çekicimiz ters şeride girmeden en yakın yan yoldan size ulaşır.'
+        ]
+      },
+      {
+        h2: 'Kadıköy, Bostancı, Maltepe ve Kartal D-100 Hattında En Sık Arızalar',
+        paragraphs: [
+          'Dur-kalk E-5 trafiğinde soğutma fanı arızası, radyatör hortumu patlaması, baskı balata yanması, akü-şarj dinamosu düşüşü ve şanzıman ısınması en sık karşılaşılan yolda kalma sebepleridir. Bu arızalarda aracı zorlayarak yürütmeye çalışmak motor veya şanzıman masrafını büyütür.',
+          'Akü takviyesi veya güvenli yan yolda çözülebilecek hafif arızalarda mobil yol yardım desteği sağlıyor; yürümeyen, hararet yapan veya kazalı tüm binek ve SUV araçları güvenli platformlu oto çekicimizle hızla alıyoruz.'
+        ]
+      },
+      {
+        h2: 'E-5 Üzerinde Gece Yolda Kaldığınızda 7/24 Açık Servis Avantajı',
+        paragraphs: [
+          'Akşam iş çıkışında ya da gece yarısı E-5 üzerinde arıza yaşadığınızda aracınızı kapalı bir tamirhanenin önüne bırakmak zorunda değilsiniz. Dilerseniz aracınızı 7/24 açık kendi oto servisimize çekip nöbetçi ustalarımızla aynı gece bilgisayarlı arıza tespiti ve onaylı onarım başlatıyoruz.',
+          'Elbette tercihinize göre aracınızı Anadolu Yakası’nda istediğiniz yetkili servise, özel ustanıza veya ev adresinize de hasarsız şekilde teslim ediyoruz.'
+        ]
+      }
+    ],
+    fieldNote: {
+      title: 'Saha Notu: E-5 Yan Yol ve Köprü Altı Bekleme Güvenliği',
+      text: 'E-5 (D-100) üzerinde aracınız arızalandığında mümkünse en yakın yan yol çıkışına veya köprü altı cebine geçip dörtlüleri yakın. Gidiş yönünüzü (Kadıköy yönü veya Kartal yönü) telefonda net belirtmeniz çekicinin size ulaşma süresini ciddi biçimde kısaltır.'
+    },
+    faqs: [
+      {
+        q: 'Anadolu Yakası E-5 (D-100) hattında hangi kesimlere 7/24 çekici gönderiyorsunuz?',
+        a: 'Kadıköy, Acıbadem, Göztepe, Kozyatağı, Bostancı, Küçükyalı, İdealtepe, Maltepe, Cevizli ve Kartal (Karlıktepe) dahil E-5 / D-100 koridorunda 7/24 acil oto çekici ve yol yardım veriyoruz.'
+      },
+      {
+        q: 'E-5 üzerinde gece bozulan aracımı aynı gece tamir edebiliyor musunuz?',
+        a: 'Evet. Aracınızı oto çekicimizle güvenle alıp dilerseniz 7/24 açık kendi oto servisimize getiriyoruz; arıza tespiti ve fiyat onayınızla gece nöbetçi ustalarımız onarımı başlatır.'
+      },
+      {
+        q: 'D-100’de konum verirken hangi bilgileri söylemeliyim?',
+        a: 'Gidiş yönünüzü (Kadıköy/Köprü yönü mü yoksa Maltepe/Kartal yönü mü), en yakın metro/köprü adını ve WhatsApp konum pininizi paylaşmanız yeterlidir.'
+      },
+      {
+        q: 'E-5’te akü biterse veya lastik patlarsa çekici olmadan destek gelir mi?',
+        a: 'Bulunduğunuz nokta güvenli yan yol veya emniyet cebindeyse mobil ekibimiz yerinde destek sağlar; trafik açısından riskli şeritteyseniz aracınızı güvenli alana çekerek çözüm üretiriz.'
+      },
+      {
+        q: 'E-5’ten çekilen aracımı kendi istediğim servise veya eve bıraktırabilir miyim?',
+        a: 'Elbette. Dilerseniz 7/24 açık kendi servisimize, dilerseniz seçtiğiniz herhangi bir yetkili servise, ustanıza veya ev adresinize hasarsız şekilde teslim ediyoruz.'
+      }
+    ]
   }
 ];

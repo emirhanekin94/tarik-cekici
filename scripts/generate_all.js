@@ -302,6 +302,28 @@ function renderBusinessEntitySchema() {
   };
 }
 
+const REGION_HERO_POOL = [
+  '/images/saha-mercedes-4x3.webp',
+  '/images/saha-bmw-4x3.webp',
+  '/images/saha-audi-4x3.webp',
+  '/images/saha-suv-cadde-4x3.webp',
+  '/images/saha-suv-yagmur-4x3.webp',
+  '/images/saha-gece-sedan-4x3.webp',
+  '/images/saha-pickup-osb-4x3.webp',
+  '/images/saha-otoyol-sedan-4x3.webp',
+  '/images/blog-gece-servis.webp',
+  '/images/blog-hararet.webp',
+  '/images/gal-anadolu-saha.webp',
+  '/images/gal-avrupa-otoyol.webp',
+  '/images/gal-gece-teslim.webp',
+  '/images/gal-yerinde-destek.webp',
+  '/images/reg-suv-profil.webp'
+];
+
+function getRegionHero(idx) {
+  return REGION_HERO_POOL[idx % REGION_HERO_POOL.length];
+}
+
 function getNearestRegions(target, allRegions, count = 6) {
   return allRegions
     .filter(x => x.slug !== target.slug)
@@ -341,8 +363,8 @@ function buildHomePage() {
     title: 'İstanbul 7/24 Oto Çekici & Acil Yol Yardım | İstanbul Yol Yardım',
     description: 'İstanbul’da 7/24 acil oto çekici, oto kurtarma ve yol yardım. Yolda kalan aracınızı güvenle çekiyor, dilerseniz 7/24 açık kendi servisimizde gece vakti bile onarıp teslim ediyoruz.',
     canonical: `${biz.domain}/`,
-    heroDesktop: '/images/hero-gece-yolyardim.webp',
-    heroMobile: '/images/hero-gece-yolyardim-m.webp',
+    heroDesktop: '/images/saha-gece-sedan-4x3.webp',
+    heroMobile: '/images/saha-gece-sedan-4x3.webp',
     schemaObj
   })}
 <body data-theme="${biz.themeId}">
@@ -352,11 +374,11 @@ ${renderHeader('home', null)}
   <section id="ust" class="hero-section hero-clean">
     <div class="container hero-grid">
       <div class="hero-copy">
-        <h1>İstanbul 7/24 <span class="accent">Oto Çekici</span> &amp; Acil Yol Yardım</h1>
-        <p class="hero-lead">Yolda kalan aracınız için 7/24 acil oto çekici ve yerinde yol yardım yönlendiriyoruz; yürümeyen araçları dilerseniz <strong>7/24 açık kendi servisimizde gece vakti bile onarıp teslim ediyoruz.</strong></p>
+        <h1>İstanbul 7/24 Oto Çekici <span class="accent">&amp; Yol Yardım.</span></h1>
+        <p class="hero-lead">İstanbul’un 39 ilçesinde 7/24 nöbetçi kayar kasa oto çekici, yerinde yol yardım ve gece dahil açık servis ekibimizle yanınızdayız.</p>
         <a href="tel:${biz.phoneHref}" class="inline-call-cta home-mobile-call" data-call-placement="home_hero_mobile_call">
           ${ICONS.phone}
-          <span>${biz.phoneDisplay} — Hemen Ara</span>
+          <span>${biz.phoneDisplay}</span>
         </a>
         <ul class="hero-points">
           <li>${ICONS.check}<span>7/24 acil oto çekici ve hasarsız araç kurtarma</span></li>
@@ -378,13 +400,13 @@ ${renderHeader('home', null)}
       <figure class="hero-photo-wrap">
         <div class="hero-photo-frame">
           <picture>
-            <source media="(max-width: 768px)" srcset="/images/hero-gece-yolyardim-m.webp">
-            <img src="/images/hero-gece-yolyardim.webp" alt="İstanbul 7/24 gece yol yardım ve nöbetçi oto servis çekim operasyonu" width="720" height="960" fetchpriority="high" loading="eager" decoding="async">
+            <source media="(max-width: 768px)" srcset="/images/saha-gece-sedan-4x3.webp">
+            <img src="/images/saha-gece-sedan-4x3.webp" alt="İstanbul 7/24 gece oto çekici ve nöbetçi yol yardım operasyonu" width="800" height="600" fetchpriority="high" loading="eager" decoding="async">
           </picture>
         </div>
         <figcaption class="hero-photo-caption">
-          <span>İstanbul geneli 7/24 gece-gündüz yol yardım ve servise alım</span>
-          <strong>Ekip &amp; Tamirhane Açık</strong>
+          <span>İstanbul · 7/24 Nöbetçi Ekip &amp; Açık Servis</span>
+          <strong>Anadolu &amp; Avrupa Yakası</strong>
         </figcaption>
       </figure>
     </div>
@@ -828,16 +850,18 @@ function buildRegionPages() {
     // Coğrafi olarak en yakın 6 bölge (gerçek koordinat mesafesine göre)
     const nearby = getNearestRegions(r, regions, 6);
 
+    const regionHeroImg = getRegionHero(idx);
+
     const schemaObj = {
       '@context': 'https://schema.org',
       '@graph': [
         {
           '@type': 'Service',
-          name: `${r.name} Yol Yardım ve 7/24 Oto Servis`,
-          serviceType: 'Oto yol yardım, çekici ve 7/24 açık oto tamirhane',
+          name: `${r.name} Oto Çekici ve 7/24 Yol Yardım`,
+          serviceType: 'Oto çekici, yol yardım ve 7/24 açık oto servis',
           description: r.metaDesc,
           url: canonical,
-          image: `${biz.domain}${r.hero}`,
+          image: `${biz.domain}${regionHeroImg}`,
           areaServed: {
             '@type': 'AdministrativeArea',
             name: `${r.name}, İstanbul`
@@ -853,8 +877,8 @@ function buildRegionPages() {
       title: r.metaTitle,
       description: r.metaDesc,
       canonical,
-      heroDesktop: r.hero,
-      heroMobile: r.hero,
+      heroDesktop: regionHeroImg,
+      heroMobile: regionHeroImg,
       geoPlace: r.name,
       geoLat: r.lat,
       geoLng: r.lng,
@@ -868,24 +892,24 @@ ${renderHeader('regions', r)}
     <div class="container hero-grid">
       <div class="hero-copy">
         ${renderBreadcrumb(bc)}
-        <h1>${esc(r.h1)}</h1>
-        <p class="hero-lead">${esc(r.lead)}</p>
+        <h1>${esc(r.name)} Oto Çekici <span class="accent">&amp; Yol Yardım.</span></h1>
+        <p class="hero-lead">${esc(r.arteries)} ve ${esc(r.name)} genelinde 7/24 nöbetçi kayar kasa oto çekici, mobil yol yardım ve açık servis ekibimizle yanınızdayız.</p>
         <a href="tel:${biz.phoneHref}" class="inline-call-cta" data-call-placement="hero_orta_arama_butonu">
           ${ICONS.phone}
-          <span>${biz.phoneDisplay} — Hemen Ara</span>
+          <span>${biz.phoneDisplay}</span>
         </a>
       </div>
 
       <figure class="hero-photo-wrap">
         <div class="hero-photo-frame">
           <picture>
-            <source media="(max-width: 768px)" srcset="${r.hero}">
-            <img src="${r.hero}" alt="${esc(r.heroAlt)}" width="800" height="600" fetchpriority="high" loading="eager" decoding="async">
+            <source media="(max-width: 768px)" srcset="${regionHeroImg}">
+            <img src="${regionHeroImg}" alt="${esc(r.heroAlt)}" width="800" height="600" fetchpriority="high" loading="eager" decoding="async">
           </picture>
         </div>
         <figcaption class="hero-photo-caption">
-          <span>${esc(r.name)} · ${esc(r.arteries)}</span>
-          <strong>7/24 Nöbetçi Ekip &amp; Servis</strong>
+          <span>${esc(r.name)} · 7/24 Nöbetçi Ekip &amp; Açık Servis</span>
+          <strong>${esc(r.side)}</strong>
         </figcaption>
       </figure>
     </div>
@@ -907,6 +931,7 @@ ${renderHeader('regions', r)}
     <div class="container">
       <div class="prose-layout">
         <article class="prose-article">
+          <p class="article-intro">${esc(r.lead)}</p>
           ${r.sections
         .map(
           (sec, sIdx) => `
